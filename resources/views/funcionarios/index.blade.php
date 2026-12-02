@@ -9,6 +9,22 @@
     <i class="bi bi-shield-lock-fill text-info fs-5 me-2"></i>
     <small class="mb-0">Ita-boot tama hanesan <strong>Utilizador Konsulta</strong>. Sistema hatudu de'it ita-nia dadus pessoál rasik.</small>
 </div>
+@elseif(auth()->user()->hasDiresaunScope())
+<div class="alert alert-primary border-0 shadow-sm rounded-3 py-2 px-3 mb-3 d-flex align-items-center">
+    <i class="bi bi-building-lock text-primary fs-5 me-2"></i>
+    <small class="mb-0">
+        Dadus funsionáriu filtradu automatikamente tuir ita-nia kobertura:
+        @if(auth()->user()->getScopedDiresaunGeral())
+            <strong>{{ auth()->user()->getScopedDiresaunGeral() }}</strong>
+        @endif
+        @if(auth()->user()->getScopedDiresaunGeral() && auth()->user()->getScopedDiresaunNacional())
+            &bull;
+        @endif
+        @if(auth()->user()->getScopedDiresaunNacional())
+            <strong>{{ auth()->user()->getScopedDiresaunNacional() }}</strong>
+        @endif
+    </small>
+</div>
 @endif
 
 <!-- Filter Card -->

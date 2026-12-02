@@ -5,6 +5,8 @@ namespace App\Http\Controllers;
 use Illuminate\Http\Request;
 use App\Models\User;
 use App\Models\Funcionario;
+use App\Models\DiresaunGeral;
+use App\Models\DiresaunNacional;
 use App\Models\MenuAuthorization;
 use App\Models\SystemAuditLog;
 use App\Models\SystemSetting;
@@ -23,7 +25,65 @@ class UserController extends Controller
             ->groupBy('user_id')
             ->map(fn($rows) => $rows->keyBy('menu_key'));
 
-        return view('users.index', compact('users', 'funcionarios', 'managedMenus', 'menuAuthorizations'));
+        $cascadeData = $this->getDiresaunCascadeData();
+
+        return view('users.index', array_merge(
+            compact('users', 'funcionarios', 'managedMenus', 'menuAuthorizations'),
+            $cascadeData
+        ));
+    }
+
+    /**
+     * Build Diresaun Jerál -> Diresaun Nasionál cascade data for Admin (DNRH) role fields.
+     */
+    private function getDiresaunCascadeData(): array
+    {
+        $diresoensGerais = DiresaunGeral::where('status', 'Ativu')
+            ->orderBy('naran', 'asc')
+            ->get(['id', 'codigo', 'naran']);
+
+        $diresoensNacionais = DiresaunNacional::with('diresaunGeral:id,naran')
+            ->where('status', 'Ativu')
+            ->orderBy('naran', 'asc')
+            ->get(['id', 'diresaun_geral_id', 'codigo', 'naran']);
+
+        $orgTree = [];
+        $dnToDg = [];
+
+        foreach ($diresoensGerais as $dg) {
+            $orgTree[$dg->naran] = [];
+        }
+
+        foreach ($diresoensNacionais as $dn) {
+            $dgName = $dn->diresaunGeral ? $dn->diresaunGeral->naran : 'Diretu ba Ministériu / Gabinete';
+            if (!isset($orgTree[$dgName])) {
+                $orgTree[$dgName] = [];
+            }
+            $orgTree[$dgName][] = $dn->naran;
+            $dnToDg[$dn->naran] = $dgName;
+        }
+
+        return compact('diresoensGerais', 'diresoensNacionais', 'orgTree', 'dnToDg');
+    }
+
+    /**
+     * Retain Diresaun Jerál & Diresaun Nasionál only when role is 'admin'.
+     */
+    private function normalizeAdminDiresaun(array $validated): array
+    {
+        if (($validated['role'] ?? '') !== 'admin') {
+            $validated['diresaun_geral'] = null;
+            $validated['diresaun_nacional'] = null;
+            return $validated;
+        }
+
+        $dg = trim((string) ($validated['diresaun_geral'] ?? ''));
+        $dn = trim((string) ($validated['diresaun_nacional'] ?? ''));
+
+        $validated['diresaun_geral'] = $dg !== '' ? $dg : null;
+        $validated['diresaun_nacional'] = $dn !== '' ? $dn : null;
+
+        return $validated;
     }
 
     private function strongPasswordRule(): Password
@@ -46,6 +106,8 @@ class UserController extends Controller
             'password' => ['required', 'string', $this->strongPasswordRule()],
             'role' => 'required|in:superadmin,admin,user',
             'employee_id' => 'nullable|string',
+            'diresaun_geral' => 'nullable|string|max:255',
+            'diresaun_nacional' => 'nullable|string|max:255',
             'status' => 'required|in:Ativu,Inativu',
             'avatar' => 'nullable|image|mimes:jpeg,png,jpg,webp|max:3072',
         ], [
@@ -56,6 +118,7 @@ class UserController extends Controller
             'avatar.max' => 'Medida foto labele liu 3MB.',
         ]);
 
+        $validated = $this->normalizeAdminDiresaun($validated);
         $validated['password'] = Hash::make($validated['password']);
 
         if ($request->hasFile('avatar')) {
@@ -74,6 +137,8 @@ class UserController extends Controller
             'user_id' => $created->id,
             'username' => $created->username,
             'role' => $created->role,
+            'diresaun_geral' => $created->diresaun_geral,
+            'diresaun_nacional' => $created->diresaun_nacional,
             'status' => $created->status,
         ]);
 
@@ -94,12 +159,16 @@ class UserController extends Controller
             'password' => ['nullable', 'string', $this->strongPasswordRule()],
             'role' => 'required|in:superadmin,admin,user',
             'employee_id' => 'nullable|string',
+            'diresaun_geral' => 'nullable|string|max:255',
+            'diresaun_nacional' => 'nullable|string|max:255',
             'status' => 'required|in:Ativu,Inativu',
             'avatar' => 'nullable|image|mimes:jpeg,png,jpg,webp|max:3072',
         ], [
             'avatar.image' => 'Dokumentu tenke foto/imajen.',
             'avatar.max' => 'Medida foto labele liu 3MB.',
         ]);
+
+        $validated = $this->normalizeAdminDiresaun($validated);
 
         if (!empty($validated['password'])) {
             $validated['password'] = Hash::make($validated['password']);
@@ -122,6 +191,8 @@ class UserController extends Controller
         SystemAuditLog::record('Atualiza Utilizador', 'users', ['role' => $oldRole, 'status' => $oldStatus], [
             'user_id' => $user->id,
             'role' => $user->role,
+            'diresaun_geral' => $user->diresaun_geral,
+            'diresaun_nacional' => $user->diresaun_nacional,
             'status' => $user->status,
             'password_changed' => !empty($request->password),
         ]);

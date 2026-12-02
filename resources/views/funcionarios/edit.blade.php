@@ -684,63 +684,89 @@
             @endphp
             <div class="col-12 col-md-4">
                 <label class="form-label small fw-bold"><i class="bi bi-buildings-fill text-primary me-1"></i>Diresaun Jerál / Gabinete *</label>
-                <select name="diresaun_geral" id="diresaun_geral" class="form-select @error('diresaun_geral') is-invalid @enderror" required>
-                    <option value="">-- Hili Diresaun Jerál / Gabinete --</option>
-                    @if(isset($orgTree) && count($orgTree) > 0)
-                        @foreach(array_keys($orgTree) as $dgName)
-                            <option value="{{ $dgName }}" {{ (strcasecmp((string)$curDg, (string)$dgName) === 0 || stripos($dgName, (string)$curDg) !== false) ? 'selected' : '' }}>
-                                {{ $dgName }}
-                            </option>
-                        @endforeach
-                    @elseif(isset($diresoensGerais))
-                        @foreach($diresoensGerais as $dg)
-                            <option value="{{ $dg->naran }}" {{ (strcasecmp((string)$curDg, (string)$dg->naran) === 0 || stripos($dg->naran, (string)$curDg) !== false) ? 'selected' : '' }}>
-                                {{ $dg->naran }}
-                            </option>
-                        @endforeach
-                    @endif
-                    <option value="Diretu ba Ministériu / Gabinete" {{ $curDg == 'Diretu ba Ministériu / Gabinete' ? 'selected' : '' }}>
-                        Diretu ba Ministériu / Gabinete
-                    </option>
-                </select>
+                @if(!empty($scopedDg))
+                    <select id="diresaun_geral" class="form-select bg-light text-muted fw-bold @error('diresaun_geral') is-invalid @enderror" disabled style="cursor: not-allowed;" title="Diresaun Jerál labele edita (tuir konta Admin DNRH)">
+                        <option value="{{ $scopedDg }}" selected>{{ $scopedDg }}</option>
+                    </select>
+                    <input type="hidden" name="diresaun_geral" value="{{ $scopedDg }}">
+                @else
+                    <select name="diresaun_geral" id="diresaun_geral" class="form-select @error('diresaun_geral') is-invalid @enderror" required>
+                        <option value="">-- Hili Diresaun Jerál / Gabinete --</option>
+                        @if(isset($orgTree) && count($orgTree) > 0)
+                            @foreach(array_keys($orgTree) as $dgName)
+                                <option value="{{ $dgName }}" {{ (strcasecmp((string)$curDg, (string)$dgName) === 0 || stripos($dgName, (string)$curDg) !== false) ? 'selected' : '' }}>
+                                    {{ $dgName }}
+                                </option>
+                            @endforeach
+                        @elseif(isset($diresoensGerais))
+                            @foreach($diresoensGerais as $dg)
+                                <option value="{{ $dg->naran }}" {{ (strcasecmp((string)$curDg, (string)$dg->naran) === 0 || stripos($dg->naran, (string)$curDg) !== false) ? 'selected' : '' }}>
+                                    {{ $dg->naran }}
+                                </option>
+                            @endforeach
+                        @endif
+                        <option value="Diretu ba Ministériu / Gabinete" {{ $curDg == 'Diretu ba Ministériu / Gabinete' ? 'selected' : '' }}>
+                            Diretu ba Ministériu / Gabinete
+                        </option>
+                    </select>
+                @endif
                 @error('diresaun_geral')
                     <div class="invalid-feedback">{{ $message }}</div>
                 @enderror
-                <small class="text-muted" style="font-size: 0.73rem;">Kampu obrigatóriu tuir estrutura ministériu.</small>
+                <small class="text-muted" style="font-size: 0.73rem;">
+                    @if(!empty($scopedDg))
+                        <i class="bi bi-lock-fill text-warning me-1"></i>Kampu ne'e xaveadu (la bele edita) tuir ita-nia Diresaun Jerál.
+                    @else
+                        Kampu obrigatóriu tuir estrutura ministériu.
+                    @endif
+                </small>
             </div>
 
             <!-- Diresaun Nasionál (Cascade Level 2) -->
             <div class="col-12 col-md-4">
                 <label class="form-label small fw-bold"><i class="bi bi-diagram-3-fill text-primary me-1"></i>Diresaun Nasionál <span class="text-muted fw-normal" style="font-size: 0.75rem;">(Opcional)</span></label>
-                <select name="diresaun_nacional" id="diresaun_nacional" class="form-select @error('diresaun_nacional') is-invalid @enderror">
-                    <option value="">-- Hili Diresaun Nasionál (Se Iha / Opcional) --</option>
-                    @php $dnMatched = false; @endphp
-                    @if(!empty($curDg) && !empty($availDns))
-                        @foreach($availDns as $dnName)
-                            @php
-                                $isSel = (strcasecmp((string)$curDn, (string)$dnName) === 0 || stripos($dnName, (string)$curDn) !== false || stripos((string)$curDn, $dnName) !== false);
-                                if ($isSel) $dnMatched = true;
-                            @endphp
-                            <option value="{{ $dnName }}" {{ $isSel ? 'selected' : '' }}>{{ $dnName }}</option>
-                        @endforeach
+                @if(!empty($scopedDn))
+                    <select id="diresaun_nacional" class="form-select bg-light text-muted fw-bold @error('diresaun_nacional') is-invalid @enderror" disabled style="cursor: not-allowed;" title="Diresaun Nasionál labele edita (tuir konta Admin DNRH)">
+                        <option value="{{ $scopedDn }}" selected>{{ $scopedDn }}</option>
+                    </select>
+                    <input type="hidden" name="diresaun_nacional" value="{{ $scopedDn }}">
+                @else
+                    <select name="diresaun_nacional" id="diresaun_nacional" class="form-select @error('diresaun_nacional') is-invalid @enderror">
+                        <option value="">-- Hili Diresaun Nasionál (Se Iha / Opcional) --</option>
+                        @php $dnMatched = false; @endphp
+                        @if(!empty($curDg) && !empty($availDns))
+                            @foreach($availDns as $dnName)
+                                @php
+                                    $isSel = (strcasecmp((string)$curDn, (string)$dnName) === 0 || stripos($dnName, (string)$curDn) !== false || stripos((string)$curDn, $dnName) !== false);
+                                    if ($isSel) $dnMatched = true;
+                                @endphp
+                                <option value="{{ $dnName }}" {{ $isSel ? 'selected' : '' }}>{{ $dnName }}</option>
+                            @endforeach
+                        @else
+                            @foreach($orgTree ?? [] as $dgName => $dns)
+                                <optgroup label="{{ $dgName }}">
+                                    @foreach(array_keys($dns) as $dnName)
+                                        @php
+                                            $isSel = (strcasecmp((string)$curDn, (string)$dnName) === 0 || stripos($dnName, (string)$curDn) !== false || stripos((string)$curDn, $dnName) !== false);
+                                            if ($isSel) $dnMatched = true;
+                                        @endphp
+                                        <option value="{{ $dnName }}" {{ $isSel ? 'selected' : '' }}>{{ $dnName }}</option>
+                                    @endforeach
+                                </optgroup>
+                            @endforeach
+                        @endif
+                        @if(!empty($curDn) && !$dnMatched)
+                            <option value="{{ $curDn }}" selected>{{ $curDn }} (Dadus Atual)</option>
+                        @endif
+                    </select>
+                @endif
+                <small class="text-muted" style="font-size: 0.73rem;">
+                    @if(!empty($scopedDn))
+                        <i class="bi bi-lock-fill text-warning me-1"></i>Kampu ne'e xaveadu (la bele edita) tuir ita-nia Diresaun Nasionál.
                     @else
-                        @foreach($orgTree ?? [] as $dgName => $dns)
-                            <optgroup label="{{ $dgName }}">
-                                @foreach(array_keys($dns) as $dnName)
-                                    @php
-                                        $isSel = (strcasecmp((string)$curDn, (string)$dnName) === 0 || stripos($dnName, (string)$curDn) !== false || stripos((string)$curDn, $dnName) !== false);
-                                        if ($isSel) $dnMatched = true;
-                                    @endphp
-                                    <option value="{{ $dnName }}" {{ $isSel ? 'selected' : '' }}>{{ $dnName }}</option>
-                                @endforeach
-                            </optgroup>
-                        @endforeach
+                        Opcional: Bele mamuk se funsionáriu subordina diretu ba Diresaun Jerál / Gabinete.
                     @endif
-                    @if(!empty($curDn) && !$dnMatched)
-                        <option value="{{ $curDn }}" selected>{{ $curDn }} (Dadus Atual)</option>
-                    @endif
-                </select>
-                <small class="text-muted" style="font-size: 0.73rem;">Opcional: Bele mamuk se funsionáriu subordina diretu ba Diresaun Jerál / Gabinete.</small>
+                </small>
             </div>
 
             <!-- Departamentu (Cascade Level 3) -->
@@ -1953,8 +1979,9 @@ function initEditScript() {
     const depSelect = document.getElementById('departamento');
     const secSelect = document.getElementById('seccao');
 
-    let initialDg = '{{ old("diresaun_geral", $funcionario->diresaun_geral) }}';
-    const initialDn = '{{ old("diresaun_nacional", $funcionario->diresaun_nacional) }}';
+    let initialDg = @json(old('diresaun_geral', $scopedDg ?? $funcionario->diresaun_geral));
+    const initialDn = @json(old('diresaun_nacional', $scopedDn ?? $funcionario->diresaun_nacional));
+    const lockedDn = @json($scopedDn ?? '');
     const initialDep = '{{ old("departamento", $funcionario->departamento ?? $funcionario->departamentu) }}';
     const initialSec = '{{ old("seccao", $funcionario->seccao ?? "") }}';
 
@@ -1979,6 +2006,17 @@ function initEditScript() {
         function populateDiresoens(preserveSelection = false) {
             const selectedDg = dgSelect.value;
             const targetDn = preserveSelection ? (dnSelect.value || resolvedDn || initialDn) : '';
+
+            if (lockedDn) {
+                dnSelect.innerHTML = '';
+                const opt = document.createElement('option');
+                opt.value = lockedDn;
+                opt.textContent = lockedDn;
+                opt.selected = true;
+                dnSelect.appendChild(opt);
+                populateDepartamentos(preserveSelection);
+                return;
+            }
 
             dnSelect.innerHTML = '<option value="">-- Hili Diresaun Nasionál (Se Iha / Opcional) --</option>';
 

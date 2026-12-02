@@ -24,7 +24,7 @@ class DashboardController extends Controller
         $d = (int)$today->day;
         $isLeap = $today->isLeapYear();
 
-        $aniversariosOhin = Funcionario::whereNotNull('data_moris')
+        $aniversariosOhin = Funcionario::visibleToUser($user)->whereNotNull('data_moris')
             ->where(function ($q) use ($m, $d, $isLeap) {
                 $q->whereMonth('data_moris', $m);
                 if ($m === 2 && $d === 28 && !$isLeap) {
@@ -63,25 +63,26 @@ class DashboardController extends Controller
             return view('dashboard.user', compact('funcionario', 'aniversariosOhin', 'papanNotices'));
         }
 
-        // Superadmin & Admin: hatudu estatístika jerál ministériu nian
-        $totalFuncionarios = Funcionario::count();
-        $totalMane = Funcionario::where('sexo', 'MANE')->count();
-        $totalFeto = Funcionario::where('sexo', 'FETO')->count();
-        $totalPermanente = Funcionario::where('relasaun_juridiku', 'Permanente')->count();
-        $totalKontratu = Funcionario::where('relasaun_juridiku', '!=', 'Permanente')->count();
+        // Superadmin & Admin (filtered by Diresaun scope if assigned on Admin): estatístika funsionáriu
+        $baseEmpQuery = Funcionario::visibleToUser($user);
+        $totalFuncionarios = (clone $baseEmpQuery)->count();
+        $totalMane = (clone $baseEmpQuery)->where('sexo', 'MANE')->count();
+        $totalFeto = (clone $baseEmpQuery)->where('sexo', 'FETO')->count();
+        $totalPermanente = (clone $baseEmpQuery)->where('relasaun_juridiku', 'Permanente')->count();
+        $totalKontratu = (clone $baseEmpQuery)->where('relasaun_juridiku', '!=', 'Permanente')->count();
         $totalCursos = CursoFormacao::count();
         $totalArquivos = ArquivoEletronico::count() + InformacaoLegal::count();
         $totalUsers = User::count();
 
         // Distribution by Grau
-        $grauStats = Funcionario::select('grau', DB::raw('count(*) as total'))
+        $grauStats = (clone $baseEmpQuery)->select('grau', DB::raw('count(*) as total'))
             ->whereNotNull('grau')
             ->groupBy('grau')
             ->orderBy('grau')
             ->get();
 
         // Distribution by Municipality (Hela fatin)
-        $municipioStats = Funcionario::select('municipio_hela', DB::raw('count(*) as total'))
+        $municipioStats = (clone $baseEmpQuery)->select('municipio_hela', DB::raw('count(*) as total'))
             ->whereNotNull('municipio_hela')
             ->groupBy('municipio_hela')
             ->orderByDesc('total')
@@ -89,10 +90,12 @@ class DashboardController extends Controller
             ->get();
 
         // Recent 5 employees
-        $recentFuncionarios = Funcionario::orderByDesc('id')->take(5)->get();
+        $recentFuncionarios = (clone $baseEmpQuery)->orderByDesc('id')->take(5)->get();
 
         // Recent placements
-        $recentColocacoes = Colocacao::with('funcionario')->orderByDesc('id')->take(5)->get();
+        $recentColocacoes = Colocacao::with('funcionario')
+            ->whereHas('funcionario', fn($q) => Funcionario::applyUserScope($q, $user))
+            ->orderByDesc('id')->take(5)->get();
 
         // Recent legal information
         $recentLegais = InformacaoLegal::orderBy('id')->take(4)->get();

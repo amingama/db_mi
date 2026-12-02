@@ -80,6 +80,16 @@
                             <span class="badge bg-danger"><i class="bi bi-shield-fill-check me-1"></i>Super Admin</span>
                         @elseif($u->role === 'admin')
                             <span class="badge bg-primary"><i class="bi bi-person-badge-fill me-1"></i>Admin</span>
+                            @if($u->diresaun_geral || $u->diresaun_nacional)
+                                <div class="text-muted mt-1" style="font-size: 0.72rem; line-height: 1.25;">
+                                    @if($u->diresaun_geral)
+                                        <div><i class="bi bi-buildings me-1"></i>{{ $u->diresaun_geral }}</div>
+                                    @endif
+                                    @if($u->diresaun_nacional)
+                                        <div><i class="bi bi-diagram-3 me-1"></i>{{ $u->diresaun_nacional }}</div>
+                                    @endif
+                                </div>
+                            @endif
                         @else
                             <span class="badge bg-success"><i class="bi bi-person-check-fill me-1"></i>User</span>
                         @endif
@@ -151,12 +161,18 @@
                                             </div>
                                             <div class="mb-3">
                                                 <label class="form-label small fw-bold">Papél / Nível Acessu *</label>
-                                                <select name="role" class="form-select" required>
+                                                <select name="role" class="form-select" data-role-select required>
                                                     <option value="superadmin" {{ $u->role === 'superadmin' ? 'selected' : '' }}>Super Admin (Acessu Totál)</option>
                                                     <option value="admin" {{ $u->role === 'admin' ? 'selected' : '' }}>Admin (Administrador DNRH)</option>
                                                     <option value="user" {{ $u->role === 'user' ? 'selected' : '' }}>User (Utilizador Konsulta)</option>
                                                 </select>
                                             </div>
+                                            @include('users.partials.admin_diresaun_fields', [
+                                                'selectedRole' => $u->role,
+                                                'selectedDg' => $u->diresaun_geral,
+                                                'selectedDn' => $u->diresaun_nacional,
+                                                'diresoensGerais' => $diresoensGerais,
+                                            ])
                                             <div class="mb-3">
                                                 <label class="form-label small fw-bold">Ligasaun Númeru ID Funsionáriu</label>
                                                 <select name="employee_id" class="form-select">
@@ -368,12 +384,18 @@
                     </div>
                     <div class="mb-3">
                         <label class="form-label small fw-bold">Papél / Nível Acessu *</label>
-                        <select name="role" class="form-select" required>
+                        <select name="role" class="form-select" data-role-select required>
                             <option value="user" selected>User (Utilizador Konsulta - Read-Only)</option>
                             <option value="admin">Admin (Administrador DNRH - Kria & Edita)</option>
                             <option value="superadmin">Super Admin (Acessu Totál & Konfigurasaun)</option>
                         </select>
                     </div>
+                    @include('users.partials.admin_diresaun_fields', [
+                        'selectedRole' => 'user',
+                        'selectedDg' => '',
+                        'selectedDn' => '',
+                        'diresoensGerais' => $diresoensGerais,
+                    ])
                     <div class="mb-3">
                         <label class="form-label small fw-bold">Ligasaun Númeru ID Funsionáriu</label>
                         <select name="employee_id" class="form-select">
@@ -402,3 +424,121 @@
     </div>
 </div>
 @endsection
+
+@push('scripts')
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const ALL_DG = 'Todas Diresaun Jerál';
+    const ALL_DN = 'Todas Diresaun Nasionál';
+    const orgTree = @json($orgTree ?? []);
+    const dnToDg = @json($dnToDg ?? []);
+
+    function populateDnOptions(dgSelect, dnSelect, targetDn) {
+        const selectedDg = dgSelect.value;
+        dnSelect.innerHTML = '';
+
+        const allOpt = document.createElement('option');
+        allOpt.value = ALL_DN;
+        allOpt.textContent = '-- Hotu-hotu (Todas Diresaun Nasionál) --';
+        dnSelect.appendChild(allOpt);
+
+        let matched = false;
+
+        if (selectedDg && selectedDg !== ALL_DG && Object.prototype.hasOwnProperty.call(orgTree, selectedDg)) {
+            const dns = orgTree[selectedDg] || [];
+            if (dns.length === 0) {
+                const emptyOpt = document.createElement('option');
+                emptyOpt.value = '';
+                emptyOpt.disabled = true;
+                emptyOpt.textContent = '-- La iha Diresaun Nasionál iha Diresaun Jerál ne\'e --';
+                dnSelect.appendChild(emptyOpt);
+            } else {
+                dns.forEach(function (dn) {
+                    const opt = document.createElement('option');
+                    opt.value = dn;
+                    opt.textContent = dn;
+                    if (targetDn && dn === targetDn) {
+                        opt.selected = true;
+                        matched = true;
+                    }
+                    dnSelect.appendChild(opt);
+                });
+            }
+        } else {
+            Object.keys(orgTree).forEach(function (dgName) {
+                const dns = orgTree[dgName] || [];
+                if (dns.length > 0) {
+                    const group = document.createElement('optgroup');
+                    group.label = dgName;
+                    dns.forEach(function (dn) {
+                        const opt = document.createElement('option');
+                        opt.value = dn;
+                        opt.textContent = dn;
+                        if (targetDn && dn === targetDn) {
+                            opt.selected = true;
+                            matched = true;
+                        }
+                        group.appendChild(opt);
+                    });
+                    dnSelect.appendChild(group);
+                }
+            });
+        }
+
+        if (!matched) {
+            allOpt.selected = true;
+        }
+    }
+
+    function initAdminDiresaunScope(formEl) {
+        const roleSelect = formEl.querySelector('[data-role-select]');
+        const group = formEl.querySelector('[data-admin-diresaun-group]');
+        const dgSelect = formEl.querySelector('[data-dg-select]');
+        const dnSelect = formEl.querySelector('[data-dn-select]');
+
+        if (!roleSelect || !group || !dgSelect || !dnSelect) {
+            return;
+        }
+
+        function syncVisibilityAndCascade(useInitial) {
+            const isAdmin = roleSelect.value === 'admin';
+            group.classList.toggle('d-none', !isAdmin);
+            dgSelect.disabled = !isAdmin;
+            dnSelect.disabled = !isAdmin;
+
+            if (isAdmin) {
+                const desiredDn = useInitial
+                    ? (dnSelect.dataset.initialDn || dnSelect.value || ALL_DN)
+                    : (dnSelect.value || ALL_DN);
+                populateDnOptions(dgSelect, dnSelect, desiredDn);
+                if (useInitial) {
+                    dnSelect.dataset.initialDn = '';
+                }
+            }
+        }
+
+        roleSelect.addEventListener('change', function () {
+            syncVisibilityAndCascade(false);
+        });
+
+        dgSelect.addEventListener('change', function () {
+            populateDnOptions(dgSelect, dnSelect, dnSelect.value);
+        });
+
+        dnSelect.addEventListener('change', function () {
+            const chosenDn = dnSelect.value;
+            if (chosenDn && chosenDn !== ALL_DN && dnToDg[chosenDn]) {
+                if (!dgSelect.value || dgSelect.value === ALL_DG) {
+                    dgSelect.value = dnToDg[chosenDn];
+                    populateDnOptions(dgSelect, dnSelect, chosenDn);
+                }
+            }
+        });
+
+        syncVisibilityAndCascade(true);
+    }
+
+    document.querySelectorAll('form').forEach(initAdminDiresaunScope);
+});
+</script>
+@endpush

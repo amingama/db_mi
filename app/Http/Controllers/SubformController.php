@@ -56,6 +56,9 @@ class SubformController extends Controller
     public function store(Request $request, $id, $type)
     {
         $funcionario = Funcionario::findOrFail($id);
+        if (auth()->check() && !auth()->user()->canAccessFuncionario($funcionario)) {
+            abort(403, 'Aksesu la autorizadu. Funsionáriu ne\'e la pertense ba ita-nia Diresaun.');
+        }
         $config = $this->getModelAndTable($type);
 
         if (!$config) {
@@ -128,6 +131,9 @@ class SubformController extends Controller
     public function update(Request $request, $id, $type, $recordId)
     {
         $funcionario = Funcionario::findOrFail($id);
+        if (auth()->check() && !auth()->user()->canAccessFuncionario($funcionario)) {
+            abort(403, 'Aksesu la autorizadu. Funsionáriu ne\'e la pertense ba ita-nia Diresaun.');
+        }
         $config = $this->getModelAndTable($type);
 
         if (!$config) {

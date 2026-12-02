@@ -62,6 +62,45 @@ class Funcionario extends Model
         $this->attributes['nacionalidade'] = !empty($value) ? $value : 'Timorense';
     }
 
+    /**
+     * Restrict an Eloquent or Query Builder query on the employees table according to user role & Diresaun scope.
+     */
+    public static function applyUserScope($query, ?User $user, string $tablePrefix = '')
+    {
+        if (!$user) {
+            return $query;
+        }
+
+        $col = fn(string $name) => $tablePrefix !== '' ? "{$tablePrefix}.{$name}" : $name;
+
+        if ($user->isUser()) {
+            $empId = $user->employee_id ?? '---';
+            return $query->where(function ($q) use ($col, $empId) {
+                $q->where($col('numero_id'), $empId)
+                  ->orWhere($col('id'), $empId);
+            });
+        }
+
+        if ($user->role === 'admin') {
+            if (($dg = $user->getScopedDiresaunGeral()) !== null) {
+                $query->where($col('diresaun_geral'), $dg);
+            }
+            if (($dn = $user->getScopedDiresaunNacional()) !== null) {
+                $query->where($col('diresaun_nacional'), $dn);
+            }
+        }
+
+        return $query;
+    }
+
+    /**
+     * Local Eloquent scope restricting visible employees for the given user.
+     */
+    public function scopeVisibleToUser($query, ?User $user)
+    {
+        return self::applyUserScope($query, $user);
+    }
+
     public function getProfileCompletion(): array
     {
         $fields = [

@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Funcionario;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schema;
@@ -24,6 +25,9 @@ class DashboardEstatistikuController extends Controller
      */
     private function applyFilters($query, Request $request, string $table)
     {
+        // Automatically enforce role / Admin Diresaun scoping before global filters
+        Funcionario::applyUserScope($query, auth()->user());
+
         $exactMap = [
             'diresaun_geral'    => 'diresaun_geral',
             'diresaun_nacional' => 'diresaun_nacional',
@@ -111,6 +115,8 @@ class DashboardEstatistikuController extends Controller
                 ->whereNotNull($col)
                 ->where($col, '!=', '');
 
+            Funcionario::applyUserScope($q, auth()->user());
+
             foreach ($parentFilters as $pCol => $pVal) {
                 if ($pVal !== null && $pVal !== '' && $pVal !== '__EMPTY__' && Schema::hasColumn($table, $pCol)) {
                     $q->where($pCol, $pVal);
@@ -128,8 +134,9 @@ class DashboardEstatistikuController extends Controller
 
         $years = [];
         if (Schema::hasColumn($table, 'data_comesa_servisu')) {
-            $years = DB::table($table)
-                ->whereNotNull('data_comesa_servisu')
+            $yearsQuery = DB::table($table)->whereNotNull('data_comesa_servisu');
+            Funcionario::applyUserScope($yearsQuery, auth()->user());
+            $years = $yearsQuery
                 ->selectRaw('DISTINCT YEAR(data_comesa_servisu) as yr')
                 ->orderByDesc('yr')
                 ->pluck('yr')
@@ -575,6 +582,11 @@ class DashboardEstatistikuController extends Controller
 
         if (!$record) {
             return response()->json(['message' => 'Dadus la hetan.'], 404);
+        }
+
+        $user = auth()->user();
+        if ($user && !$user->canAccessFuncionario($record)) {
+            return response()->json(['message' => 'Aksesu la autorizadu ba dadus Diresaun seluk.'], 403);
         }
 
         return response()->json([

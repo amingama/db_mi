@@ -513,31 +513,43 @@
             <div class="col-12 col-md-4">
                 <label class="form-label small fw-bold"><i class="bi bi-buildings-fill text-primary me-1"></i>Diresaun Jerál / Gabinete *</label>
                 <select name="diresaun_geral" id="diresaun_geral" class="form-select @error('diresaun_geral') is-invalid @enderror" required>
-                    <option value="">-- Hili Diresaun Jerál / Gabinete --</option>
-                    @if(isset($diresoensGerais))
-                        @foreach($diresoensGerais as $dg)
-                            <option value="{{ $dg->naran }}" {{ old('diresaun_geral') == $dg->naran ? 'selected' : '' }}>
-                                {{ $dg->naran }}
+                    @if(!empty($scopedDg))
+                        <option value="{{ $scopedDg }}" selected>{{ $scopedDg }}</option>
+                    @else
+                        <option value="">-- Hili Diresaun Jerál / Gabinete --</option>
+                        @if(isset($diresoensGerais))
+                            @foreach($diresoensGerais as $dg)
+                                <option value="{{ $dg->naran }}" {{ old('diresaun_geral') == $dg->naran ? 'selected' : '' }}>
+                                    {{ $dg->naran }}
+                                </option>
+                            @endforeach
+                            <option value="Diretu ba Ministériu / Gabinete" {{ old('diresaun_geral') == 'Diretu ba Ministériu / Gabinete' ? 'selected' : '' }}>
+                                Diretu ba Ministériu / Gabinete
                             </option>
-                        @endforeach
-                        <option value="Diretu ba Ministériu / Gabinete" {{ old('diresaun_geral') == 'Diretu ba Ministériu / Gabinete' ? 'selected' : '' }}>
-                            Diretu ba Ministériu / Gabinete
-                        </option>
+                        @endif
                     @endif
                 </select>
                 @error('diresaun_geral')
                     <div class="invalid-feedback">{{ $message }}</div>
                 @enderror
-                <small class="text-muted" style="font-size: 0.73rem;">Kampu obrigatóriu tuir estrutura ministériu.</small>
+                <small class="text-muted" style="font-size: 0.73rem;">
+                    {{ !empty($scopedDg) ? 'Definidu automatikamente tuir ita-nia Diresaun Jerál (Admin DNRH).' : 'Kampu obrigatóriu tuir estrutura ministériu.' }}
+                </small>
             </div>
 
             <!-- Diresaun Nasionál (Cascade Level 2) -->
             <div class="col-12 col-md-4">
                 <label class="form-label small fw-bold"><i class="bi bi-diagram-3-fill text-primary me-1"></i>Diresaun Nasionál <span class="text-muted fw-normal" style="font-size: 0.75rem;">(Opcional)</span></label>
                 <select name="diresaun_nacional" id="diresaun_nacional" class="form-select @error('diresaun_nacional') is-invalid @enderror">
-                    <option value="">-- Hili Diresaun Nasionál (Se Iha / Opcional) --</option>
+                    @if(!empty($scopedDn))
+                        <option value="{{ $scopedDn }}" selected>{{ $scopedDn }}</option>
+                    @else
+                        <option value="">-- Hili Diresaun Nasionál (Se Iha / Opcional) --</option>
+                    @endif
                 </select>
-                <small class="text-muted" style="font-size: 0.73rem;">Opcional: Bele mamuk se funsionáriu subordina diretu ba Diresaun Jerál / Gabinete.</small>
+                <small class="text-muted" style="font-size: 0.73rem;">
+                    {{ !empty($scopedDn) ? 'Definidu automatikamente tuir ita-nia Diresaun Nasionál (Admin DNRH).' : 'Opcional: Bele mamuk se funsionáriu subordina diretu ba Diresaun Jerál / Gabinete.' }}
+                </small>
             </div>
 
             <!-- Departamentu (Cascade Level 3) -->
@@ -1750,8 +1762,9 @@ function initCreateScript() {
     const dnSelect  = document.getElementById('diresaun_nacional');
     const depSelect = document.getElementById('departamento');
     const secSelect = document.getElementById('seccao');
-    const initialDg  = '{{ old("diresaun_geral") }}';
-    const initialDn  = '{{ old("diresaun_nacional") }}';
+    const initialDg  = @json(old('diresaun_geral', $scopedDg ?? ''));
+    const initialDn  = @json(old('diresaun_nacional', $scopedDn ?? ''));
+    const lockedDn   = @json($scopedDn ?? '');
     const initialDep = '{{ old("departamento") }}';
     const initialSec = '{{ old("seccao") }}';
 
@@ -1759,6 +1772,17 @@ function initCreateScript() {
         function populateDiresoens(preserveSelection = false) {
             const selectedDg = dgSelect.value;
             const currentSelectedDn = preserveSelection ? (dnSelect.value || initialDn) : '';
+
+            if (lockedDn) {
+                dnSelect.innerHTML = '';
+                const opt = document.createElement('option');
+                opt.value = lockedDn;
+                opt.textContent = lockedDn;
+                opt.selected = true;
+                dnSelect.appendChild(opt);
+                populateDepartamentos(preserveSelection);
+                return;
+            }
 
             dnSelect.innerHTML = '<option value="">-- Hili Diresaun Nasionál (Se Iha / Opcional) --</option>';
 

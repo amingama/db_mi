@@ -15,16 +15,7 @@ class RelatorioController extends Controller
     public function index(Request $request)
     {
         $user = auth()->user();
-        $query = Funcionario::query();
-
-        // Se Utilizador baibain (role 'user'), filtra de'it ba nia dadus rasik
-        if ($user->isUser()) {
-            $empId = $user->employee_id ?? '---';
-            $query->where(function ($q) use ($empId) {
-                $q->where('numero_id', $empId)
-                  ->orWhere('id', $empId);
-            });
-        }
+        $query = Funcionario::visibleToUser($user);
 
         if ($request->filled('buka')) {
             $search = $request->buka;
@@ -57,9 +48,9 @@ class RelatorioController extends Controller
 
         $funcionarios = $query->orderBy('naran_kompletu')->get();
 
-        $municipiosList = Funcionario::whereNotNull('municipio_hela')->distinct()->pluck('municipio_hela')->sort();
-        $regimesList = Funcionario::whereNotNull('relasaun_juridiku')->distinct()->pluck('relasaun_juridiku')->sort();
-        $grausList = Funcionario::whereNotNull('grau')->distinct()->pluck('grau')->sort();
+        $municipiosList = Funcionario::visibleToUser($user)->whereNotNull('municipio_hela')->distinct()->pluck('municipio_hela')->sort();
+        $regimesList = Funcionario::visibleToUser($user)->whereNotNull('relasaun_juridiku')->distinct()->pluck('relasaun_juridiku')->sort();
+        $grausList = Funcionario::visibleToUser($user)->whereNotNull('grau')->distinct()->pluck('grau')->sort();
 
         return view('relatorios.index', compact('funcionarios', 'municipiosList', 'regimesList', 'grausList'));
     }
@@ -67,16 +58,7 @@ class RelatorioController extends Controller
     public function exportExcel(Request $request)
     {
         $user = auth()->user();
-        $query = Funcionario::query();
-
-        // Se Utilizador baibain (role 'user'), esporta de'it nia dadus rasik
-        if ($user->isUser()) {
-            $empId = $user->employee_id ?? '---';
-            $query->where(function ($q) use ($empId) {
-                $q->where('numero_id', $empId)
-                  ->orWhere('id', $empId);
-            });
-        }
+        $query = Funcionario::visibleToUser($user);
 
         if ($request->filled('buka')) {
             $search = $request->buka;
@@ -172,16 +154,7 @@ class RelatorioController extends Controller
     public function exportPdf(Request $request)
     {
         $user = auth()->user();
-        $query = Funcionario::query();
-
-        // Se Utilizador baibain (role 'user'), esporta de'it nia dadus rasik
-        if ($user->isUser()) {
-            $empId = $user->employee_id ?? '---';
-            $query->where(function ($q) use ($empId) {
-                $q->where('numero_id', $empId)
-                  ->orWhere('id', $empId);
-            });
-        }
+        $query = Funcionario::visibleToUser($user);
 
         if ($request->filled('buka')) {
             $search = $request->buka;
@@ -224,6 +197,10 @@ class RelatorioController extends Controller
             'contactosEmergencia',
             'promocoesGerais',
         ])->findOrFail($id);
+
+        if ($user && !$user->canAccessFuncionario($funcionario)) {
+            abort(403, 'Aksesu la autorizadu. Funsionáriu ne\'e la pertense ba ita-nia Diresaun.');
+        }
 
         return view('relatorios.ficha_pdf', compact('funcionario'));
     }

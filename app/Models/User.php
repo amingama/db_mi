@@ -12,6 +12,9 @@ class User extends Authenticatable
     /** @use HasFactory<\Database\Factories\UserFactory> */
     use HasFactory, Notifiable;
 
+    public const ALL_DIRESAUN_GERAL = 'Todas Diresaun Jerál';
+    public const ALL_DIRESAUN_NACIONAL = 'Todas Diresaun Nasionál';
+
     /**
      * The attributes that are mass assignable.
      *
@@ -24,6 +27,8 @@ class User extends Authenticatable
         'password',
         'role',
         'employee_id',
+        'diresaun_geral',
+        'diresaun_nacional',
         'status',
         'presence_status',
         'last_seen_at',
@@ -73,6 +78,82 @@ class User extends Authenticatable
     public function isUser(): bool
     {
         return $this->role === 'user';
+    }
+
+    /**
+     * Active Diresaun Jerál scope for 'admin' accounts (null = unrestricted / all).
+     */
+    public function getScopedDiresaunGeral(): ?string
+    {
+        if ($this->role !== 'admin') {
+            return null;
+        }
+        $val = trim((string) $this->diresaun_geral);
+        if ($val === '' || strcasecmp($val, self::ALL_DIRESAUN_GERAL) === 0) {
+            return null;
+        }
+        return $val;
+    }
+
+    /**
+     * Active Diresaun Nasionál scope for 'admin' accounts (null = unrestricted / all).
+     */
+    public function getScopedDiresaunNacional(): ?string
+    {
+        if ($this->role !== 'admin') {
+            return null;
+        }
+        $val = trim((string) $this->diresaun_nacional);
+        if ($val === '' || strcasecmp($val, self::ALL_DIRESAUN_NACIONAL) === 0) {
+            return null;
+        }
+        return $val;
+    }
+
+    public function hasDiresaunScope(): bool
+    {
+        return $this->getScopedDiresaunGeral() !== null || $this->getScopedDiresaunNacional() !== null;
+    }
+
+    /**
+     * Check whether this user is allowed to view/manage a given Funcionario record (or stdClass row).
+     */
+    public function canAccessFuncionario(object $funcionario): bool
+    {
+        if ($this->isSuperAdmin()) {
+            return true;
+        }
+
+        if ($this->isUser()) {
+            $myRec = $this->getFuncionarioRecord();
+            if (!$myRec) {
+                return false;
+            }
+            return (isset($funcionario->id) && (int) $funcionario->id === (int) $myRec->id)
+                || (isset($funcionario->numero_id) && (string) $funcionario->numero_id === (string) $myRec->numero_id);
+        }
+
+        if ($this->role === 'admin') {
+            $dg = $this->getScopedDiresaunGeral();
+            if ($dg !== null) {
+                $empDg = trim((string) ($funcionario->diresaun_geral ?? ''));
+                if (mb_strtolower($empDg, 'UTF-8') !== mb_strtolower($dg, 'UTF-8')) {
+                    return false;
+                }
+            }
+
+            $dn = $this->getScopedDiresaunNacional();
+            if ($dn !== null) {
+                $empDn = trim((string) ($funcionario->diresaun_nacional ?? ''));
+                if (mb_strtolower($empDn, 'UTF-8') !== mb_strtolower($dn, 'UTF-8')) {
+                    return false;
+                }
+            }
+
+            return true;
+        }
+
+        return false;
     }
 
     public function funcionario()

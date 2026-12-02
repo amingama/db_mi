@@ -37,7 +37,8 @@ class LoronMorisController extends Controller
         ];
 
         // Base query with optional filters
-        $query = Funcionario::whereNotNull('data_moris');
+        $user = auth()->user();
+        $query = Funcionario::visibleToUser($user)->whereNotNull('data_moris');
 
         if ($request->filled('search')) {
             $s = trim($request->search);
@@ -135,15 +136,15 @@ class LoronMorisController extends Controller
         $totalSemana = $aniversariosSemana->count();
         $totalFulanNe = $aniversariosFulan->count();
         $totalFulanTuirmai = $aniversariosTuirmai->count();
-        $totalRegistadu = Funcionario::whereNotNull('data_moris')->count();
+        $totalRegistadu = Funcionario::visibleToUser($user)->whereNotNull('data_moris')->count();
 
         // Dropdown references for filtering
-        $diresoensList = Funcionario::whereNotNull('diresaun_nacional')
+        $diresoensList = Funcionario::visibleToUser($user)->whereNotNull('diresaun_nacional')
             ->distinct()
             ->orderBy('diresaun_nacional')
             ->pluck('diresaun_nacional');
 
-        $departamentosList = Funcionario::whereNotNull('departamento')
+        $departamentosList = Funcionario::visibleToUser($user)->whereNotNull('departamento')
             ->distinct()
             ->orderBy('departamento')
             ->pluck('departamento');

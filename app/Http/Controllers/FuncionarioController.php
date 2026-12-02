@@ -25,16 +25,7 @@ class FuncionarioController extends Controller
     public function index(Request $request)
     {
         $user = auth()->user();
-        $query = Funcionario::query();
-
-        // Se Utilizador baibain (role 'user'), filtra de'it ba nia dadus rasik
-        if ($user->isUser()) {
-            $empId = $user->employee_id ?? '---';
-            $query->where(function ($q) use ($empId) {
-                $q->where('numero_id', $empId)
-                  ->orWhere('id', $empId);
-            });
-        }
+        $query = Funcionario::visibleToUser($user);
 
         if ($request->filled('buka')) {
             $search = $request->buka;
@@ -70,10 +61,10 @@ class FuncionarioController extends Controller
 
         $funcionarios = $query->orderBy('naran_kompletu')->paginate(12)->withQueryString();
 
-        // Reference lists for filter dropdowns
-        $municipiosList = Funcionario::whereNotNull('municipio_hela')->distinct()->pluck('municipio_hela')->sort();
-        $regimesList = Funcionario::whereNotNull('relasaun_juridiku')->distinct()->pluck('relasaun_juridiku')->sort();
-        $grausList = Funcionario::whereNotNull('grau')->distinct()->pluck('grau')->sort();
+        // Reference lists for filter dropdowns (scoped to visible employees)
+        $municipiosList = Funcionario::visibleToUser($user)->whereNotNull('municipio_hela')->distinct()->pluck('municipio_hela')->sort();
+        $regimesList = Funcionario::visibleToUser($user)->whereNotNull('relasaun_juridiku')->distinct()->pluck('relasaun_juridiku')->sort();
+        $grausList = Funcionario::visibleToUser($user)->whereNotNull('grau')->distinct()->pluck('grau')->sort();
 
         return view('funcionarios.index', compact('funcionarios', 'municipiosList', 'regimesList', 'grausList'));
     }
@@ -114,6 +105,10 @@ class FuncionarioController extends Controller
             'licencas',
             'pais',
         ])->findOrFail($id);
+
+        if ($user && !$user->canAccessFuncionario($funcionario)) {
+            abort(403, 'Aksesu la autorizadu. Funsionáriu ne\'e la pertense ba ita-nia Diresaun.');
+        }
 
         return view('funcionarios.show', compact('funcionario'));
     }
@@ -352,17 +347,37 @@ class FuncionarioController extends Controller
         ];
     }
 
+    private function enforceUserDiresaunScope(Request $request): void
+    {
+        $user = auth()->user();
+        if (!$user) {
+            return;
+        }
+        if (($scopedDg = $user->getScopedDiresaunGeral()) !== null) {
+            $request->merge(['diresaun_geral' => $scopedDg]);
+        }
+        if (($scopedDn = $user->getScopedDiresaunNacional()) !== null) {
+            $request->merge(['diresaun_nacional' => $scopedDn]);
+        }
+    }
+
     public function create()
     {
+        $user = auth()->user();
         $org = $this->getOrgTreeData();
         $formData = $this->getFormDataFiles();
         $masterRefs = $this->getMasterRefOptions();
 
-        return view('funcionarios.create', array_merge($org, $formData, $masterRefs));
+        return view('funcionarios.create', array_merge($org, $formData, $masterRefs, [
+            'scopedDg' => $user?->getScopedDiresaunGeral(),
+            'scopedDn' => $user?->getScopedDiresaunNacional(),
+        ]));
     }
 
     public function store(Request $request)
     {
+        $this->enforceUserDiresaunScope($request);
+
         $validated = $request->validate([
             'numero_id' => 'required|string|max:50|unique:funcionarios,numero_id',
             'titlu' => 'nullable|string|max:50',
@@ -730,6 +745,10 @@ class FuncionarioController extends Controller
     public function edit($id)
     {
         $funcionario = Funcionario::with('contactosEmergencia')->findOrFail($id);
+        $user = auth()->user();
+        if ($user && !$user->canAccessFuncionario($funcionario)) {
+            abort(403, 'Aksesu la autorizadu. Funsionáriu ne\'e la pertense ba ita-nia Diresaun.');
+        }
         if (empty($funcionario->naran_kontaktu_emergencia) && $funcionario->contactosEmergencia && $funcionario->contactosEmergencia->count() > 0) {
             $firstContact = $funcionario->contactosEmergencia->first();
             $funcionario->naran_kontaktu_emergencia = $firstContact->naran_kontaktu;
@@ -758,19 +777,26 @@ class FuncionarioController extends Controller
 
         return view('funcionarios.edit', array_merge([
             'funcionario' => $funcionario,
+            'scopedDg'    => $user?->getScopedDiresaunGeral(),
+            'scopedDn'    => $user?->getScopedDiresaunNacional(),
         ], $org, $formData, $masterRefs));
     }
 
     public function update(Request $request, $id)
     {
         $funcionario = Funcionario::findOrFail($id);
-        $isSuperAdmin = auth()->user() && auth()->user()->isSuperAdmin();
+        $user = auth()->user();
+        if ($user && !$user->canAccessFuncionario($funcionario)) {
+            abort(403, 'Aksesu la autorizadu. Funsionáriu ne\'e la pertense ba ita-nia Diresaun.');
+        }
+        $isSuperAdmin = $user && $user->isSuperAdmin();
         $oldNumeroId = $funcionario->numero_id;
 
         // Security RBAC: User and Admin cannot alter numero_id under any circumstances
         if (!$isSuperAdmin) {
             $request->merge(['numero_id' => $oldNumeroId]);
         }
+        $this->enforceUserDiresaunScope($request);
 
         $validated = $request->validate([
             'numero_id' => 'required|string|max:50|unique:funcionarios,numero_id,' . $funcionario->id,
@@ -1216,6 +1242,10 @@ class FuncionarioController extends Controller
     public function destroy($id)
     {
         $funcionario = Funcionario::findOrFail($id);
+        $user = auth()->user();
+        if ($user && !$user->canAccessFuncionario($funcionario)) {
+            abort(403, 'Aksesu la autorizadu. Funsionáriu ne\'e la pertense ba ita-nia Diresaun.');
+        }
         $name = $funcionario->naran_kompletu;
         $numId = $funcionario->numero_id;
 
