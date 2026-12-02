@@ -1,0 +1,34 @@
+﻿[
+    {
+        "NIVEL":  "1",
+        "GRAU":  "G"
+    },
+    {
+        "NIVEL":  "2",
+        "GRAU":  "F"
+    },
+    {
+        "NIVEL":  "3",
+        "GRAU":  "E"
+    },
+    {
+        "NIVEL":  "4",
+        "GRAU":  "D"
+    },
+    {
+        "NIVEL":  "5",
+        "GRAU":  "C"
+    },
+    {
+        "NIVEL":  "6",
+        "GRAU":  "B"
+    },
+    {
+        "NIVEL":  "7",
+        "GRAU":  "A"
+    },
+    {
+        "NIVEL":  "NL",
+        "GRAU":  "-"
+    }
+]

@@ -1,0 +1,4452 @@
+﻿[
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "507",
+        "SubDistrict":  "Tilomar ",
+        "SucoCode":  "190",
+        "Suco":  "Maudemu",
+        "LocationCode":  "507190",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "601",
+        "SubDistrict":  "Atauro ",
+        "SucoCode":  "192",
+        "Suco":  "Beloi",
+        "LocationCode":  "601192",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "601",
+        "SubDistrict":  "Atauro ",
+        "SucoCode":  "193",
+        "Suco":  "Atauro Vila",
+        "LocationCode":  "601193",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "601",
+        "SubDistrict":  "Atauro ",
+        "SucoCode":  "194",
+        "Suco":  "Biqueli",
+        "LocationCode":  "601194",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "601",
+        "SubDistrict":  "Atauro ",
+        "SucoCode":  "195",
+        "Suco":  "Maquili",
+        "LocationCode":  "601195",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "601",
+        "SubDistrict":  "Atauro ",
+        "SucoCode":  "196",
+        "Suco":  "Macadade",
+        "LocationCode":  "601196",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "602",
+        "SubDistrict":  "Cristo Rei",
+        "SucoCode":  "197",
+        "Suco":  "Becora",
+        "LocationCode":  "602197",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "602",
+        "SubDistrict":  "Cristo Rei",
+        "SucoCode":  "198",
+        "Suco":  "Kulu Hun",
+        "LocationCode":  "602198",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "602",
+        "SubDistrict":  "Cristo Rei",
+        "SucoCode":  "199",
+        "Suco":  "Balibar",
+        "LocationCode":  "602199",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "602",
+        "SubDistrict":  "Cristo Rei",
+        "SucoCode":  "200",
+        "Suco":  "Kamea",
+        "LocationCode":  "602200",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "602",
+        "SubDistrict":  "Cristo Rei",
+        "SucoCode":  "201",
+        "Suco":  "Meti-Aut",
+        "LocationCode":  "602201",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "602",
+        "SubDistrict":  "Cristo Rei",
+        "SucoCode":  "202",
+        "Suco":  "Bidau Santana",
+        "LocationCode":  "602202",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "602",
+        "SubDistrict":  "Cristo Rei",
+        "SucoCode":  "203",
+        "Suco":  "Hera",
+        "LocationCode":  "602203",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "603",
+        "SubDistrict":  "Dom Aleixo",
+        "SucoCode":  "204",
+        "Suco":  "Bairo Pite",
+        "LocationCode":  "603204",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "603",
+        "SubDistrict":  "Dom Aleixo",
+        "SucoCode":  "205",
+        "Suco":  "Fatuhada",
+        "LocationCode":  "603205",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "603",
+        "SubDistrict":  "Dom Aleixo",
+        "SucoCode":  "206",
+        "Suco":  "Comoro",
+        "LocationCode":  "603206",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "603",
+        "SubDistrict":  "Dom Aleixo",
+        "SucoCode":  "207",
+        "Suco":  "Kampung Alor",
+        "LocationCode":  "603207",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "604",
+        "SubDistrict":  "Metinaro ",
+        "SucoCode":  "208",
+        "Suco":  "Sabuli",
+        "LocationCode":  "604208",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "604",
+        "SubDistrict":  "Metinaro ",
+        "SucoCode":  "209",
+        "Suco":  "Duyung",
+        "LocationCode":  "604209",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "605",
+        "SubDistrict":  "Nain Feto",
+        "SucoCode":  "210",
+        "Suco":  "Bidau Lecidere",
+        "LocationCode":  "605210",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "605",
+        "SubDistrict":  "Nain Feto",
+        "SucoCode":  "211",
+        "Suco":  "Santa Cruz",
+        "LocationCode":  "605211",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "605",
+        "SubDistrict":  "Nain Feto",
+        "SucoCode":  "212",
+        "Suco":  "Acadiru Hun",
+        "LocationCode":  "605212",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "605",
+        "SubDistrict":  "Nain Feto",
+        "SucoCode":  "213",
+        "Suco":  "Bemori",
+        "LocationCode":  "605213",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "605",
+        "SubDistrict":  "Nain Feto",
+        "SucoCode":  "214",
+        "Suco":  "Lahane Oriental",
+        "LocationCode":  "605214",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "605",
+        "SubDistrict":  "Nain Feto",
+        "SucoCode":  "215",
+        "Suco":  "Gricenfor",
+        "LocationCode":  "605215",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "606",
+        "SubDistrict":  "Vera Cruz ",
+        "SucoCode":  "216",
+        "Suco":  "Vila Verde",
+        "LocationCode":  "606216",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "606",
+        "SubDistrict":  "Vera Cruz ",
+        "SucoCode":  "217",
+        "Suco":  "Lahane Ocidental",
+        "LocationCode":  "606217",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "606",
+        "SubDistrict":  "Vera Cruz ",
+        "SucoCode":  "218",
+        "Suco":  "Caicoli",
+        "LocationCode":  "606218",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "606",
+        "SubDistrict":  "Vera Cruz ",
+        "SucoCode":  "219",
+        "Suco":  "Mascarinhas",
+        "LocationCode":  "606219",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "606",
+        "SubDistrict":  "Vera Cruz ",
+        "SucoCode":  "220",
+        "Suco":  "Dare",
+        "LocationCode":  "606220",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "606",
+        "SubDistrict":  "Vera Cruz ",
+        "SucoCode":  "221",
+        "Suco":  "Motoel",
+        "LocationCode":  "606221",
+        "DistrictCodeText":  "Dil"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "703",
+        "SubDistrict":  "Atsabe ",
+        "SucoCode":  "234",
+        "Suco":  "Atara",
+        "LocationCode":  "703234",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "701",
+        "SubDistrict":  "Letefoho ",
+        "SucoCode":  "223",
+        "Suco":  "Lauana",
+        "LocationCode":  "701223",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "701",
+        "SubDistrict":  "Letefoho ",
+        "SucoCode":  "224",
+        "Suco":  "Haupo",
+        "LocationCode":  "701224",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "702",
+        "SubDistrict":  "Railaco ",
+        "SucoCode":  "225",
+        "Suco":  "Deleco",
+        "LocationCode":  "702225",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "702",
+        "SubDistrict":  "Railaco ",
+        "SucoCode":  "226",
+        "Suco":  "Fatuquero",
+        "LocationCode":  "702226",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "702",
+        "SubDistrict":  "Railaco ",
+        "SucoCode":  "227",
+        "Suco":  "Lihu",
+        "LocationCode":  "702227",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "702",
+        "SubDistrict":  "Railaco ",
+        "SucoCode":  "228",
+        "Suco":  "Matata",
+        "LocationCode":  "702228",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "702",
+        "SubDistrict":  "Railaco ",
+        "SucoCode":  "229",
+        "Suco":  "Railaco Kraik",
+        "LocationCode":  "702229",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "702",
+        "SubDistrict":  "Railaco ",
+        "SucoCode":  "230",
+        "Suco":  "Railako Leten",
+        "LocationCode":  "702230",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "702",
+        "SubDistrict":  "Railaco ",
+        "SucoCode":  "231",
+        "Suco":  "Samaleten",
+        "LocationCode":  "702231",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "702",
+        "SubDistrict":  "Railaco ",
+        "SucoCode":  "232",
+        "Suco":  "Taraso",
+        "LocationCode":  "702232",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "702",
+        "SubDistrict":  "Railaco ",
+        "SucoCode":  "233",
+        "Suco":  "Tokoluli",
+        "LocationCode":  "702233",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "801",
+        "SubDistrict":  "Iliomar ",
+        "SucoCode":  "275",
+        "Suco":  "Iliomar I",
+        "LocationCode":  "801275",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "801",
+        "SubDistrict":  "Iliomar ",
+        "SucoCode":  "276",
+        "Suco":  "Iliomar II",
+        "LocationCode":  "801276",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "801",
+        "SubDistrict":  "Iliomar ",
+        "SucoCode":  "277",
+        "Suco":  "Ailebere",
+        "LocationCode":  "801277",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "801",
+        "SubDistrict":  "Iliomar ",
+        "SucoCode":  "278",
+        "Suco":  "Fuat",
+        "LocationCode":  "801278",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "801",
+        "SubDistrict":  "Iliomar ",
+        "SucoCode":  "279",
+        "Suco":  "Cainliu",
+        "LocationCode":  "801279",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "801",
+        "SubDistrict":  "Iliomar ",
+        "SucoCode":  "280",
+        "Suco":  "Tirilolo",
+        "LocationCode":  "801280",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "802",
+        "SubDistrict":  "Lautem ",
+        "SucoCode":  "281",
+        "Suco":  "Baduro",
+        "LocationCode":  "802281",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "802",
+        "SubDistrict":  "Lautem ",
+        "SucoCode":  "282",
+        "Suco":  "Com",
+        "LocationCode":  "802282",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "802",
+        "SubDistrict":  "Lautem ",
+        "SucoCode":  "283",
+        "Suco":  "Daudere",
+        "LocationCode":  "802283",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "802",
+        "SubDistrict":  "Lautem ",
+        "SucoCode":  "284",
+        "Suco":  "Eukisi",
+        "LocationCode":  "802284",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "802",
+        "SubDistrict":  "Lautem ",
+        "SucoCode":  "285",
+        "Suco":  "Ililai",
+        "LocationCode":  "802285",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "802",
+        "SubDistrict":  "Lautem ",
+        "SucoCode":  "286",
+        "Suco":  "Maina I",
+        "LocationCode":  "802286",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "802",
+        "SubDistrict":  "Lautem ",
+        "SucoCode":  "287",
+        "Suco":  "Maina II",
+        "LocationCode":  "802287",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "802",
+        "SubDistrict":  "Lautem ",
+        "SucoCode":  "288",
+        "Suco":  "Pairara",
+        "LocationCode":  "802288",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "802",
+        "SubDistrict":  "Lautem ",
+        "SucoCode":  "289",
+        "Suco":  "Parlamento",
+        "LocationCode":  "802289",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "802",
+        "SubDistrict":  "Lautem ",
+        "SucoCode":  "290",
+        "Suco":  "Serelau",
+        "LocationCode":  "802290",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "803",
+        "SubDistrict":  "Lospalos",
+        "SucoCode":  "291",
+        "Suco":  "Fuiloro",
+        "LocationCode":  "803291",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "803",
+        "SubDistrict":  "Lospalos",
+        "SucoCode":  "292",
+        "Suco":  "Bauro",
+        "LocationCode":  "803292",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "803",
+        "SubDistrict":  "Lospalos",
+        "SucoCode":  "293",
+        "Suco":  "Raça",
+        "LocationCode":  "803293",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "803",
+        "SubDistrict":  "Lospalos",
+        "SucoCode":  "294",
+        "Suco":  "Home",
+        "LocationCode":  "803294",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "803",
+        "SubDistrict":  "Lospalos",
+        "SucoCode":  "295",
+        "Suco":  "Muapitine",
+        "LocationCode":  "803295",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "803",
+        "SubDistrict":  "Lospalos",
+        "SucoCode":  "296",
+        "Suco":  "Souro",
+        "LocationCode":  "803296",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "803",
+        "SubDistrict":  "Lospalos",
+        "SucoCode":  "297",
+        "Suco":  "Cacaven",
+        "LocationCode":  "803297",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "803",
+        "SubDistrict":  "Lospalos",
+        "SucoCode":  "298",
+        "Suco":  "Loré I",
+        "LocationCode":  "803298",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "803",
+        "SubDistrict":  "Lospalos",
+        "SucoCode":  "299",
+        "Suco":  "Loré II",
+        "LocationCode":  "803299",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "803",
+        "SubDistrict":  "Lospalos",
+        "SucoCode":  "300",
+        "Suco":  "Leuro",
+        "LocationCode":  "803300",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "804",
+        "SubDistrict":  "Luro ",
+        "SucoCode":  "301",
+        "Suco":  "Afabubu",
+        "LocationCode":  "804301",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "804",
+        "SubDistrict":  "Luro ",
+        "SucoCode":  "302",
+        "Suco":  "Baricafa",
+        "LocationCode":  "804302",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "804",
+        "SubDistrict":  "Luro ",
+        "SucoCode":  "303",
+        "Suco":  "Cotamuto",
+        "LocationCode":  "804303",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "804",
+        "SubDistrict":  "Luro ",
+        "SucoCode":  "304",
+        "Suco":  "Lakawa",
+        "LocationCode":  "804304",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "804",
+        "SubDistrict":  "Luro ",
+        "SucoCode":  "305",
+        "Suco":  "Luro",
+        "LocationCode":  "804305",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "804",
+        "SubDistrict":  "Luro ",
+        "SucoCode":  "306",
+        "Suco":  "Wairoke",
+        "LocationCode":  "804306",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "805",
+        "SubDistrict":  "Tutuala",
+        "SucoCode":  "307",
+        "Suco":  "Mehara",
+        "LocationCode":  "805307",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "8",
+        "District":  "Lautem",
+        "SubDistrictCode":  "805",
+        "SubDistrict":  "Tutuala",
+        "SucoCode":  "308",
+        "Suco":  "Tutuala",
+        "LocationCode":  "805308",
+        "DistrictCodeText":  "Lau"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "901",
+        "SubDistrict":  "Bazartete ",
+        "SucoCode":  "309",
+        "Suco":  "Fahilebo",
+        "LocationCode":  "901309",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "901",
+        "SubDistrict":  "Bazartete ",
+        "SucoCode":  "310",
+        "Suco":  "Fatumasi",
+        "LocationCode":  "901310",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "901",
+        "SubDistrict":  "Bazartete ",
+        "SucoCode":  "311",
+        "Suco":  "Lauhata",
+        "LocationCode":  "901311",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "901",
+        "SubDistrict":  "Bazartete ",
+        "SucoCode":  "312",
+        "Suco":  "Leorema",
+        "LocationCode":  "901312",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "901",
+        "SubDistrict":  "Bazartete ",
+        "SucoCode":  "313",
+        "Suco":  "Maumeta",
+        "LocationCode":  "901313",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "901",
+        "SubDistrict":  "Bazartete ",
+        "SucoCode":  "314",
+        "Suco":  "Metagou",
+        "LocationCode":  "901314",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "901",
+        "SubDistrict":  "Bazartete ",
+        "SucoCode":  "315",
+        "Suco":  "Motaulun",
+        "LocationCode":  "901315",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "901",
+        "SubDistrict":  "Bazartete ",
+        "SucoCode":  "316",
+        "Suco":  "Tibar",
+        "LocationCode":  "901316",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "901",
+        "SubDistrict":  "Bazartete ",
+        "SucoCode":  "317",
+        "Suco":  "Ulmera",
+        "LocationCode":  "901317",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "902",
+        "SubDistrict":  "Liquica",
+        "SucoCode":  "318",
+        "Suco":  "Asumano",
+        "LocationCode":  "902318",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "902",
+        "SubDistrict":  "Liquica",
+        "SucoCode":  "319",
+        "Suco":  "Darulete",
+        "LocationCode":  "902319",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "902",
+        "SubDistrict":  "Liquica",
+        "SucoCode":  "320",
+        "Suco":  "Dato",
+        "LocationCode":  "902320",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "902",
+        "SubDistrict":  "Liquica",
+        "SucoCode":  "321",
+        "Suco":  "Hatukesi",
+        "LocationCode":  "902321",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "902",
+        "SubDistrict":  "Liquica",
+        "SucoCode":  "322",
+        "Suco":  "Leotela",
+        "LocationCode":  "902322",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "902",
+        "SubDistrict":  "Liquica",
+        "SucoCode":  "323",
+        "Suco":  "Loidahar",
+        "LocationCode":  "902323",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "902",
+        "SubDistrict":  "Liquica",
+        "SucoCode":  "324",
+        "Suco":  "Lukulai",
+        "LocationCode":  "902324",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "903",
+        "SubDistrict":  "Maubara ",
+        "SucoCode":  "325",
+        "Suco":  "Guguleur",
+        "LocationCode":  "903325",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "903",
+        "SubDistrict":  "Maubara ",
+        "SucoCode":  "326",
+        "Suco":  "Guico",
+        "LocationCode":  "903326",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "903",
+        "SubDistrict":  "Maubara ",
+        "SucoCode":  "327",
+        "Suco":  "Lisadilia",
+        "LocationCode":  "903327",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "903",
+        "SubDistrict":  "Maubara ",
+        "SucoCode":  "328",
+        "Suco":  "Vatuboro",
+        "LocationCode":  "903328",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "903",
+        "SubDistrict":  "Maubara ",
+        "SucoCode":  "329",
+        "Suco":  "Vatuvou",
+        "LocationCode":  "903329",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "903",
+        "SubDistrict":  "Maubara ",
+        "SucoCode":  "330",
+        "Suco":  "VaviquinIa",
+        "LocationCode":  "903330",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "9",
+        "District":  "Liquica",
+        "SubDistrictCode":  "903",
+        "SubDistrict":  "Maubara ",
+        "SucoCode":  "331",
+        "Suco":  "Maubaralisa",
+        "LocationCode":  "903331",
+        "DistrictCodeText":  "Liq"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1001",
+        "SubDistrict":  "Barique/Natarbora ",
+        "SucoCode":  "332",
+        "Suco":  "Aubeon",
+        "LocationCode":  "1001332",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1001",
+        "SubDistrict":  "Barique/Natarbora ",
+        "SucoCode":  "333",
+        "Suco":  "Barique",
+        "LocationCode":  "1001333",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1001",
+        "SubDistrict":  "Barique/Natarbora ",
+        "SucoCode":  "334",
+        "Suco":  "Abat Oan",
+        "LocationCode":  "1001334",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1001",
+        "SubDistrict":  "Barique/Natarbora ",
+        "SucoCode":  "335",
+        "Suco":  "Manehat",
+        "LocationCode":  "1001335",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1001",
+        "SubDistrict":  "Barique/Natarbora ",
+        "SucoCode":  "336",
+        "Suco":  "Umaboku",
+        "LocationCode":  "1001336",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1002",
+        "SubDistrict":  "Laclo ",
+        "SucoCode":  "337",
+        "Suco":  "Hohorai",
+        "LocationCode":  "1002337",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1002",
+        "SubDistrict":  "Laclo ",
+        "SucoCode":  "338",
+        "Suco":  "Laku Mesak",
+        "LocationCode":  "1002338",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1002",
+        "SubDistrict":  "Laclo ",
+        "SucoCode":  "339",
+        "Suco":  "Umanaruk",
+        "LocationCode":  "1002339",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1002",
+        "SubDistrict":  "Laclo ",
+        "SucoCode":  "340",
+        "Suco":  "Umakaduak",
+        "LocationCode":  "1002340",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1003",
+        "SubDistrict":  "Laclubar ",
+        "SucoCode":  "341",
+        "Suco":  "Batara",
+        "LocationCode":  "1003341",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1003",
+        "SubDistrict":  "Laclubar ",
+        "SucoCode":  "342",
+        "Suco":  "Fatumakerek",
+        "LocationCode":  "1003342",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1003",
+        "SubDistrict":  "Laclubar ",
+        "SucoCode":  "343",
+        "Suco":  "Funar",
+        "LocationCode":  "1003343",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1003",
+        "SubDistrict":  "Laclubar ",
+        "SucoCode":  "344",
+        "Suco":  "Manelima",
+        "LocationCode":  "1003344",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1003",
+        "SubDistrict":  "Laclubar ",
+        "SucoCode":  "345",
+        "Suco":  "Orlalan",
+        "LocationCode":  "1003345",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1003",
+        "SubDistrict":  "Laclubar ",
+        "SucoCode":  "346",
+        "Suco":  "Sananain",
+        "LocationCode":  "1003346",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1004",
+        "SubDistrict":  "Laleia ",
+        "SucoCode":  "347",
+        "Suco":  "Cairui ",
+        "LocationCode":  "1004347",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1004",
+        "SubDistrict":  "Laleia ",
+        "SucoCode":  "348",
+        "Suco":  "Hatularan",
+        "LocationCode":  "1004348",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1004",
+        "SubDistrict":  "Laleia ",
+        "SucoCode":  "349",
+        "Suco":  "Lifau",
+        "LocationCode":  "1004349",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1005",
+        "SubDistrict":  "Manatuto ",
+        "SucoCode":  "350",
+        "Suco":  "Ailili",
+        "LocationCode":  "1005350",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1005",
+        "SubDistrict":  "Manatuto ",
+        "SucoCode":  "351",
+        "Suco":  "Aiteas",
+        "LocationCode":  "1005351",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1005",
+        "SubDistrict":  "Manatuto ",
+        "SucoCode":  "352",
+        "Suco":  "Cribas",
+        "LocationCode":  "1005352",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1005",
+        "SubDistrict":  "Manatuto ",
+        "SucoCode":  "353",
+        "Suco":  "Iliheu",
+        "LocationCode":  "1005353",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1005",
+        "SubDistrict":  "Manatuto ",
+        "SucoCode":  "354",
+        "Suco":  "Maabat",
+        "LocationCode":  "1005354",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1005",
+        "SubDistrict":  "Manatuto ",
+        "SucoCode":  "355",
+        "Suco":  "Sau",
+        "LocationCode":  "1005355",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1006",
+        "SubDistrict":  "Soibada ",
+        "SucoCode":  "356",
+        "Suco":  "Fatumakerek",
+        "LocationCode":  "1006356",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1006",
+        "SubDistrict":  "Soibada ",
+        "SucoCode":  "357",
+        "Suco":  "Leohat",
+        "LocationCode":  "1006357",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1006",
+        "SubDistrict":  "Soibada ",
+        "SucoCode":  "358",
+        "Suco":  "Manlala",
+        "LocationCode":  "1006358",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1006",
+        "SubDistrict":  "Soibada ",
+        "SucoCode":  "359",
+        "Suco":  "Maunfahe",
+        "LocationCode":  "1006359",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "10",
+        "District":  "Manatuto",
+        "SubDistrictCode":  "1006",
+        "SubDistrict":  "Soibada ",
+        "SucoCode":  "360",
+        "Suco":  "Samoro",
+        "LocationCode":  "1006360",
+        "DistrictCodeText":  "Man"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1101",
+        "SubDistrict":  "Alas ",
+        "SucoCode":  "361",
+        "Suco":  "Aituha",
+        "LocationCode":  "1101361",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1101",
+        "SubDistrict":  "Alas ",
+        "SucoCode":  "362",
+        "Suco":  "Dotik",
+        "LocationCode":  "1101362",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1101",
+        "SubDistrict":  "Alas ",
+        "SucoCode":  "363",
+        "Suco":  "Malagidan",
+        "LocationCode":  "1101363",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1101",
+        "SubDistrict":  "Alas ",
+        "SucoCode":  "364",
+        "Suco":  "Taitudal",
+        "LocationCode":  "1101364",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1101",
+        "SubDistrict":  "Alas ",
+        "SucoCode":  "365",
+        "Suco":  "Uma Berloik",
+        "LocationCode":  "1101365",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1102",
+        "SubDistrict":  "Fatuberliu ",
+        "SucoCode":  "366",
+        "Suco":  "Bubususu",
+        "LocationCode":  "1102366",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1102",
+        "SubDistrict":  "Fatuberliu ",
+        "SucoCode":  "367",
+        "Suco":  "Fatukahi",
+        "LocationCode":  "1102367",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1102",
+        "SubDistrict":  "Fatuberliu ",
+        "SucoCode":  "368",
+        "Suco":  "Kaikasa",
+        "LocationCode":  "1102368",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1102",
+        "SubDistrict":  "Fatuberliu ",
+        "SucoCode":  "369",
+        "Suco":  "Klakuk",
+        "LocationCode":  "1102369",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1102",
+        "SubDistrict":  "Fatuberliu ",
+        "SucoCode":  "370",
+        "Suco":  "Fahinehan",
+        "LocationCode":  "1102370",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1103",
+        "SubDistrict":  "Same ",
+        "SucoCode":  "371",
+        "Suco":  "Babulu",
+        "LocationCode":  "1103371",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "101",
+        "SubDistrict":  "Aileu Vila ",
+        "SucoCode":  "1",
+        "Suco":  "Hoholau",
+        "LocationCode":  "1011",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "101",
+        "SubDistrict":  "Aileu Vila ",
+        "SucoCode":  "2",
+        "Suco":  "Bandudatu",
+        "LocationCode":  "1012",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "101",
+        "SubDistrict":  "Aileu Vila ",
+        "SucoCode":  "3",
+        "Suco":  "Lahae",
+        "LocationCode":  "1013",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "101",
+        "SubDistrict":  "Aileu Vila ",
+        "SucoCode":  "4",
+        "Suco":  "Lausi",
+        "LocationCode":  "1014",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "101",
+        "SubDistrict":  "Aileu Vila ",
+        "SucoCode":  "5",
+        "Suco":  "Fatubosa",
+        "LocationCode":  "1015",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "101",
+        "SubDistrict":  "Aileu Vila ",
+        "SucoCode":  "6",
+        "Suco":  "Liurai",
+        "LocationCode":  "1016",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "101",
+        "SubDistrict":  "Aileu Vila ",
+        "SucoCode":  "7",
+        "Suco":  "Malere",
+        "LocationCode":  "1017",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "101",
+        "SubDistrict":  "Aileu Vila ",
+        "SucoCode":  "8",
+        "Suco":  "Saboria",
+        "LocationCode":  "1018",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "101",
+        "SubDistrict":  "Aileu Vila ",
+        "SucoCode":  "9",
+        "Suco":  "Aisirimou",
+        "LocationCode":  "1019",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "101",
+        "SubDistrict":  "Aileu Vila ",
+        "SucoCode":  "10",
+        "Suco":  "Seloi Kraik",
+        "LocationCode":  "10110",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "101",
+        "SubDistrict":  "Aileu Vila ",
+        "SucoCode":  "11",
+        "Suco":  "Fahiria",
+        "LocationCode":  "10111",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "102",
+        "SubDistrict":  "Laulara ",
+        "SucoCode":  "12",
+        "Suco":  "Kotolau",
+        "LocationCode":  "10212",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "102",
+        "SubDistrict":  "Laulara ",
+        "SucoCode":  "13",
+        "Suco":  "Talitu",
+        "LocationCode":  "10213",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "102",
+        "SubDistrict":  "Laulara ",
+        "SucoCode":  "14",
+        "Suco":  "Madabeno",
+        "LocationCode":  "10214",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "102",
+        "SubDistrict":  "Laulara ",
+        "SucoCode":  "15",
+        "Suco":  "Tohumeta",
+        "LocationCode":  "10215",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "102",
+        "SubDistrict":  "Laulara ",
+        "SucoCode":  "16",
+        "Suco":  "Fatisi",
+        "LocationCode":  "10216",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "103",
+        "SubDistrict":  "Liquidoe ",
+        "SucoCode":  "17",
+        "Suco":  "Fahisoi",
+        "LocationCode":  "10317",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "103",
+        "SubDistrict":  "Liquidoe ",
+        "SucoCode":  "18",
+        "Suco":  "Manukasa",
+        "LocationCode":  "10318",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "103",
+        "SubDistrict":  "Liquidoe ",
+        "SucoCode":  "19",
+        "Suco":  "Namleso",
+        "LocationCode":  "10319",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "103",
+        "SubDistrict":  "Liquidoe ",
+        "SucoCode":  "20",
+        "Suco":  "Bereleu",
+        "LocationCode":  "10320",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "103",
+        "SubDistrict":  "Liquidoe ",
+        "SucoCode":  "21",
+        "Suco":  "Fautrilau",
+        "LocationCode":  "10321",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "103",
+        "SubDistrict":  "Liquidoe ",
+        "SucoCode":  "22",
+        "Suco":  "Acubilitoho",
+        "LocationCode":  "10322",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "103",
+        "SubDistrict":  "Liquidoe ",
+        "SucoCode":  "23",
+        "Suco":  "Betulau",
+        "LocationCode":  "10323",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "104",
+        "SubDistrict":  "Remexio ",
+        "SucoCode":  "24",
+        "Suco":  "Hautuho",
+        "LocationCode":  "10424",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "104",
+        "SubDistrict":  "Remexio ",
+        "SucoCode":  "25",
+        "Suco":  "Fadabloko",
+        "LocationCode":  "10425",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "104",
+        "SubDistrict":  "Remexio ",
+        "SucoCode":  "26",
+        "Suco":  "Maumeta",
+        "LocationCode":  "10426",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "104",
+        "SubDistrict":  "Remexio ",
+        "SucoCode":  "27",
+        "Suco":  "Faturasa",
+        "LocationCode":  "10427",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "104",
+        "SubDistrict":  "Remexio ",
+        "SucoCode":  "28",
+        "Suco":  "Acumau",
+        "LocationCode":  "10428",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "104",
+        "SubDistrict":  "Remexio ",
+        "SucoCode":  "29",
+        "Suco":  "Liurai",
+        "LocationCode":  "10429",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "104",
+        "SubDistrict":  "Remexio ",
+        "SucoCode":  "30",
+        "Suco":  "Tulatakeu",
+        "LocationCode":  "10430",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "1",
+        "District":  "Aileu",
+        "SubDistrictCode":  "104",
+        "SubDistrict":  "Remexio ",
+        "SucoCode":  "31",
+        "Suco":  "Fahisoi",
+        "LocationCode":  "10431",
+        "DistrictCodeText":  "Ail"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "201",
+        "SubDistrict":  "Ainaro ",
+        "SucoCode":  "32",
+        "Suco":  "Ainaro",
+        "LocationCode":  "20132",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "201",
+        "SubDistrict":  "Ainaro ",
+        "SucoCode":  "33",
+        "Suco":  "Mau-Ulo",
+        "LocationCode":  "20133",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "201",
+        "SubDistrict":  "Ainaro ",
+        "SucoCode":  "34",
+        "Suco":  "Mau-Nunu",
+        "LocationCode":  "20134",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "201",
+        "SubDistrict":  "Ainaro ",
+        "SucoCode":  "35",
+        "Suco":  "Soro",
+        "LocationCode":  "20135",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "201",
+        "SubDistrict":  "Ainaro ",
+        "SucoCode":  "36",
+        "Suco":  "Manutassi",
+        "LocationCode":  "20136",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "201",
+        "SubDistrict":  "Ainaro ",
+        "SucoCode":  "37",
+        "Suco":  "Cassa",
+        "LocationCode":  "20137",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "201",
+        "SubDistrict":  "Ainaro ",
+        "SucoCode":  "38",
+        "Suco":  "Suro-Craic",
+        "LocationCode":  "20138",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "202",
+        "SubDistrict":  "Hatu Builico ",
+        "SucoCode":  "39",
+        "Suco":  "Nunu Mogue",
+        "LocationCode":  "20239",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "202",
+        "SubDistrict":  "Hatu Builico ",
+        "SucoCode":  "40",
+        "Suco":  "Mulo",
+        "LocationCode":  "20240",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "202",
+        "SubDistrict":  "Hatu Builico ",
+        "SucoCode":  "41",
+        "Suco":  "Mauchiga",
+        "LocationCode":  "20241",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "203",
+        "SubDistrict":  "Hatu Udo ",
+        "SucoCode":  "42",
+        "Suco":  "Leolima",
+        "LocationCode":  "20342",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "203",
+        "SubDistrict":  "Hatu Udo ",
+        "SucoCode":  "43",
+        "Suco":  "Beikala",
+        "LocationCode":  "20343",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "204",
+        "SubDistrict":  "Maubisse ",
+        "SucoCode":  "44",
+        "Suco":  "Aituto",
+        "LocationCode":  "20444",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "204",
+        "SubDistrict":  "Maubisse ",
+        "SucoCode":  "45",
+        "Suco":  "Edi",
+        "LocationCode":  "20445",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "204",
+        "SubDistrict":  "Maubisse ",
+        "SucoCode":  "46",
+        "Suco":  "Fatubessi",
+        "LocationCode":  "20446",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "204",
+        "SubDistrict":  "Maubisse ",
+        "SucoCode":  "47",
+        "Suco":  "Horiauic",
+        "LocationCode":  "20447",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "204",
+        "SubDistrict":  "Maubisse ",
+        "SucoCode":  "48",
+        "Suco":  "Liurai",
+        "LocationCode":  "20448",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "204",
+        "SubDistrict":  "Maubisse ",
+        "SucoCode":  "49",
+        "Suco":  "Manelobas",
+        "LocationCode":  "20449",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "204",
+        "SubDistrict":  "Maubisse ",
+        "SucoCode":  "50",
+        "Suco":  "Manetu",
+        "LocationCode":  "20450",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "204",
+        "SubDistrict":  "Maubisse ",
+        "SucoCode":  "51",
+        "Suco":  "Maubisse",
+        "LocationCode":  "20451",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "2",
+        "District":  "Ainaro",
+        "SubDistrictCode":  "204",
+        "SubDistrict":  "Maubisse ",
+        "SucoCode":  "52",
+        "Suco":  "Maulau",
+        "LocationCode":  "20452",
+        "DistrictCodeText":  "Ain"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "301",
+        "SubDistrict":  "Baguia ",
+        "SucoCode":  "53",
+        "Suco":  "Afaloicai",
+        "LocationCode":  "30153",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "301",
+        "SubDistrict":  "Baguia ",
+        "SucoCode":  "54",
+        "Suco":  "Osso-Huna",
+        "LocationCode":  "30154",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "301",
+        "SubDistrict":  "Baguia ",
+        "SucoCode":  "55",
+        "Suco":  "Hae-Coni",
+        "LocationCode":  "30155",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "301",
+        "SubDistrict":  "Baguia ",
+        "SucoCode":  "56",
+        "Suco":  "Alaua-Craik",
+        "LocationCode":  "30156",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "301",
+        "SubDistrict":  "Baguia ",
+        "SucoCode":  "57",
+        "Suco":  "Alaua-Leten",
+        "LocationCode":  "30157",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "301",
+        "SubDistrict":  "Baguia ",
+        "SucoCode":  "58",
+        "Suco":  "Larisula",
+        "LocationCode":  "30158",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "301",
+        "SubDistrict":  "Baguia ",
+        "SucoCode":  "59",
+        "Suco":  "Samalari",
+        "LocationCode":  "30159",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "301",
+        "SubDistrict":  "Baguia ",
+        "SucoCode":  "60",
+        "Suco":  "Uacala",
+        "LocationCode":  "30160",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "301",
+        "SubDistrict":  "Baguia ",
+        "SucoCode":  "61",
+        "Suco":  "Defa-Uassi",
+        "LocationCode":  "30161",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "301",
+        "SubDistrict":  "Baguia ",
+        "SucoCode":  "62",
+        "Suco":  "Lavateri",
+        "LocationCode":  "30162",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "302",
+        "SubDistrict":  "Baucau ",
+        "SucoCode":  "63",
+        "Suco":  "Bahú",
+        "LocationCode":  "30263",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "302",
+        "SubDistrict":  "Baucau ",
+        "SucoCode":  "64",
+        "Suco":  "Bucoli",
+        "LocationCode":  "30264",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "302",
+        "SubDistrict":  "Baucau ",
+        "SucoCode":  "65",
+        "Suco":  "Buibau",
+        "LocationCode":  "30265",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "302",
+        "SubDistrict":  "Baucau ",
+        "SucoCode":  "66",
+        "Suco":  "Buruma",
+        "LocationCode":  "30266",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "302",
+        "SubDistrict":  "Baucau ",
+        "SucoCode":  "67",
+        "Suco":  "Caibada Uaimua",
+        "LocationCode":  "30267",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "302",
+        "SubDistrict":  "Baucau ",
+        "SucoCode":  "68",
+        "Suco":  "Gariuai",
+        "LocationCode":  "30268",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "302",
+        "SubDistrict":  "Baucau ",
+        "SucoCode":  "69",
+        "Suco":  "Uailili",
+        "LocationCode":  "30269",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "302",
+        "SubDistrict":  "Baucau ",
+        "SucoCode":  "70",
+        "Suco":  "Tirilolo",
+        "LocationCode":  "30270",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "302",
+        "SubDistrict":  "Baucau ",
+        "SucoCode":  "71",
+        "Suco":  "Triloka",
+        "LocationCode":  "30271",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "302",
+        "SubDistrict":  "Baucau ",
+        "SucoCode":  "72",
+        "Suco":  "Samalari",
+        "LocationCode":  "30272",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "302",
+        "SubDistrict":  "Baucau ",
+        "SucoCode":  "73",
+        "Suco":  "Seical",
+        "LocationCode":  "30273",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "303",
+        "SubDistrict":  "Laga ",
+        "SucoCode":  "74",
+        "Suco":  "Soba",
+        "LocationCode":  "30374",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "303",
+        "SubDistrict":  "Laga ",
+        "SucoCode":  "75",
+        "Suco":  "Tequinaumata",
+        "LocationCode":  "30375",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "303",
+        "SubDistrict":  "Laga ",
+        "SucoCode":  "76",
+        "Suco":  "Nunira",
+        "LocationCode":  "30376",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "303",
+        "SubDistrict":  "Laga ",
+        "SucoCode":  "77",
+        "Suco":  "Libagua",
+        "LocationCode":  "30377",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "303",
+        "SubDistrict":  "Laga ",
+        "SucoCode":  "78",
+        "Suco":  "Samalari",
+        "LocationCode":  "30378",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "303",
+        "SubDistrict":  "Laga ",
+        "SucoCode":  "79",
+        "Suco":  "Saclari",
+        "LocationCode":  "30379",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "303",
+        "SubDistrict":  "Laga ",
+        "SucoCode":  "80",
+        "Suco":  "Sagadate",
+        "LocationCode":  "30380",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "303",
+        "SubDistrict":  "Laga ",
+        "SucoCode":  "81",
+        "Suco":  "Atelari",
+        "LocationCode":  "30381",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "304",
+        "SubDistrict":  "Quelicai ",
+        "SucoCode":  "82",
+        "Suco":  "Baguia",
+        "LocationCode":  "30482",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "304",
+        "SubDistrict":  "Quelicai ",
+        "SucoCode":  "83",
+        "Suco":  "Lacoliu",
+        "LocationCode":  "30483",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "304",
+        "SubDistrict":  "Quelicai ",
+        "SucoCode":  "84",
+        "Suco":  "Letemumo",
+        "LocationCode":  "30484",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "304",
+        "SubDistrict":  "Quelicai ",
+        "SucoCode":  "85",
+        "Suco":  "Macalaco",
+        "LocationCode":  "30485",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "304",
+        "SubDistrict":  "Quelicai ",
+        "SucoCode":  "86",
+        "Suco":  "Uaitame",
+        "LocationCode":  "30486",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "304",
+        "SubDistrict":  "Quelicai ",
+        "SucoCode":  "87",
+        "Suco":  "Guruçá",
+        "LocationCode":  "30487",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "304",
+        "SubDistrict":  "Quelicai ",
+        "SucoCode":  "88",
+        "Suco":  "Bualale",
+        "LocationCode":  "30488",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "304",
+        "SubDistrict":  "Quelicai ",
+        "SucoCode":  "89",
+        "Suco":  "Maluro",
+        "LocationCode":  "30489",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "304",
+        "SubDistrict":  "Quelicai ",
+        "SucoCode":  "90",
+        "Suco":  "Abo",
+        "LocationCode":  "30490",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "304",
+        "SubDistrict":  "Quelicai ",
+        "SucoCode":  "91",
+        "Suco":  "Lelalai",
+        "LocationCode":  "30491",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "304",
+        "SubDistrict":  "Quelicai ",
+        "SucoCode":  "92",
+        "Suco":  "Laisorulai de cima",
+        "LocationCode":  "30492",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "304",
+        "SubDistrict":  "Quelicai ",
+        "SucoCode":  "93",
+        "Suco":  "Laisorulai de baixo",
+        "LocationCode":  "30493",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "304",
+        "SubDistrict":  "Quelicai ",
+        "SucoCode":  "94",
+        "Suco":  "Afaçá",
+        "LocationCode":  "30494",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "304",
+        "SubDistrict":  "Quelicai ",
+        "SucoCode":  "95",
+        "Suco":  "Namanei",
+        "LocationCode":  "30495",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "304",
+        "SubDistrict":  "Quelicai ",
+        "SucoCode":  "96",
+        "Suco":  "Abafala",
+        "LocationCode":  "30496",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "305",
+        "SubDistrict":  "Vemasse ",
+        "SucoCode":  "97",
+        "Suco":  "Vemasse",
+        "LocationCode":  "30597",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "305",
+        "SubDistrict":  "Vemasse ",
+        "SucoCode":  "98",
+        "Suco":  "Loilubo",
+        "LocationCode":  "30598",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "305",
+        "SubDistrict":  "Vemasse ",
+        "SucoCode":  "99",
+        "Suco":  "Ossoala",
+        "LocationCode":  "30599",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "305",
+        "SubDistrict":  "Vemasse ",
+        "SucoCode":  "100",
+        "Suco":  "Ostico",
+        "LocationCode":  "305100",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "305",
+        "SubDistrict":  "Vemasse ",
+        "SucoCode":  "101",
+        "Suco":  "Uatu-Lari",
+        "LocationCode":  "305101",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "305",
+        "SubDistrict":  "Vemasse ",
+        "SucoCode":  "102",
+        "Suco":  "Uaigae",
+        "LocationCode":  "305102",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "305",
+        "SubDistrict":  "Vemasse ",
+        "SucoCode":  "103",
+        "Suco":  "Caicua",
+        "LocationCode":  "305103",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "306",
+        "SubDistrict":  "Venilale ",
+        "SucoCode":  "104",
+        "Suco":  "Uatu-Haco",
+        "LocationCode":  "306104",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "306",
+        "SubDistrict":  "Venilale ",
+        "SucoCode":  "105",
+        "Suco":  "Uailaha",
+        "LocationCode":  "306105",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "306",
+        "SubDistrict":  "Venilale ",
+        "SucoCode":  "106",
+        "Suco":  "Bado-Ho’o",
+        "LocationCode":  "306106",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "306",
+        "SubDistrict":  "Venilale ",
+        "SucoCode":  "107",
+        "Suco":  "Fatulia",
+        "LocationCode":  "306107",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "306",
+        "SubDistrict":  "Venilale ",
+        "SucoCode":  "108",
+        "Suco":  "Uai-Oli",
+        "LocationCode":  "306108",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "306",
+        "SubDistrict":  "Venilale ",
+        "SucoCode":  "109",
+        "Suco":  "Bahamori",
+        "LocationCode":  "306109",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "306",
+        "SubDistrict":  "Venilale ",
+        "SucoCode":  "110",
+        "Suco":  "Uma Analu",
+        "LocationCode":  "306110",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "3",
+        "District":  "Baucau",
+        "SubDistrictCode":  "306",
+        "SubDistrict":  "Venilale ",
+        "SucoCode":  "111",
+        "Suco":  "Uma-Anaico",
+        "LocationCode":  "306111",
+        "DistrictCodeText":  "Bau"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "401",
+        "SubDistrict":  "Atabae ",
+        "SucoCode":  "112",
+        "Suco":  "Aidabaleten",
+        "LocationCode":  "401112",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "401",
+        "SubDistrict":  "Atabae ",
+        "SucoCode":  "113",
+        "Suco":  "Rairobo",
+        "LocationCode":  "401113",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "401",
+        "SubDistrict":  "Atabae ",
+        "SucoCode":  "114",
+        "Suco":  "Atabai",
+        "LocationCode":  "401114",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "401",
+        "SubDistrict":  "Atabae ",
+        "SucoCode":  "115",
+        "Suco":  "Hataz",
+        "LocationCode":  "401115",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "402",
+        "SubDistrict":  "Balibo ",
+        "SucoCode":  "116",
+        "Suco":  "Balibo Kota",
+        "LocationCode":  "402116",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "402",
+        "SubDistrict":  "Balibo ",
+        "SucoCode":  "117",
+        "Suco":  "Leohitu",
+        "LocationCode":  "402117",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "402",
+        "SubDistrict":  "Balibo ",
+        "SucoCode":  "118",
+        "Suco":  "Cová",
+        "LocationCode":  "402118",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "402",
+        "SubDistrict":  "Balibo ",
+        "SucoCode":  "119",
+        "Suco":  "Leolima",
+        "LocationCode":  "402119",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "402",
+        "SubDistrict":  "Balibo ",
+        "SucoCode":  "120",
+        "Suco":  "Batugade",
+        "LocationCode":  "402120",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "402",
+        "SubDistrict":  "Balibo ",
+        "SucoCode":  "121",
+        "Suco":  "Sanirin",
+        "LocationCode":  "402121",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "122",
+        "Suco":  "Ai-Assa",
+        "LocationCode":  "403122",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "123",
+        "Suco":  "Lourba",
+        "LocationCode":  "403123",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "124",
+        "Suco":  "Malilait",
+        "LocationCode":  "403124",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "125",
+        "Suco":  "Leber",
+        "LocationCode":  "403125",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "126",
+        "Suco":  "Tapo",
+        "LocationCode":  "403126",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "127",
+        "Suco":  "Sibuni",
+        "LocationCode":  "403127",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "128",
+        "Suco":  "Molop",
+        "LocationCode":  "403128",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "129",
+        "Suco":  "Oe-Leu",
+        "LocationCode":  "403129",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "703",
+        "SubDistrict":  "Atsabe ",
+        "SucoCode":  "235",
+        "Suco":  "Baboe Kraik",
+        "LocationCode":  "703235",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "703",
+        "SubDistrict":  "Atsabe ",
+        "SucoCode":  "236",
+        "Suco":  "Baboe Leten",
+        "LocationCode":  "703236",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "703",
+        "SubDistrict":  "Atsabe ",
+        "SucoCode":  "237",
+        "Suco":  "Batu Manu",
+        "LocationCode":  "703237",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "703",
+        "SubDistrict":  "Atsabe ",
+        "SucoCode":  "238",
+        "Suco":  "Laklo",
+        "LocationCode":  "703238",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "703",
+        "SubDistrict":  "Atsabe ",
+        "SucoCode":  "239",
+        "Suco":  "Lasaun",
+        "LocationCode":  "703239",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "703",
+        "SubDistrict":  "Atsabe ",
+        "SucoCode":  "240",
+        "Suco":  "Laubonu",
+        "LocationCode":  "703240",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "703",
+        "SubDistrict":  "Atsabe ",
+        "SucoCode":  "241",
+        "Suco":  "Leimea Leten",
+        "LocationCode":  "703241",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "703",
+        "SubDistrict":  "Atsabe ",
+        "SucoCode":  "242",
+        "Suco":  "Malabe",
+        "LocationCode":  "703242",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "703",
+        "SubDistrict":  "Atsabe ",
+        "SucoCode":  "243",
+        "Suco":  "Obulo",
+        "LocationCode":  "703243",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "703",
+        "SubDistrict":  "Atsabe ",
+        "SucoCode":  "244",
+        "Suco":  "Paramin",
+        "LocationCode":  "703244",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "703",
+        "SubDistrict":  "Atsabe ",
+        "SucoCode":  "245",
+        "Suco":  "Tiarlelo",
+        "LocationCode":  "703245",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "704",
+        "SubDistrict":  "Ermera ",
+        "SucoCode":  "246",
+        "Suco":  "Estado",
+        "LocationCode":  "704246",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "704",
+        "SubDistrict":  "Ermera ",
+        "SucoCode":  "247",
+        "Suco":  "Humboe",
+        "LocationCode":  "704247",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "704",
+        "SubDistrict":  "Ermera ",
+        "SucoCode":  "248",
+        "Suco":  "Lauala",
+        "LocationCode":  "704248",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "704",
+        "SubDistrict":  "Ermera ",
+        "SucoCode":  "249",
+        "Suco":  "Liguimea",
+        "LocationCode":  "704249",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "704",
+        "SubDistrict":  "Ermera ",
+        "SucoCode":  "250",
+        "Suco":  "Mertutu",
+        "LocationCode":  "704250",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "704",
+        "SubDistrict":  "Ermera ",
+        "SucoCode":  "251",
+        "Suco":  "Poetete",
+        "LocationCode":  "704251",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "704",
+        "SubDistrict":  "Ermera ",
+        "SucoCode":  "252",
+        "Suco":  "Ponilala",
+        "LocationCode":  "704252",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "704",
+        "SubDistrict":  "Ermera ",
+        "SucoCode":  "253",
+        "Suco":  "Raimerhei",
+        "LocationCode":  "704253",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "704",
+        "SubDistrict":  "Ermera ",
+        "SucoCode":  "254",
+        "Suco":  "Riheu",
+        "LocationCode":  "704254",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "704",
+        "SubDistrict":  "Ermera ",
+        "SucoCode":  "255",
+        "Suco":  "Talimoro",
+        "LocationCode":  "704255",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "705",
+        "SubDistrict":  "Hatulia ",
+        "SucoCode":  "256",
+        "Suco":  "Ailelo",
+        "LocationCode":  "705256",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "705",
+        "SubDistrict":  "Hatulia ",
+        "SucoCode":  "257",
+        "Suco":  "Asulau/Sare",
+        "LocationCode":  "705257",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "705",
+        "SubDistrict":  "Hatulia ",
+        "SucoCode":  "258",
+        "Suco":  "Fatubalu",
+        "LocationCode":  "705258",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "705",
+        "SubDistrict":  "Hatulia ",
+        "SucoCode":  "259",
+        "Suco":  "Fatubessi",
+        "LocationCode":  "705259",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "705",
+        "SubDistrict":  "Hatulia ",
+        "SucoCode":  "260",
+        "Suco":  "Hatulia",
+        "LocationCode":  "705260",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "705",
+        "SubDistrict":  "Hatulia ",
+        "SucoCode":  "261",
+        "Suco":  "Kailete Leotela",
+        "LocationCode":  "705261",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "705",
+        "SubDistrict":  "Hatulia ",
+        "SucoCode":  "262",
+        "Suco":  "Leimea Kraik",
+        "LocationCode":  "705262",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "705",
+        "SubDistrict":  "Hatulia ",
+        "SucoCode":  "263",
+        "Suco":  "Leimea Sarinbala",
+        "LocationCode":  "705263",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "705",
+        "SubDistrict":  "Hatulia ",
+        "SucoCode":  "264",
+        "Suco":  "Lisabat",
+        "LocationCode":  "705264",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "705",
+        "SubDistrict":  "Hatulia ",
+        "SucoCode":  "265",
+        "Suco":  "Manusea",
+        "LocationCode":  "705265",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "705",
+        "SubDistrict":  "Hatulia ",
+        "SucoCode":  "266",
+        "Suco":  "Mauabu",
+        "LocationCode":  "705266",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "705",
+        "SubDistrict":  "Hatulia ",
+        "SucoCode":  "267",
+        "Suco":  "Samara",
+        "LocationCode":  "705267",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "705",
+        "SubDistrict":  "Hatulia ",
+        "SucoCode":  "268",
+        "Suco":  "Uruhau",
+        "LocationCode":  "705268",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "706",
+        "SubDistrict":  "Letefoho ",
+        "SucoCode":  "269",
+        "Suco":  "Dukurai",
+        "LocationCode":  "706269",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "706",
+        "SubDistrict":  "Letefoho ",
+        "SucoCode":  "270",
+        "Suco":  "Eraulo",
+        "LocationCode":  "706270",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "706",
+        "SubDistrict":  "Letefoho ",
+        "SucoCode":  "271",
+        "Suco":  "Goulolo",
+        "LocationCode":  "706271",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "706",
+        "SubDistrict":  "Letefoho ",
+        "SucoCode":  "272",
+        "Suco":  "Hatugau",
+        "LocationCode":  "706272",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "706",
+        "SubDistrict":  "Letefoho ",
+        "SucoCode":  "273",
+        "Suco":  "Katrai Kraik",
+        "LocationCode":  "706273",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "7",
+        "District":  "Ermera",
+        "SubDistrictCode":  "706",
+        "SubDistrict":  "Letefoho ",
+        "SucoCode":  "274",
+        "Suco":  "Katrai Leten",
+        "LocationCode":  "706274",
+        "DistrictCodeText":  "Erm"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1103",
+        "SubDistrict":  "Same ",
+        "SucoCode":  "372",
+        "Suco":  "Betano",
+        "LocationCode":  "1103372",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1103",
+        "SubDistrict":  "Same ",
+        "SucoCode":  "373",
+        "Suco":  "Daisula",
+        "LocationCode":  "1103373",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1103",
+        "SubDistrict":  "Same ",
+        "SucoCode":  "374",
+        "Suco":  "Gratu",
+        "LocationCode":  "1103374",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1103",
+        "SubDistrict":  "Same ",
+        "SucoCode":  "375",
+        "Suco":  "Holarua",
+        "LocationCode":  "1103375",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1103",
+        "SubDistrict":  "Same ",
+        "SucoCode":  "376",
+        "Suco":  "Letefoho",
+        "LocationCode":  "1103376",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1103",
+        "SubDistrict":  "Same ",
+        "SucoCode":  "377",
+        "Suco":  "Rotutu",
+        "LocationCode":  "1103377",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1103",
+        "SubDistrict":  "Same ",
+        "SucoCode":  "378",
+        "Suco":  "Tutuluro",
+        "LocationCode":  "1103378",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1104",
+        "SubDistrict":  "Turiscai ",
+        "SucoCode":  "379",
+        "Suco":  "Aitenua",
+        "LocationCode":  "1104379",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1104",
+        "SubDistrict":  "Turiscai ",
+        "SucoCode":  "380",
+        "Suco":  "Beremana",
+        "LocationCode":  "1104380",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1104",
+        "SubDistrict":  "Turiscai ",
+        "SucoCode":  "381",
+        "Suco":  "Fatukalo",
+        "LocationCode":  "1104381",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1104",
+        "SubDistrict":  "Turiscai ",
+        "SucoCode":  "382",
+        "Suco":  "Kaimauk",
+        "LocationCode":  "1104382",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1104",
+        "SubDistrict":  "Turiscai ",
+        "SucoCode":  "383",
+        "Suco":  "Foholau",
+        "LocationCode":  "1104383",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1104",
+        "SubDistrict":  "Turiscai ",
+        "SucoCode":  "384",
+        "Suco":  "Lesuata",
+        "LocationCode":  "1104384",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1104",
+        "SubDistrict":  "Turiscai ",
+        "SucoCode":  "385",
+        "Suco":  "Liurai",
+        "LocationCode":  "1104385",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1104",
+        "SubDistrict":  "Turiscai ",
+        "SucoCode":  "386",
+        "Suco":  "Manumera",
+        "LocationCode":  "1104386",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1104",
+        "SubDistrict":  "Turiscai ",
+        "SucoCode":  "387",
+        "Suco":  "Matorek",
+        "LocationCode":  "1104387",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1104",
+        "SubDistrict":  "Turiscai ",
+        "SucoCode":  "388",
+        "Suco":  "Mindelo",
+        "LocationCode":  "1104388",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "11",
+        "District":  "Manufahi",
+        "SubDistrictCode":  "1104",
+        "SubDistrict":  "Turiscai ",
+        "SucoCode":  "389",
+        "Suco":  "Orana",
+        "LocationCode":  "1104389",
+        "DistrictCodeText":  "MAF"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1201",
+        "SubDistrict":  "Nitibe ",
+        "SucoCode":  "390",
+        "Suco":  "Banafi",
+        "LocationCode":  "1201390",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1201",
+        "SubDistrict":  "Nitibe ",
+        "SucoCode":  "391",
+        "Suco":  "Bebe Ufe",
+        "LocationCode":  "1201391",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1201",
+        "SubDistrict":  "Nitibe ",
+        "SucoCode":  "392",
+        "Suco":  "Lela Ufe",
+        "LocationCode":  "1201392",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1201",
+        "SubDistrict":  "Nitibe ",
+        "SucoCode":  "393",
+        "Suco":  "Suni Ufe",
+        "LocationCode":  "1201393",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1201",
+        "SubDistrict":  "Nitibe ",
+        "SucoCode":  "394",
+        "Suco":  "Usi Taco",
+        "LocationCode":  "1201394",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1202",
+        "SubDistrict":  "Oesilo ",
+        "SucoCode":  "395",
+        "Suco":  "Bobometo",
+        "LocationCode":  "1202395",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1202",
+        "SubDistrict":  "Oesilo ",
+        "SucoCode":  "396",
+        "Suco":  "Usitakeno",
+        "LocationCode":  "1202396",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1202",
+        "SubDistrict":  "Oesilo ",
+        "SucoCode":  "397",
+        "Suco":  "Usitasae",
+        "LocationCode":  "1202397",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1203",
+        "SubDistrict":  "Pante Makassar ",
+        "SucoCode":  "398",
+        "Suco":  "Bobocasae",
+        "LocationCode":  "1203398",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1203",
+        "SubDistrict":  "Pante Makassar ",
+        "SucoCode":  "399",
+        "Suco":  "Costa",
+        "LocationCode":  "1203399",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1203",
+        "SubDistrict":  "Pante Makassar ",
+        "SucoCode":  "400",
+        "Suco":  "Cunha",
+        "LocationCode":  "1203400",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1203",
+        "SubDistrict":  "Pante Makassar ",
+        "SucoCode":  "401",
+        "Suco":  "Lalisuk",
+        "LocationCode":  "1203401",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1203",
+        "SubDistrict":  "Pante Makassar ",
+        "SucoCode":  "402",
+        "Suco":  "Lifau",
+        "LocationCode":  "1203402",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1203",
+        "SubDistrict":  "Pante Makassar ",
+        "SucoCode":  "403",
+        "Suco":  "Naimeco",
+        "LocationCode":  "1203403",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1203",
+        "SubDistrict":  "Pante Makassar ",
+        "SucoCode":  "404",
+        "Suco":  "Nipane",
+        "LocationCode":  "1203404",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1203",
+        "SubDistrict":  "Pante Makassar ",
+        "SucoCode":  "405",
+        "Suco":  "Taiboco",
+        "LocationCode":  "1203405",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1204",
+        "SubDistrict":  "Passabe ",
+        "SucoCode":  "406",
+        "Suco":  "Abani",
+        "LocationCode":  "1204406",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "12",
+        "District":  "Oecussi",
+        "SubDistrictCode":  "1204",
+        "SubDistrict":  "Passabe ",
+        "SucoCode":  "407",
+        "Suco":  "Malelat",
+        "LocationCode":  "1204407",
+        "DistrictCodeText":  "Oec"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1301",
+        "SubDistrict":  "Lacluta ",
+        "SucoCode":  "411",
+        "Suco":  "Ahic",
+        "LocationCode":  "1301411",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1301",
+        "SubDistrict":  "Lacluta ",
+        "SucoCode":  "412",
+        "Suco":  "Dilor",
+        "LocationCode":  "1301412",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1301",
+        "SubDistrict":  "Lacluta ",
+        "SucoCode":  "413",
+        "Suco":  "Laline",
+        "LocationCode":  "1301413",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1301",
+        "SubDistrict":  "Lacluta ",
+        "SucoCode":  "414",
+        "Suco":  "Uma Tolu",
+        "LocationCode":  "1301414",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1302",
+        "SubDistrict":  "Ossu ",
+        "SucoCode":  "415",
+        "Suco":  "Bulale",
+        "LocationCode":  "1302415",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1302",
+        "SubDistrict":  "Ossu ",
+        "SucoCode":  "416",
+        "Suco":  "Liaruca",
+        "LocationCode":  "1302416",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1302",
+        "SubDistrict":  "Ossu ",
+        "SucoCode":  "417",
+        "Suco":  "Loi-Huno",
+        "LocationCode":  "1302417",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1302",
+        "SubDistrict":  "Ossu ",
+        "SucoCode":  "418",
+        "Suco":  "Nahareca",
+        "LocationCode":  "1302418",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1302",
+        "SubDistrict":  "Ossu ",
+        "SucoCode":  "419",
+        "Suco":  "Ossu de Cima",
+        "LocationCode":  "1302419",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1302",
+        "SubDistrict":  "Ossu ",
+        "SucoCode":  "420",
+        "Suco":  "Ossorua",
+        "LocationCode":  "1302420",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1302",
+        "SubDistrict":  "Ossu ",
+        "SucoCode":  "421",
+        "Suco":  "Uabubo",
+        "LocationCode":  "1302421",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1302",
+        "SubDistrict":  "Ossu ",
+        "SucoCode":  "422",
+        "Suco":  "Uaibobo",
+        "LocationCode":  "1302422",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1302",
+        "SubDistrict":  "Ossu ",
+        "SucoCode":  "423",
+        "Suco":  "Uaguia",
+        "LocationCode":  "1302423",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1303",
+        "SubDistrict":  "Viqueque ",
+        "SucoCode":  "424",
+        "Suco":  "Bahalarauain",
+        "LocationCode":  "1303424",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1303",
+        "SubDistrict":  "Viqueque ",
+        "SucoCode":  "425",
+        "Suco":  "Maluru",
+        "LocationCode":  "1303425",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1303",
+        "SubDistrict":  "Viqueque ",
+        "SucoCode":  "426",
+        "Suco":  "Bibileo",
+        "LocationCode":  "1303426",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1303",
+        "SubDistrict":  "Viqueque ",
+        "SucoCode":  "427",
+        "Suco":  "Caraubalu",
+        "LocationCode":  "1303427",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1303",
+        "SubDistrict":  "Viqueque ",
+        "SucoCode":  "428",
+        "Suco":  "Fatu Dere",
+        "LocationCode":  "1303428",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1303",
+        "SubDistrict":  "Viqueque ",
+        "SucoCode":  "429",
+        "Suco":  "Luca",
+        "LocationCode":  "1303429",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1303",
+        "SubDistrict":  "Viqueque ",
+        "SucoCode":  "430",
+        "Suco":  "Uaimori",
+        "LocationCode":  "1303430",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1303",
+        "SubDistrict":  "Viqueque ",
+        "SucoCode":  "431",
+        "Suco":  "Uma Qui’ic",
+        "LocationCode":  "1303431",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1303",
+        "SubDistrict":  "Viqueque ",
+        "SucoCode":  "432",
+        "Suco":  "Uma Uain Craic",
+        "LocationCode":  "1303432",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1303",
+        "SubDistrict":  "Viqueque ",
+        "SucoCode":  "433",
+        "Suco":  "Uma Uain Leten",
+        "LocationCode":  "1303433",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1304",
+        "SubDistrict":  "Watu-Carbau ",
+        "SucoCode":  "434",
+        "Suco":  "Afaloicai",
+        "LocationCode":  "1304434",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1304",
+        "SubDistrict":  "Watu-Carbau ",
+        "SucoCode":  "435",
+        "Suco":  "Bahatata",
+        "LocationCode":  "1304435",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1304",
+        "SubDistrict":  "Watu-Carbau ",
+        "SucoCode":  "436",
+        "Suco":  "Irabin de baixo",
+        "LocationCode":  "1304436",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1304",
+        "SubDistrict":  "Watu-Carbau ",
+        "SucoCode":  "437",
+        "Suco":  "Irabin de cima",
+        "LocationCode":  "1304437",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1304",
+        "SubDistrict":  "Watu-Carbau ",
+        "SucoCode":  "438",
+        "Suco":  "Loi - Ulu",
+        "LocationCode":  "1304438",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1304",
+        "SubDistrict":  "Watu-Carbau ",
+        "SucoCode":  "439",
+        "Suco":  "Uani Uma",
+        "LocationCode":  "1304439",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1305",
+        "SubDistrict":  "Watu-Lari ",
+        "SucoCode":  "440",
+        "Suco":  "Afaloicai",
+        "LocationCode":  "1305440",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1305",
+        "SubDistrict":  "Watu-Lari ",
+        "SucoCode":  "441",
+        "Suco":  "Babulo",
+        "LocationCode":  "1305441",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1305",
+        "SubDistrict":  "Watu-Lari ",
+        "SucoCode":  "442",
+        "Suco":  "Macadique",
+        "LocationCode":  "1305442",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1305",
+        "SubDistrict":  "Watu-Lari ",
+        "SucoCode":  "443",
+        "Suco":  "Matohoi",
+        "LocationCode":  "1305443",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1305",
+        "SubDistrict":  "Watu-Lari ",
+        "SucoCode":  "444",
+        "Suco":  "Uaitame",
+        "LocationCode":  "1305444",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "13",
+        "District":  "Viqueque",
+        "SubDistrictCode":  "1305",
+        "SubDistrict":  "Watu-Lari ",
+        "SucoCode":  "445",
+        "Suco":  "Vessoru",
+        "LocationCode":  "1305445",
+        "DistrictCodeText":  "Viq"
+    },
+    {
+        "DistrictCode":  "14",
+        "District":  "Iha Tasi Balun",
+        "SubDistrictCode":  "1401",
+        "SubDistrict":  "Iha Tasi Balun",
+        "SucoCode":  "408",
+        "Suco":  "Iha Tasi Balun",
+        "LocationCode":  "1401408",
+        "DistrictCodeText":  "OTL"
+    },
+    {
+        "DistrictCode":  "16",
+        "District":  "Rezidente Temporáriu  T.L.",
+        "SubDistrictCode":  "1601",
+        "SubDistrict":  "Rezidente Temporáriu  T.L.",
+        "SucoCode":  "409",
+        "Suco":  "Rezidente Temporáriu  T.L.",
+        "LocationCode":  "1601409",
+        "DistrictCodeText":  "TRT"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "507",
+        "SubDistrict":  "Tilomar",
+        "SucoCode":  "191",
+        "Suco":  "Casabauc",
+        "LocationCode":  "507191",
+        "DistrictCodeText":  "COV"
+    },
+    {
+        "DistrictCode":  "6",
+        "District":  "Dili",
+        "SubDistrictCode":  "606",
+        "SubDistrict":  "Vera Cruz",
+        "SucoCode":  "222",
+        "Suco":  "Colmera",
+        "LocationCode":  "606222",
+        "DistrictCodeText":  "DIL"
+    },
+    {
+        "DistrictCode":  "15",
+        "District":  "La Hatene",
+        "SubDistrictCode":  "1501",
+        "SubDistrict":  "La Hatene",
+        "SucoCode":  "410",
+        "Suco":  "La Hatene",
+        "LocationCode":  "1501410",
+        "DistrictCodeText":  "UNK"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "130",
+        "Suco":  "Ilatalaun",
+        "LocationCode":  "403130",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "131",
+        "Suco":  "Colimau",
+        "LocationCode":  "403131",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "132",
+        "Suco":  "Bobonaro",
+        "LocationCode":  "403132",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "133",
+        "Suco":  "Maliubu",
+        "LocationCode":  "403133",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "134",
+        "Suco":  "Tebabui",
+        "LocationCode":  "403134",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "135",
+        "Suco":  "Carabau",
+        "LocationCode":  "403135",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "136",
+        "Suco":  "Cota Bo’ot",
+        "LocationCode":  "403136",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "137",
+        "Suco":  "Atu Aben",
+        "LocationCode":  "403137",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "138",
+        "Suco":  "Soi Leco",
+        "LocationCode":  "403138",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "403",
+        "SubDistrict":  "Bobonaro ",
+        "SucoCode":  "139",
+        "Suco":  "Lour",
+        "LocationCode":  "403139",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "404",
+        "SubDistrict":  "Cailaco ",
+        "SucoCode":  "140",
+        "Suco":  "Miligo",
+        "LocationCode":  "404140",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "404",
+        "SubDistrict":  "Cailaco ",
+        "SucoCode":  "141",
+        "Suco":  "Goulolo",
+        "LocationCode":  "404141",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "404",
+        "SubDistrict":  "Cailaco ",
+        "SucoCode":  "142",
+        "Suco":  "Atudara",
+        "LocationCode":  "404142",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "404",
+        "SubDistrict":  "Cailaco ",
+        "SucoCode":  "143",
+        "Suco":  "Guenolai",
+        "LocationCode":  "404143",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "404",
+        "SubDistrict":  "Cailaco ",
+        "SucoCode":  "144",
+        "Suco":  "Raiheu",
+        "LocationCode":  "404144",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "404",
+        "SubDistrict":  "Cailaco ",
+        "SucoCode":  "145",
+        "Suco":  "Manapa",
+        "LocationCode":  "404145",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "404",
+        "SubDistrict":  "Cailaco ",
+        "SucoCode":  "146",
+        "Suco":  "Daudo",
+        "LocationCode":  "404146",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "404",
+        "SubDistrict":  "Cailaco ",
+        "SucoCode":  "147",
+        "Suco":  "Purogoa",
+        "LocationCode":  "404147",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "405",
+        "SubDistrict":  "Lolotoe ",
+        "SucoCode":  "148",
+        "Suco":  "Opa",
+        "LocationCode":  "405148",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "405",
+        "SubDistrict":  "Lolotoe ",
+        "SucoCode":  "149",
+        "Suco":  "Guda",
+        "LocationCode":  "405149",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "405",
+        "SubDistrict":  "Lolotoe ",
+        "SucoCode":  "150",
+        "Suco":  "Lupai",
+        "LocationCode":  "405150",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "405",
+        "SubDistrict":  "Lolotoe ",
+        "SucoCode":  "151",
+        "Suco":  "Deudet",
+        "LocationCode":  "405151",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "405",
+        "SubDistrict":  "Lolotoe ",
+        "SucoCode":  "152",
+        "Suco":  "Lontas",
+        "LocationCode":  "405152",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "405",
+        "SubDistrict":  "Lolotoe ",
+        "SucoCode":  "153",
+        "Suco":  "Gildapil",
+        "LocationCode":  "405153",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "405",
+        "SubDistrict":  "Lolotoe ",
+        "SucoCode":  "154",
+        "Suco":  "Lebos",
+        "LocationCode":  "405154",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "406",
+        "SubDistrict":  "Maliana ",
+        "SucoCode":  "155",
+        "Suco":  "Ritabou",
+        "LocationCode":  "406155",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "406",
+        "SubDistrict":  "Maliana ",
+        "SucoCode":  "156",
+        "Suco":  "Tapo Memo",
+        "LocationCode":  "406156",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "406",
+        "SubDistrict":  "Maliana ",
+        "SucoCode":  "157",
+        "Suco":  "Odamau",
+        "LocationCode":  "406157",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "406",
+        "SubDistrict":  "Maliana ",
+        "SucoCode":  "158",
+        "Suco":  "Rai Fun",
+        "LocationCode":  "406158",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "406",
+        "SubDistrict":  "Maliana ",
+        "SucoCode":  "159",
+        "Suco":  "Holsa",
+        "LocationCode":  "406159",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "406",
+        "SubDistrict":  "Maliana ",
+        "SucoCode":  "160",
+        "Suco":  "Lahomea",
+        "LocationCode":  "406160",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "4",
+        "District":  "Bobonaro",
+        "SubDistrictCode":  "406",
+        "SubDistrict":  "Maliana ",
+        "SucoCode":  "161",
+        "Suco":  "Saburai",
+        "LocationCode":  "406161",
+        "DistrictCodeText":  "Bob"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "501",
+        "SubDistrict":  "Fatululik ",
+        "SucoCode":  "162",
+        "Suco":  "Fatululik",
+        "LocationCode":  "501162",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "501",
+        "SubDistrict":  "Fatululik ",
+        "SucoCode":  "163",
+        "Suco":  "Taroman",
+        "LocationCode":  "501163",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "502",
+        "SubDistrict":  "Fatumean ",
+        "SucoCode":  "164",
+        "Suco":  "Beluluik Leten",
+        "LocationCode":  "502164",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "502",
+        "SubDistrict":  "Fatumean ",
+        "SucoCode":  "165",
+        "Suco":  "Nanu",
+        "LocationCode":  "502165",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "502",
+        "SubDistrict":  "Fatumean ",
+        "SucoCode":  "166",
+        "Suco":  "Fatumean",
+        "LocationCode":  "502166",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "503",
+        "SubDistrict":  "Fohoren ",
+        "SucoCode":  "167",
+        "Suco":  "Dato Rua",
+        "LocationCode":  "503167",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "503",
+        "SubDistrict":  "Fohoren ",
+        "SucoCode":  "168",
+        "Suco":  "Dato Tolu",
+        "LocationCode":  "503168",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "503",
+        "SubDistrict":  "Fohoren ",
+        "SucoCode":  "169",
+        "Suco":  "Fohoren",
+        "LocationCode":  "503169",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "503",
+        "SubDistrict":  "Fohoren ",
+        "SucoCode":  "170",
+        "Suco":  "Lactos",
+        "LocationCode":  "503170",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "504",
+        "SubDistrict":  "Mape/Zumalai ",
+        "SucoCode":  "171",
+        "Suco":  "Tashilin",
+        "LocationCode":  "504171",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "504",
+        "SubDistrict":  "Mape/Zumalai ",
+        "SucoCode":  "172",
+        "Suco":  "Fatuleto",
+        "LocationCode":  "504172",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "504",
+        "SubDistrict":  "Mape/Zumalai ",
+        "SucoCode":  "173",
+        "Suco":  "Lepo",
+        "LocationCode":  "504173",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "504",
+        "SubDistrict":  "Mape/Zumalai ",
+        "SucoCode":  "174",
+        "Suco":  "Lour",
+        "LocationCode":  "504174",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "504",
+        "SubDistrict":  "Mape/Zumalai ",
+        "SucoCode":  "175",
+        "Suco":  "Mape",
+        "LocationCode":  "504175",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "504",
+        "SubDistrict":  "Mape/Zumalai ",
+        "SucoCode":  "176",
+        "Suco":  "Raimera",
+        "LocationCode":  "504176",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "504",
+        "SubDistrict":  "Mape/Zumalai ",
+        "SucoCode":  "177",
+        "Suco":  "Ucecai",
+        "LocationCode":  "504177",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "504",
+        "SubDistrict":  "Mape/Zumalai ",
+        "SucoCode":  "178",
+        "Suco":  "Zulo",
+        "LocationCode":  "504178",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "505",
+        "SubDistrict":  "Maucatar ",
+        "SucoCode":  "179",
+        "Suco":  "Holpilat",
+        "LocationCode":  "505179",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "505",
+        "SubDistrict":  "Maucatar ",
+        "SucoCode":  "180",
+        "Suco":  "Belecasac",
+        "LocationCode":  "505180",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "505",
+        "SubDistrict":  "Maucatar ",
+        "SucoCode":  "181",
+        "Suco":  "Matai",
+        "LocationCode":  "505181",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "505",
+        "SubDistrict":  "Maucatar ",
+        "SucoCode":  "182",
+        "Suco":  "Ogues",
+        "LocationCode":  "505182",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "506",
+        "SubDistrict":  "Suai ",
+        "SucoCode":  "183",
+        "Suco":  "Beco I",
+        "LocationCode":  "506183",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "506",
+        "SubDistrict":  "Suai ",
+        "SucoCode":  "184",
+        "Suco":  "Debus",
+        "LocationCode":  "506184",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "506",
+        "SubDistrict":  "Suai ",
+        "SucoCode":  "185",
+        "Suco":  "Kamenasa",
+        "LocationCode":  "506185",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "506",
+        "SubDistrict":  "Suai ",
+        "SucoCode":  "186",
+        "Suco":  "Labarat",
+        "LocationCode":  "506186",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "506",
+        "SubDistrict":  "Suai ",
+        "SucoCode":  "187",
+        "Suco":  "Suai",
+        "LocationCode":  "506187",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "507",
+        "SubDistrict":  "Tilomar ",
+        "SucoCode":  "188",
+        "Suco":  "Foholulik",
+        "LocationCode":  "507188",
+        "DistrictCodeText":  "Cov"
+    },
+    {
+        "DistrictCode":  "5",
+        "District":  "Covalima",
+        "SubDistrictCode":  "507",
+        "SubDistrict":  "Tilomar ",
+        "SucoCode":  "189",
+        "Suco":  "Lalawa",
+        "LocationCode":  "507189",
+        "DistrictCodeText":  "Cov"
+    }
+]

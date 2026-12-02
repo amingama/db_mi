@@ -1,0 +1,54 @@
+﻿[
+    {
+        "CATEGORIA_FUNCAO":  "TECNICO SUPERIOR GRAU A",
+        "NO":  "1"
+    },
+    {
+        "CATEGORIA_FUNCAO":  "TECNICO SUPERIOR GRAU B",
+        "NO":  "2"
+    },
+    {
+        "CATEGORIA_FUNCAO":  "TECNICO PROFESIONAL GRAU C",
+        "NO":  "3"
+    },
+    {
+        "CATEGORIA_FUNCAO":  "TECNICO PROFESIONAL GRAU D",
+        "NO":  "4"
+    },
+    {
+        "CATEGORIA_FUNCAO":  "TECNICO ADMINISTRATIVO GRAU E",
+        "NO":  "5"
+    },
+    {
+        "CATEGORIA_FUNCAO":  "ASSISTENTE GRAU G",
+        "NO":  "6"
+    },
+    {
+        "CATEGORIA_FUNCAO":  "ASSISTENTE GRAU F",
+        "NO":  "7"
+    },
+    {
+        "CATEGORIA_FUNCAO":  "DIRETOR (A) GERAL",
+        "NO":  "8"
+    },
+    {
+        "CATEGORIA_FUNCAO":  "INSPECTO (A) GERAL",
+        "NO":  "9"
+    },
+    {
+        "CATEGORIA_FUNCAO":  "DIRETOR (A) NACIONAL",
+        "NO":  "10"
+    },
+    {
+        "CATEGORIA_FUNCAO":  "DIRETOR (A) DISTRITAL",
+        "NO":  "11"
+    },
+    {
+        "CATEGORIA_FUNCAO":  "CHEFE DE DEPARTAMENTO",
+        "NO":  "12"
+    },
+    {
+        "CATEGORIA_FUNCAO":  "CHEFE DE SECCAO",
+        "NO":  "13"
+    }
+]

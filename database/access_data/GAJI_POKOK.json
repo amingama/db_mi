@@ -1,0 +1,30 @@
+﻿[
+    {
+        "ID":  "910-5",
+        "SUBSIDIO BA FEN/LAEN":  "0.0000",
+        "PAGO_FEN":  "False",
+        "SUBSIDIO BA OAN":  "0.0000",
+        "PAGO_OAN":  "False",
+        "OSAN BA HAN":  "0.0000",
+        "PAGO_HAN":  "False",
+        "OSAN BA TRANSPORTE":  "150",
+        "PAGO_TRANSPORTE":  "True",
+        "ADISIONAL":  "0.0000",
+        "PAGO_ADISIONAL":  "False",
+        "TOTAL VENCIMENTO":  "0.0000"
+    },
+    {
+        "ID":  "27124-1",
+        "SUBSIDIO BA FEN/LAEN":  "0.0000",
+        "PAGO_FEN":  "False",
+        "SUBSIDIO BA OAN":  "0.0000",
+        "PAGO_OAN":  "False",
+        "OSAN BA HAN":  "0.0000",
+        "PAGO_HAN":  "False",
+        "OSAN BA TRANSPORTE":  "150",
+        "PAGO_TRANSPORTE":  "True",
+        "ADISIONAL":  "0.0000",
+        "PAGO_ADISIONAL":  "False",
+        "TOTAL VENCIMENTO":  "0.0000"
+    }
+]

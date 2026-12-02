@@ -1,0 +1,18 @@
+﻿[
+    {
+        "DOKUMENTOS":  "PASSAPORTE COMUM",
+        "NUMERO":  "1"
+    },
+    {
+        "DOKUMENTOS":  "PASSAPORTE DIPLOMATICO",
+        "NUMERO":  "2"
+    },
+    {
+        "DOKUMENTOS":  "PASSAPORTE SERVICO",
+        "NUMERO":  "3"
+    },
+    {
+        "DOKUMENTOS":  "REGISTO CRIMINAL",
+        "NUMERO":  "4"
+    }
+]

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "NO":  "1",
+        "NUMERO ID":  "910-5",
+        "POSTO ULUK":  "Tecnico Profissional Grau D",
+        "NIVEL":  "4",
+        "POSTO FOUN":  "Tecnico Profissional Grau C",
+        "NIVEL 2":  "5",
+        "DATA PROMOCAO":  "2009-02-12 00:00:00",
+        "OBSERBAÇÃO":  null,
+        "OPERADOR_MUDANCA":  "bgama",
+        "DATA_MUDANCA":  "2022-07-12 00:00:00",
+        "HORAS_MUDANCA":  "1899-12-30 08:20:29"
+    },
+    {
+        "NO":  "2",
+        "NUMERO ID":  "910-5",
+        "POSTO ULUK":  "NIVEL 5 ESCALO 4",
+        "NIVEL":  "5",
+        "POSTO FOUN":  "NIVEL 6 ESCALO 1",
+        "NIVEL 2":  "6",
+        "DATA PROMOCAO":  "2018-05-03 00:00:00",
+        "OBSERBAÇÃO":  "CONCURSO INTERNO",
+        "OPERADOR_MUDANCA":  "bgama",
+        "DATA_MUDANCA":  "2022-07-12 00:00:00",
+        "HORAS_MUDANCA":  "1899-12-30 08:20:29"
+    },
+    {
+        "NO":  "3",
+        "NUMERO ID":  "27124-1",
+        "POSTO ULUK":  "RECONVERCAO TEMPORARIO BA PERMANENTE",
+        "NIVEL":  "3",
+        "POSTO FOUN":  "GABINETE INSPESAUN E AUDITORIA-MI",
+        "NIVEL 2":  "3",
+        "DATA PROMOCAO":  "2022-01-01 00:00:00",
+        "OBSERBAÇÃO":  "INTERGRACAO CONTRATADOS 2011",
+        "OPERADOR_MUDANCA":  "bgama",
+        "DATA_MUDANCA":  "2022-07-29 00:00:00",
+        "HORAS_MUDANCA":  "1899-12-30 08:12:02"
+    },
+    {
+        "NO":  "5",
+        "NUMERO ID":  "27124-1",
+        "POSTO ULUK":  "GABINETE INSPESAUN E AUDITORIA-MI",
+        "NIVEL":  "3",
+        "POSTO FOUN":  "GABINETE INSPESAUN E AUDITORIA-MI",
+        "NIVEL 2":  "4",
+        "DATA PROMOCAO":  "2022-01-01 00:00:00",
+        "OBSERBAÇÃO":  "PROMOSAUN GRAU GERAL HUIS COMISAUN  FUNSAUN PUBLICA",
+        "OPERADOR_MUDANCA":  "bgama",
+        "DATA_MUDANCA":  "2022-07-29 00:00:00",
+        "HORAS_MUDANCA":  "1899-12-30 08:10:28"
+    },
+    {
+        "NO":  "6",
+        "NUMERO ID":  "27124-1",
+        "POSTO ULUK":  "GABINETE INSPESAUN E AUDITORIA-MI",
+        "NIVEL":  "4",
+        "POSTO FOUN":  "GABINETE INSPESAUN E AUDITORIA INTERNA-MPO",
+        "NIVEL 2":  "5",
+        "DATA PROMOCAO":  "2022-07-29 00:00:00",
+        "OBSERBAÇÃO":  "KONKURSO PUBLIKU",
+        "OPERADOR_MUDANCA":  "bgama",
+        "DATA_MUDANCA":  "2022-07-29 00:00:00",
+        "HORAS_MUDANCA":  "1899-12-30 08:10:31"
+    }
+]

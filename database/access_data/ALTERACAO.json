@@ -1,0 +1,42 @@
+﻿[
+    {
+        "ALTERACAO":  "PROMOSAUN",
+        "NO":  "1"
+    },
+    {
+        "ALTERACAO":  "PROGRESAUN",
+        "NO":  "2"
+    },
+    {
+        "ALTERACAO":  "NOMEASAUN CARGO",
+        "NO":  "3"
+    },
+    {
+        "ALTERACAO":  "KAREIRA ESPESIAL",
+        "NO":  "4"
+    },
+    {
+        "ALTERACAO":  "CONTRATACAO",
+        "NO":  "5"
+    },
+    {
+        "ALTERACAO":  "REGRESSO A SITUACAO",
+        "NO":  "6"
+    },
+    {
+        "ALTERACAO":  "NAO EXERCICIO",
+        "NO":  "7"
+    },
+    {
+        "ALTERACAO":  "ADMISSAO OU INGRESSO",
+        "NO":  "8"
+    },
+    {
+        "ALTERACAO":  "RECONVERSAO OU RECLASSIFICACAO",
+        "NO":  "9"
+    },
+    {
+        "ALTERACAO":  "ADMISSAO OU INGRESSO",
+        "NO":  "10"
+    }
+]

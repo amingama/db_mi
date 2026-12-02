@@ -1,0 +1,507 @@
+﻿[
+    {
+        "GRAU":  "-",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "0.0000"
+    },
+    {
+        "GRAU":  "DIRECÇÃO",
+        "ESCALOES":  "DIRECTOR GERAL (VENCIMENTO)",
+        "VENCIMENTO":  "1261"
+    },
+    {
+        "GRAU":  "DIRECÇÃO",
+        "ESCALOES":  "DIRECTOR NACIONAL (VENCIMENTO)",
+        "VENCIMENTO":  "955"
+    },
+    {
+        "GRAU":  "DIRECÇÃO",
+        "ESCALOES":  "DIRECTOR MUNICIPAL (VENCIMENTO)",
+        "VENCIMENTO":  "755"
+    },
+    {
+        "GRAU":  "CHEFIA",
+        "ESCALOES":  "CHEFE DE DEPARTEMENTO (VENCIMENTO)",
+        "VENCIMENTO":  "634"
+    },
+    {
+        "GRAU":  "CHEFIA",
+        "ESCALOES":  "CHEFE DE SECÇÃO (VENCIMENTO",
+        "VENCIMENTO":  "424"
+    },
+    {
+        "GRAU":  "-",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "0.0000"
+    },
+    {
+        "GRAU":  "A",
+        "ESCALOES":  "1°",
+        "VENCIMENTO":  "571"
+    },
+    {
+        "GRAU":  "A",
+        "ESCALOES":  "2°",
+        "VENCIMENTO":  "589"
+    },
+    {
+        "GRAU":  "A",
+        "ESCALOES":  "3°",
+        "VENCIMENTO":  "606"
+    },
+    {
+        "GRAU":  "A",
+        "ESCALOES":  "4°",
+        "VENCIMENTO":  "624"
+    },
+    {
+        "GRAU":  "A",
+        "ESCALOES":  "5°",
+        "VENCIMENTO":  "642"
+    },
+    {
+        "GRAU":  "A",
+        "ESCALOES":  "6°",
+        "VENCIMENTO":  "661"
+    },
+    {
+        "GRAU":  "A",
+        "ESCALOES":  "7°",
+        "VENCIMENTO":  "680"
+    },
+    {
+        "GRAU":  "A",
+        "ESCALOES":  "8°",
+        "VENCIMENTO":  "700"
+    },
+    {
+        "GRAU":  "A",
+        "ESCALOES":  "9",
+        "VENCIMENTO":  "721"
+    },
+    {
+        "GRAU":  "A",
+        "ESCALOES":  "10°",
+        "VENCIMENTO":  "742"
+    },
+    {
+        "GRAU":  "B",
+        "ESCALOES":  "1°",
+        "VENCIMENTO":  "430"
+    },
+    {
+        "GRAU":  "B",
+        "ESCALOES":  "2°",
+        "VENCIMENTO":  "443"
+    },
+    {
+        "GRAU":  "B",
+        "ESCALOES":  "3°",
+        "VENCIMENTO":  "456"
+    },
+    {
+        "GRAU":  "B",
+        "ESCALOES":  "4°",
+        "VENCIMENTO":  "470"
+    },
+    {
+        "GRAU":  "B",
+        "ESCALOES":  "5°",
+        "VENCIMENTO":  "484"
+    },
+    {
+        "GRAU":  "B",
+        "ESCALOES":  "6°",
+        "VENCIMENTO":  "499"
+    },
+    {
+        "GRAU":  "B",
+        "ESCALOES":  "7°",
+        "VENCIMENTO":  "514"
+    },
+    {
+        "GRAU":  "B",
+        "ESCALOES":  "8°",
+        "VENCIMENTO":  "529"
+    },
+    {
+        "GRAU":  "B",
+        "ESCALOES":  "9°",
+        "VENCIMENTO":  "545"
+    },
+    {
+        "GRAU":  "B",
+        "ESCALOES":  "10°",
+        "VENCIMENTO":  "561"
+    },
+    {
+        "GRAU":  "C",
+        "ESCALOES":  "1°",
+        "VENCIMENTO":  "343"
+    },
+    {
+        "GRAU":  "C",
+        "ESCALOES":  "2°",
+        "VENCIMENTO":  "353"
+    },
+    {
+        "GRAU":  "C",
+        "ESCALOES":  "3°",
+        "VENCIMENTO":  "364"
+    },
+    {
+        "GRAU":  "C",
+        "ESCALOES":  "4°",
+        "VENCIMENTO":  "375"
+    },
+    {
+        "GRAU":  "C",
+        "ESCALOES":  "5°",
+        "VENCIMENTO":  "386"
+    },
+    {
+        "GRAU":  "C",
+        "ESCALOES":  "6°",
+        "VENCIMENTO":  "397"
+    },
+    {
+        "GRAU":  "C",
+        "ESCALOES":  "7°",
+        "VENCIMENTO":  "409"
+    },
+    {
+        "GRAU":  "D",
+        "ESCALOES":  "1°",
+        "VENCIMENTO":  "272"
+    },
+    {
+        "GRAU":  "D",
+        "ESCALOES":  "2°",
+        "VENCIMENTO":  "280"
+    },
+    {
+        "GRAU":  "D",
+        "ESCALOES":  "3°",
+        "VENCIMENTO":  "288"
+    },
+    {
+        "GRAU":  "D",
+        "ESCALOES":  "4°",
+        "VENCIMENTO":  "297"
+    },
+    {
+        "GRAU":  "D",
+        "ESCALOES":  "5°",
+        "VENCIMENTO":  "306"
+    },
+    {
+        "GRAU":  "D",
+        "ESCALOES":  "6°",
+        "VENCIMENTO":  "315"
+    },
+    {
+        "GRAU":  "D",
+        "ESCALOES":  "7°",
+        "VENCIMENTO":  "324"
+    },
+    {
+        "GRAU":  "E",
+        "ESCALOES":  "1°",
+        "VENCIMENTO":  "204"
+    },
+    {
+        "GRAU":  "E",
+        "ESCALOES":  "2°",
+        "VENCIMENTO":  "210"
+    },
+    {
+        "GRAU":  "E",
+        "ESCALOES":  "3°",
+        "VENCIMENTO":  "216"
+    },
+    {
+        "GRAU":  "E",
+        "ESCALOES":  "4°",
+        "VENCIMENTO":  "223"
+    },
+    {
+        "GRAU":  "E",
+        "ESCALOES":  "5°",
+        "VENCIMENTO":  "230"
+    },
+    {
+        "GRAU":  "E",
+        "ESCALOES":  "6°",
+        "VENCIMENTO":  "237"
+    },
+    {
+        "GRAU":  "E",
+        "ESCALOES":  "7°",
+        "VENCIMENTO":  "244"
+    },
+    {
+        "GRAU":  "F",
+        "ESCALOES":  "1°",
+        "VENCIMENTO":  "171"
+    },
+    {
+        "GRAU":  "F",
+        "ESCALOES":  "2°",
+        "VENCIMENTO":  "176"
+    },
+    {
+        "GRAU":  "F",
+        "ESCALOES":  "3°",
+        "VENCIMENTO":  "181"
+    },
+    {
+        "GRAU":  "F",
+        "ESCALOES":  "4°",
+        "VENCIMENTO":  "186"
+    },
+    {
+        "GRAU":  "F",
+        "ESCALOES":  "5°",
+        "VENCIMENTO":  "192"
+    },
+    {
+        "GRAU":  "F",
+        "ESCALOES":  "6°",
+        "VENCIMENTO":  "198"
+    },
+    {
+        "GRAU":  "F",
+        "ESCALOES":  "7°",
+        "VENCIMENTO":  "204"
+    },
+    {
+        "GRAU":  "G",
+        "ESCALOES":  "1°",
+        "VENCIMENTO":  "115"
+    },
+    {
+        "GRAU":  "G",
+        "ESCALOES":  "2°",
+        "VENCIMENTO":  "150"
+    },
+    {
+        "GRAU":  "G",
+        "ESCALOES":  "3°",
+        "VENCIMENTO":  "155"
+    },
+    {
+        "GRAU":  "G",
+        "ESCALOES":  "4°",
+        "VENCIMENTO":  "160"
+    },
+    {
+        "GRAU":  "G",
+        "ESCALOES":  "5°",
+        "VENCIMENTO":  "165"
+    },
+    {
+        "GRAU":  "G",
+        "ESCALOES":  "6°",
+        "VENCIMENTO":  "170"
+    },
+    {
+        "GRAU":  "G",
+        "ESCALOES":  "7°",
+        "VENCIMENTO":  "175"
+    },
+    {
+        "GRAU":  "NL",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "2500"
+    },
+    {
+        "GRAU":  "NL",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "500"
+    },
+    {
+        "GRAU":  "NL",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "1700"
+    },
+    {
+        "GRAU":  "NL",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "1000"
+    },
+    {
+        "GRAU":  "NL",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "750"
+    },
+    {
+        "GRAU":  "A",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "510"
+    },
+    {
+        "GRAU":  "B",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "374"
+    },
+    {
+        "GRAU":  "C",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "298"
+    },
+    {
+        "GRAU":  "D",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "221"
+    },
+    {
+        "GRAU":  "E",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "166"
+    },
+    {
+        "GRAU":  "F",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "136"
+    },
+    {
+        "GRAU":  "G",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "115"
+    },
+    {
+        "GRAU":  "DG(A)",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "1262"
+    },
+    {
+        "GRAU":  "DN(B)",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "955"
+    },
+    {
+        "GRAU":  "A-2",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "742"
+    },
+    {
+        "GRAU":  "B-2",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "561"
+    },
+    {
+        "GRAU":  "C-2",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "409"
+    },
+    {
+        "GRAU":  "D-2",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "324"
+    },
+    {
+        "GRAU":  "E-2",
+        "ESCALOES":  "-",
+        "VENCIMENTO":  "244"
+    },
+    {
+        "GRAU":  "500",
+        "ESCALOES":  "500",
+        "VENCIMENTO":  "500"
+    },
+    {
+        "GRAU":  "750",
+        "ESCALOES":  "750",
+        "VENCIMENTO":  "750"
+    },
+    {
+        "GRAU":  "1000",
+        "ESCALOES":  "1000",
+        "VENCIMENTO":  "1000"
+    },
+    {
+        "GRAU":  "1500",
+        "ESCALOES":  "1500",
+        "VENCIMENTO":  "1500"
+    },
+    {
+        "GRAU":  "2000",
+        "ESCALOES":  "2000",
+        "VENCIMENTO":  "2000"
+    },
+    {
+        "GRAU":  "2500",
+        "ESCALOES":  "2500",
+        "VENCIMENTO":  "2500"
+    },
+    {
+        "GRAU":  "3000",
+        "ESCALOES":  "3000",
+        "VENCIMENTO":  "3000"
+    },
+    {
+        "GRAU":  "3500",
+        "ESCALOES":  "3500",
+        "VENCIMENTO":  "3500"
+    },
+    {
+        "GRAU":  "4000",
+        "ESCALOES":  "4000",
+        "VENCIMENTO":  "4000"
+    },
+    {
+        "GRAU":  "4500",
+        "ESCALOES":  "4500",
+        "VENCIMENTO":  "4500"
+    },
+    {
+        "GRAU":  "5000",
+        "ESCALOES":  "5000",
+        "VENCIMENTO":  "5000"
+    },
+    {
+        "GRAU":  "7500",
+        "ESCALOES":  "7500",
+        "VENCIMENTO":  "7500"
+    },
+    {
+        "GRAU":  "10000",
+        "ESCALOES":  "10000",
+        "VENCIMENTO":  "10000"
+    },
+    {
+        "GRAU":  "A-P",
+        "ESCALOES":  "1°",
+        "VENCIMENTO":  "456.8"
+    },
+    {
+        "GRAU":  "B-P",
+        "ESCALOES":  "1°",
+        "VENCIMENTO":  "344"
+    },
+    {
+        "GRAU":  "C-P",
+        "ESCALOES":  "1°",
+        "VENCIMENTO":  "274.4"
+    },
+    {
+        "GRAU":  "D-P",
+        "ESCALOES":  "1°",
+        "VENCIMENTO":  "217.6"
+    },
+    {
+        "GRAU":  "E-P",
+        "ESCALOES":  "1°",
+        "VENCIMENTO":  "163.2"
+    },
+    {
+        "GRAU":  "F-P",
+        "ESCALOES":  "1°",
+        "VENCIMENTO":  "136.8"
+    },
+    {
+        "GRAU":  "G-P",
+        "ESCALOES":  "1°",
+        "VENCIMENTO":  "92"
+    }
+]

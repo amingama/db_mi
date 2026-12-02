@@ -1,0 +1,26 @@
+﻿[
+    {
+        "RELACAO_JURIDICO":  "CONTRATO DE TRABALHO",
+        "NO":  "1"
+    },
+    {
+        "RELACAO_JURIDICO":  "PERMANENTE",
+        "NO":  "2"
+    },
+    {
+        "RELACAO_JURIDICO":  "CHEFIA",
+        "NO":  "3"
+    },
+    {
+        "RELACAO_JURIDICO":  "NOMEACAO EM COMISSAO DE SERVISU",
+        "NO":  "4"
+    },
+    {
+        "RELACAO_JURIDICO":  "NOMEACAO PROVATORIO",
+        "NO":  "5"
+    },
+    {
+        "RELACAO_JURIDICO":  "CONTRATO DE TRABALHO TERMO CERTO",
+        "NO":  "6"
+    }
+]

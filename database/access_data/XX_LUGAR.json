@@ -1,0 +1,38 @@
+﻿[
+    {
+        "TINAN":  "0. LA IHA",
+        "PONTOS_LUGAR":  "0"
+    },
+    {
+        "TINAN":  "1. 5 AOS (DILI-ESTRAGEIRO)",
+        "PONTOS_LUGAR":  "0"
+    },
+    {
+        "TINAN":  "2. 6 A 10 ANOS  (DILI-ESTRAGEIRO)",
+        "PONTOS_LUGAR":  "10"
+    },
+    {
+        "TINAN":  "3. 11 A 15 ANOS  (DILI-ESTRAGEIRO)",
+        "PONTOS_LUGAR":  "20"
+    },
+    {
+        "TINAN":  "4. MAIS DE 15 ANOS  (DILI-ESTRAGEIRO)",
+        "PONTOS_LUGAR":  "30"
+    },
+    {
+        "TINAN":  "5. 5 AOS (MUNICIPIO))",
+        "PONTOS_LUGAR":  "5"
+    },
+    {
+        "TINAN":  "6. 6 A 10 ANOS  (MUNICIPIO)",
+        "PONTOS_LUGAR":  "15"
+    },
+    {
+        "TINAN":  "7. 11 A 15 ANOS  (MUNICIPIO)",
+        "PONTOS_LUGAR":  "25"
+    },
+    {
+        "TINAN":  "8. MAIS DE 15 ANOS  (MUNICIPIO)",
+        "PONTOS_LUGAR":  "35"
+    }
+]

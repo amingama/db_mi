@@ -1,0 +1,54 @@
+﻿[
+    {
+        "SUB_GRUPO":  "BILHETE DE IDENTIDADE",
+        "NO":  "1"
+    },
+    {
+        "SUB_GRUPO":  "CARTAO ELEITORAL",
+        "NO":  "2"
+    },
+    {
+        "SUB_GRUPO":  "CURSOS DE FORAMACAO",
+        "NO":  "3"
+    },
+    {
+        "SUB_GRUPO":  "DECISAO DA CFP",
+        "NO":  "4"
+    },
+    {
+        "SUB_GRUPO":  "CONTA BANCARIA",
+        "NO":  "5"
+    },
+    {
+        "SUB_GRUPO":  "TERMO DE POSSE",
+        "NO":  "6"
+    },
+    {
+        "SUB_GRUPO":  "AVALIACAO DEZEMPENHO",
+        "NO":  "7"
+    },
+    {
+        "SUB_GRUPO":  "DESPACHO DE NOMEACAO POR PROMOCAO",
+        "NO":  "8"
+    },
+    {
+        "SUB_GRUPO":  "DESPACHO DE NOMEACAO POR MERITO",
+        "NO":  "9"
+    },
+    {
+        "SUB_GRUPO":  "FIXA DE SALARIO",
+        "NO":  "10"
+    },
+    {
+        "SUB_GRUPO":  "HABILITACOES LITERARIAS",
+        "NO":  "11"
+    },
+    {
+        "SUB_GRUPO":  "FORMACAO",
+        "NO":  "12"
+    },
+    {
+        "SUB_GRUPO":  "CONTRATO",
+        "NO":  "13"
+    }
+]

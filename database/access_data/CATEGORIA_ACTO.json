@@ -1,0 +1,22 @@
+﻿[
+    {
+        "CATEGORIA_ACTO":  "LA IHA",
+        "NO":  "1"
+    },
+    {
+        "CATEGORIA_ACTO":  "TERMO CERTO",
+        "NO":  "2"
+    },
+    {
+        "CATEGORIA_ACTO":  "CASUAIS",
+        "NO":  "3"
+    },
+    {
+        "CATEGORIA_ACTO":  "AGENTE ADMINISTRASAUN",
+        "NO":  "4"
+    },
+    {
+        "CATEGORIA_ACTO":  "ASSESOR",
+        "NO":  "5"
+    }
+]

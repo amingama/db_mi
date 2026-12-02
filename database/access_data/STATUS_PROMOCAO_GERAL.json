@@ -1,0 +1,18 @@
+﻿[
+    {
+        "STATUS_PROMOCAO_GERAL":  "LICENCA",
+        "NUMERO":  "4"
+    },
+    {
+        "STATUS_PROMOCAO_GERAL":  "PENA",
+        "NUMERO":  "3"
+    },
+    {
+        "STATUS_PROMOCAO_GERAL":  "PROMOCAO",
+        "NUMERO":  "2"
+    },
+    {
+        "STATUS_PROMOCAO_GERAL":  "SIDAUK",
+        "NUMERO":  "1"
+    }
+]

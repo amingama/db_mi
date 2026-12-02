@@ -1,0 +1,72 @@
+﻿[
+    {
+        "NO":  "1",
+        "NUMERO ID":  "910-5",
+        "TIPO MODIFICAÇÃO":  "DESTAKAMENTU",
+        "TRANSFER HUSI":  "DIRECÇÃO NACIONAL PARA A SEGURANÇA DE EDIFÍCIOS PÚBLICOS",
+        "POSICAO TUAN":  "EXPEDEINTE,MANUTENSAUN E LIPENZA",
+        "TRANSER BA":  "DIRECÇÃO NACIONAL DAS FINANÇAS",
+        "POSICAO FOUN":  "CHEFE DEPARTMENTO CONTABILIDADE",
+        "DATA COMESA":  "2008-05-05 00:00:00",
+        "OBSERBAÇÃO":  null,
+        "OPERADOR_MUDANCA":  "bgama",
+        "DATA_MUDANCA":  "2022-07-12 00:00:00",
+        "HORAS_MUDANCA":  null
+    },
+    {
+        "NO":  "2",
+        "NUMERO ID":  "910-5",
+        "TIPO MODIFICAÇÃO":  "TRANSFERENSIA",
+        "TRANSFER HUSI":  "DIRECÇÃO NACIONAL DAS FINANÇAS",
+        "POSICAO TUAN":  "CHEFE DEPARTMENTO CONTABILIDADE",
+        "TRANSER BA":  "DIRECÇÃO NACIONAL DE ADMINISTRAÇÃO",
+        "POSICAO FOUN":  "CHEFE DEPARTEMENTO DE RECURSOS HUMANOS",
+        "DATA COMESA":  "2009-06-22 00:00:00",
+        "OBSERBAÇÃO":  null,
+        "OPERADOR_MUDANCA":  "bgama",
+        "DATA_MUDANCA":  "2022-07-12 00:00:00",
+        "HORAS_MUDANCA":  null
+    },
+    {
+        "NO":  "3",
+        "NUMERO ID":  "910-5",
+        "TIPO MODIFICAÇÃO":  "CONCURSO",
+        "TRANSFER HUSI":  "DIRECÇÃO NACIONAL DE ADMINISTRAÇÃO",
+        "POSICAO TUAN":  "CHEFE DEPARTEMENTO DE RECURSOS HUMANOS",
+        "TRANSER BA":  "DIRECÇÃO NACIONAL DE ADMINISTRAÇÃO",
+        "POSICAO FOUN":  "CHEFE DEPARTEMENTO DE RECURSOS HUMANOS",
+        "DATA COMESA":  "2009-12-01 00:00:00",
+        "OBSERBAÇÃO":  "CONCURSO INTERNO",
+        "OPERADOR_MUDANCA":  "bgama",
+        "DATA_MUDANCA":  "2022-07-12 00:00:00",
+        "HORAS_MUDANCA":  null
+    },
+    {
+        "NO":  "4",
+        "NUMERO ID":  "910-5",
+        "TIPO MODIFICAÇÃO":  "TRANSFERENSIA",
+        "TRANSFER HUSI":  "DIRECÇÃO NACIONAL RECURSOS HUMANOS",
+        "POSICAO TUAN":  "STAFF",
+        "TRANSER BA":  "MPO",
+        "POSICAO FOUN":  null,
+        "DATA COMESA":  null,
+        "OBSERBAÇÃO":  null,
+        "OPERADOR_MUDANCA":  "bgama",
+        "DATA_MUDANCA":  "2022-07-12 00:00:00",
+        "HORAS_MUDANCA":  null
+    },
+    {
+        "NO":  "5",
+        "NUMERO ID":  "27124-1",
+        "TIPO MODIFICAÇÃO":  "CONCURSO",
+        "TRANSFER HUSI":  "MINISTERIO DO INTERIOR",
+        "POSICAO TUAN":  "GABINETE INSPESAUN E AUDITORIA",
+        "TRANSER BA":  "MINISTERIO PLANO E ORDENAMENTO",
+        "POSICAO FOUN":  "GABINETE INSPESAUN E AUDITORIA INTERNA",
+        "DATA COMESA":  "2022-08-01 00:00:00",
+        "OBSERBAÇÃO":  null,
+        "OPERADOR_MUDANCA":  "bgama",
+        "DATA_MUDANCA":  "2022-07-27 00:00:00",
+        "HORAS_MUDANCA":  null
+    }
+]

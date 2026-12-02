@@ -1,0 +1,38 @@
+﻿[
+    {
+        "NUMERO ID":  "27124-1",
+        "TETUM LE\u0027E":  "EXELENTE",
+        "TETUM HAKEREK":  "EXELENTE",
+        "TETUM KOALIA":  "EXELENTE",
+        "BAHASA LE\u0027E":  "DIAK",
+        "BAHASA HAKEREK":  "DIAK",
+        "BAHASA KOALIA":  "DIAK",
+        "PORTUGUES LE\u0027E":  "MÉDIA",
+        "PORTUGUES HAKEREK":  "MÉDIA",
+        "PORTUGUES KOALIA":  "MÉDIA",
+        "INGLES LE\u0027E":  "MÉDIA",
+        "INGLES HAKEREK":  "MÉDIA",
+        "INGLES KOALIA":  "MÉDIA",
+        "OPERADOR_MUDANCA":  "bgama",
+        "DATA_MUDANCA":  "2022-07-26 00:00:00",
+        "HORAS_MUDANCA":  "1899-12-30 21:42:13"
+    },
+    {
+        "NUMERO ID":  "910-5",
+        "TETUM LE\u0027E":  "EXELENTE",
+        "TETUM HAKEREK":  "EXELENTE",
+        "TETUM KOALIA":  "EXELENTE",
+        "BAHASA LE\u0027E":  "EXELENTE",
+        "BAHASA HAKEREK":  "EXELENTE",
+        "BAHASA KOALIA":  "EXELENTE",
+        "PORTUGUES LE\u0027E":  "DIAK",
+        "PORTUGUES HAKEREK":  "DIAK",
+        "PORTUGUES KOALIA":  "DIAK",
+        "INGLES LE\u0027E":  "DIAK",
+        "INGLES HAKEREK":  "DIAK",
+        "INGLES KOALIA":  "DIAK",
+        "OPERADOR_MUDANCA":  "bgama",
+        "DATA_MUDANCA":  "2022-07-12 00:00:00",
+        "HORAS_MUDANCA":  "1899-12-30 08:16:10"
+    }
+]

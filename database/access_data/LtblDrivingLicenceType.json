@@ -1,0 +1,26 @@
+﻿[
+    {
+        "DrivingLicenseCategory":  "AB",
+        "DrivingLicenseDescription":  "Motorizada"
+    },
+    {
+        "DrivingLicenseCategory":  "C",
+        "DrivingLicenseDescription":  "Karreta"
+    },
+    {
+        "DrivingLicenseCategory":  "D",
+        "DrivingLicenseDescription":  "Kamioneta, Autokarru"
+    },
+    {
+        "DrivingLicenseCategory":  "AB-C",
+        "DrivingLicenseDescription":  "Motorizada no Karreta"
+    },
+    {
+        "DrivingLicenseCategory":  "C-D",
+        "DrivingLicenseDescription":  "Karreta, Kamioneta Autokarru"
+    },
+    {
+        "DrivingLicenseCategory":  "AB-C-D",
+        "DrivingLicenseDescription":  "Motorizada; karreta, Kamioneta, Autokarru"
+    }
+]

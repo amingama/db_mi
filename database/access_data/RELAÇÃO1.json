@@ -1,0 +1,70 @@
+﻿[
+    {
+        "RELAÇÃO":  "AVÓ MANE",
+        "NO":  "01"
+    },
+    {
+        "RELAÇÃO":  "AVÓ FETO",
+        "NO":  "02"
+    },
+    {
+        "RELAÇÃO":  "AMAN",
+        "NO":  "03"
+    },
+    {
+        "RELAÇÃO":  "INAN",
+        "NO":  "04"
+    },
+    {
+        "RELAÇÃO":  "LAEN",
+        "NO":  "05"
+    },
+    {
+        "RELAÇÃO":  "FEN",
+        "NO":  "06"
+    },
+    {
+        "RELAÇÃO":  "TIU",
+        "NO":  "07"
+    },
+    {
+        "RELAÇÃO":  "TIA",
+        "NO":  "08"
+    },
+    {
+        "RELAÇÃO":  "PRIMU",
+        "NO":  "09"
+    },
+    {
+        "RELAÇÃO":  "PRIMA",
+        "NO":  "10"
+    },
+    {
+        "RELAÇÃO":  "MAUN",
+        "NO":  "11"
+    },
+    {
+        "RELAÇÃO":  "ALIN",
+        "NO":  "12"
+    },
+    {
+        "RELAÇÃO":  "BIN",
+        "NO":  "13"
+    },
+    {
+        "RELAÇÃO":  "OAN MANE",
+        "NO":  "14"
+    },
+    {
+        "RELAÇÃO":  "OAN FETO",
+        "NO":  "15"
+    },
+    {
+        "RELAÇÃO":  "SUBRINO",
+        "NO":  "16"
+    },
+    {
+        "RELAÇÃO":  "SUBRINA",
+        "NO":  "17"
+    }
+]

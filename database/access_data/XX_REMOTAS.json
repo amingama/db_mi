@@ -1,0 +1,54 @@
+﻿[
+    {
+        "ANO":  "1. LA IHA",
+        "PONTOS_REMOTAS":  "0"
+    },
+    {
+        "ANO":  "10. 5 ANOS (EXTRME REMOTAS)",
+        "PONTOS_REMOTAS":  "15"
+    },
+    {
+        "ANO":  "11. 6 A 10 ANOS (EXTRME REMOTAS)",
+        "PONTOS_REMOTAS":  "25"
+    },
+    {
+        "ANO":  "12. 11 A 15 ANOS (EXTRME REMOTAS)",
+        "PONTOS_REMOTAS":  "35"
+    },
+    {
+        "ANO":  "13. MAIS DE 15 ANOS (REMOTAS)",
+        "PONTOS_REMOTAS":  "45"
+    },
+    {
+        "ANO":  "2. 5 ANOS (REMOTAS)",
+        "PONTOS_REMOTAS":  "5"
+    },
+    {
+        "ANO":  "3. 6 A 10 ANOS (REMOTAS)",
+        "PONTOS_REMOTAS":  "15"
+    },
+    {
+        "ANO":  "4. 11 A 15 ANOS (REMOTAS)",
+        "PONTOS_REMOTAS":  "25"
+    },
+    {
+        "ANO":  "5. MAIS DE 15 ANOS (REMOTAS)",
+        "PONTOS_REMOTAS":  "35"
+    },
+    {
+        "ANO":  "6. 5 ANOS (MUITO REMOTAS)",
+        "PONTOS_REMOTAS":  "10"
+    },
+    {
+        "ANO":  "7. 6 A 10 ANOS (MUITO REMOTAS)",
+        "PONTOS_REMOTAS":  "20"
+    },
+    {
+        "ANO":  "8. 11 A 15 ANOS (MUITO REMOTAS)",
+        "PONTOS_REMOTAS":  "30"
+    },
+    {
+        "ANO":  "9. MAIS DE 15 ANOS (REMOTAS)",
+        "PONTOS_REMOTAS":  "40"
+    }
+]

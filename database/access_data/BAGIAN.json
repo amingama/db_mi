@@ -1,0 +1,119 @@
+﻿[
+    {
+        "Kode Bagian":  "ADM",
+        "Nama Seksi":  "ADMINISTRASI",
+        "Nama Bagian":  "ADMINISTRASI",
+        "Departemen":  "PDPR      ",
+        "Headquarter":  "PDHQ",
+        "Stok":  "NO ",
+        "Personal":  "87.12"
+    },
+    {
+        "Kode Bagian":  "ITD   ",
+        "Nama Seksi":  "ITD",
+        "Nama Bagian":  "PURCHASING",
+        "Departemen":  "ITD       ",
+        "Headquarter":  "ADHQ",
+        "Stok":  "NO ",
+        "Personal":  "92.01"
+    },
+    {
+        "Kode Bagian":  "LIQ   ",
+        "Nama Seksi":  "LIQUID",
+        "Nama Bagian":  "LIQUID",
+        "Departemen":  "PDPR      ",
+        "Headquarter":  "PDHQ",
+        "Stok":  "NO ",
+        "Personal":  "87.12"
+    },
+    {
+        "Kode Bagian":  "PROD",
+        "Nama Seksi":  "PRODUKSI",
+        "Nama Bagian":  "PRODUKSI",
+        "Departemen":  "PDPR      ",
+        "Headquarter":  "PDHQ",
+        "Stok":  "NO ",
+        "Personal":  "87.12"
+    },
+    {
+        "Kode Bagian":  "PUR",
+        "Nama Seksi":  "PURCHASING",
+        "Nama Bagian":  "PURCHASING",
+        "Departemen":  "PPIC      ",
+        "Headquarter":  "PDHQ",
+        "Stok":  "YES",
+        "Personal":  "75.05"
+    },
+    {
+        "Kode Bagian":  "SF    ",
+        "Nama Seksi":  "SF",
+        "Nama Bagian":  "SF",
+        "Departemen":  "PPIC      ",
+        "Headquarter":  "PDHQ",
+        "Stok":  "YES",
+        "Personal":  "75.05"
+    },
+    {
+        "Kode Bagian":  "SOL   ",
+        "Nama Seksi":  "SOLID",
+        "Nama Bagian":  "SOLID",
+        "Departemen":  "PDPR      ",
+        "Headquarter":  "PDHQ",
+        "Stok":  "NO ",
+        "Personal":  "00.12"
+    },
+    {
+        "Kode Bagian":  "SR    ",
+        "Nama Seksi":  "SOLID",
+        "Nama Bagian":  "SR",
+        "Departemen":  "PDPR      ",
+        "Headquarter":  "PDHQ",
+        "Stok":  "YES",
+        "Personal":  "00.12"
+    },
+    {
+        "Kode Bagian":  "SYN   ",
+        "Nama Seksi":  "SYN",
+        "Nama Bagian":  "SYNTHESA",
+        "Departemen":  "PDSY      ",
+        "Headquarter":  "PDHQ",
+        "Stok":  "YES",
+        "Personal":  "03.26"
+    },
+    {
+        "Kode Bagian":  "SYR   ",
+        "Nama Seksi":  "LIQUID",
+        "Nama Bagian":  "SYRUP",
+        "Departemen":  "PDPR      ",
+        "Headquarter":  "PDHQ",
+        "Stok":  "YES",
+        "Personal":  "87.12"
+    },
+    {
+        "Kode Bagian":  "TAB   ",
+        "Nama Seksi":  "SOLID",
+        "Nama Bagian":  "TABLET",
+        "Departemen":  "PDPR      ",
+        "Headquarter":  "PDHQ",
+        "Stok":  "YES",
+        "Personal":  "00.12"
+    },
+    {
+        "Kode Bagian":  "TM",
+        "Nama Seksi":  "TECHNIC AND MAINTENANCE",
+        "Nama Bagian":  "TECHNIC AND MAINTENANCE",
+        "Departemen":  "PDPR      ",
+        "Headquarter":  "PDHQ",
+        "Stok":  "NO ",
+        "Personal":  "87.12"
+    },
+    {
+        "Kode Bagian":  "UTY",
+        "Nama Seksi":  "UTILITY SECTION",
+        "Nama Bagian":  "UTILITY",
+        "Departemen":  "PDPR      ",
+        "Headquarter":  "PDHQ",
+        "Stok":  "NO ",
+        "Personal":  "87.12"
+    }
+]

@@ -1,0 +1,24 @@
+﻿[
+    {
+        "NO":  "1",
+        "NUMERO ID":  "910-5",
+        "NUMERO CONDUÇÃO":  "12902/DNTT",
+        "CLASE DE CONDUÇÃO":  "A2",
+        "DATA DA VALIDADE":  "2015-04-28 00:00:00",
+        "OBSERBAÇÃO":  null,
+        "OPERADOR_MUDANCA":  "bgama",
+        "DATA_MUDANCA":  "2022-07-12 00:00:00",
+        "HORAS_MUDANCA":  "1899-12-30 08:12:43"
+    },
+    {
+        "NO":  "2",
+        "NUMERO ID":  "27124-1",
+        "NUMERO CONDUÇÃO":  "No.CC:1164933",
+        "CLASE DE CONDUÇÃO":  "A2 MOTORICLOS MAIS 50CC",
+        "DATA DA VALIDADE":  "2026-10-20 00:00:00",
+        "OBSERBAÇÃO":  "EMITADO: 20-10-2021",
+        "OPERADOR_MUDANCA":  "bgama",
+        "DATA_MUDANCA":  "2022-08-16 00:00:00",
+        "HORAS_MUDANCA":  "1899-12-30 20:01:55"
+    }
+]

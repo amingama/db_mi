@@ -1,0 +1,14 @@
+﻿[
+    {
+        "STATUS PENA":  "PENA",
+        "NO":  "2"
+    },
+    {
+        "STATUS PENA":  "REINTEGRA",
+        "NO":  "3"
+    },
+    {
+        "STATUS PENA":  "PROSESU",
+        "NO":  "1"
+    }
+]

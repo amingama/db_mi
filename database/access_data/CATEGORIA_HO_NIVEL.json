@@ -1,0 +1,34 @@
+﻿[
+    {
+        "NIVEL":  "1",
+        "CATEGORIA":  "ASISTENTE"
+    },
+    {
+        "NIVEL":  "2",
+        "CATEGORIA":  "ASISTENTE"
+    },
+    {
+        "NIVEL":  "3",
+        "CATEGORIA":  "TÉCNICO ADMINISTRATIVO"
+    },
+    {
+        "NIVEL":  "4",
+        "CATEGORIA":  "TÉCNICO PROFESIONAL"
+    },
+    {
+        "NIVEL":  "5",
+        "CATEGORIA":  "TÉCNICO PROFESIONAL"
+    },
+    {
+        "NIVEL":  "6",
+        "CATEGORIA":  "TÉCNICO SUPERIOR"
+    },
+    {
+        "NIVEL":  "7",
+        "CATEGORIA":  "TÉCNICO SUPERIOR"
+    },
+    {
+        "NIVEL":  "NL",
+        "CATEGORIA":  "NON LEVEL"
+    }
+]

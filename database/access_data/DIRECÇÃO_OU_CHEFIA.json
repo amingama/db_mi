@@ -1,0 +1,26 @@
+﻿[
+    {
+        "DIRECÇÃO OU CHEFIA":  "DIRECTOR (A)GERAL",
+        "NO":  "1"
+    },
+    {
+        "DIRECÇÃO OU CHEFIA":  "DIRECTOR (A) NACIONAL",
+        "NO":  "2"
+    },
+    {
+        "DIRECÇÃO OU CHEFIA":  "DIRECTOR (A) DISTRITAL",
+        "NO":  "3"
+    },
+    {
+        "DIRECÇÃO OU CHEFIA":  "CHEFE DE DEPARTAMENTO",
+        "NO":  "4"
+    },
+    {
+        "DIRECÇÃO OU CHEFIA":  "CHEFE DE SECÇÃO",
+        "NO":  "5"
+    },
+    {
+        "DIRECÇÃO OU CHEFIA":  "INSPECTOR (A) GERAL",
+        "NO":  "6"
+    }
+]

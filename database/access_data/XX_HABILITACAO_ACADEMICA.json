@@ -1,0 +1,26 @@
+﻿[
+    {
+        "HABILITACAO_ACADEMICA":  "1. 0 ATE 9 ANOS",
+        "PONTOS_HA_1":  "0"
+    },
+    {
+        "HABILITACAO_ACADEMICA":  "2. ESCOLA SECUNDARIA OU POS SECUNDARIA",
+        "PONTOS_HA_1":  "5"
+    },
+    {
+        "HABILITACAO_ACADEMICA":  "3. BACHARELATO",
+        "PONTOS_HA_1":  "10"
+    },
+    {
+        "HABILITACAO_ACADEMICA":  "4. LICENCIATURA",
+        "PONTOS_HA_1":  "15"
+    },
+    {
+        "HABILITACAO_ACADEMICA":  "5. MESTRADO",
+        "PONTOS_HA_1":  "20"
+    },
+    {
+        "HABILITACAO_ACADEMICA":  "6. DOUTORAMENTO",
+        "PONTOS_HA_1":  "30"
+    }
+]

@@ -1,0 +1,30 @@
+﻿[
+    {
+        "TIPO SUBSIDIO":  "ALIMENTASAUN",
+        "NO":  "1"
+    },
+    {
+        "TIPO SUBSIDIO":  "ALUGAR",
+        "NO":  "2"
+    },
+    {
+        "TIPO SUBSIDIO":  "TURNO",
+        "NO":  "3"
+    },
+    {
+        "TIPO SUBSIDIO":  "REKOLOKASAUN",
+        "NO":  "4"
+    },
+    {
+        "TIPO SUBSIDIO":  "ORAS EXTRA",
+        "NO":  "5"
+    },
+    {
+        "TIPO SUBSIDIO":  "DESLOKASAUN RAI LARAN",
+        "NO":  "6"
+    },
+    {
+        "TIPO SUBSIDIO":  "DESLOKASAU RAI LIUR",
+        "NO":  "7"
+    }
+]

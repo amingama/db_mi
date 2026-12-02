@@ -1,0 +1,8834 @@
+﻿[
+    {
+        "SUCO":  "LEQUITURA",
+        "ALDEIA":  "LEQUITURA"
+    },
+    {
+        "SUCO":  "LEQUITURA",
+        "ALDEIA":  "RAI-REMA"
+    },
+    {
+        "SUCO":  "LEQUITURA",
+        "ALDEIA":  "RIHEUN"
+    },
+    {
+        "SUCO":  "LEQUITURA",
+        "ALDEIA":  "ERLULI"
+    },
+    {
+        "SUCO":  "SABORIA",
+        "ALDEIA":  "BERMANULEU"
+    },
+    {
+        "SUCO":  "SABORIA",
+        "ALDEIA":  "LERULETE"
+    },
+    {
+        "SUCO":  "SABORIA",
+        "ALDEIA":  "SABORIA"
+    },
+    {
+        "SUCO":  "SELOI CRAIC",
+        "ALDEIA":  "CASAMOU"
+    },
+    {
+        "SUCO":  "SELOI CRAIC",
+        "ALDEIA":  "COLIHOHO"
+    },
+    {
+        "SUCO":  "SELOI CRAIC",
+        "ALDEIA":  "FATUMANE"
+    },
+    {
+        "SUCO":  "SELOI CRAIC",
+        "ALDEIA":  "FAULARAN"
+    },
+    {
+        "SUCO":  "SELOI CRAIC",
+        "ALDEIA":  "HALALMETA"
+    },
+    {
+        "SUCO":  "SELOI CRAIC",
+        "ALDEIA":  "LEOBRAUDU"
+    },
+    {
+        "SUCO":  "SELOI CRAIC",
+        "ALDEIA":  "LIO"
+    },
+    {
+        "SUCO":  "SELOI CRAIC",
+        "ALDEIA":  "RAICOALEFA"
+    },
+    {
+        "SUCO":  "SELOI CRAIC",
+        "ALDEIA":  "TABULASI"
+    },
+    {
+        "SUCO":  "SELOI CRAIC",
+        "ALDEIA":  "TALIFURLEU"
+    },
+    {
+        "SUCO":  "SELOI MALERE",
+        "ALDEIA":  "COTBAURU"
+    },
+    {
+        "SUCO":  "SELOI MALERE",
+        "ALDEIA":  "HULAREMA"
+    },
+    {
+        "SUCO":  "SELOI MALERE",
+        "ALDEIA":  "KABASFATIN"
+    },
+    {
+        "SUCO":  "SELOI MALERE",
+        "ALDEIA":  "MALERE"
+    },
+    {
+        "SUCO":  "SELOI MALERE",
+        "ALDEIA":  "MAURUSA"
+    },
+    {
+        "SUCO":  "SELOI MALERE",
+        "ALDEIA":  "TARATIHI"
+    },
+    {
+        "SUCO":  "SELOI MALERE",
+        "ALDEIA":  "COTBAURU"
+    },
+    {
+        "SUCO":  "SELOI MALERE",
+        "ALDEIA":  "HULAREMA"
+    },
+    {
+        "SUCO":  "SELOI MALERE",
+        "ALDEIA":  "KABASFATIN"
+    },
+    {
+        "SUCO":  "SELOI MALERE",
+        "ALDEIA":  "MALERE"
+    },
+    {
+        "SUCO":  "SELOI MALERE",
+        "ALDEIA":  "MAURUSA"
+    },
+    {
+        "SUCO":  "SELOI MALERE",
+        "ALDEIA":  "TARATIHI"
+    },
+    {
+        "SUCO":  "SUCO LIURAI",
+        "ALDEIA":  "BANDERAHUN"
+    },
+    {
+        "SUCO":  "SUCO LIURAI",
+        "ALDEIA":  "COULAUDO"
+    },
+    {
+        "SUCO":  "SUCO LIURAI",
+        "ALDEIA":  "FATUBESSI"
+    },
+    {
+        "SUCO":  "SUCO LIURAI",
+        "ALDEIA":  "FATULMAU"
+    },
+    {
+        "SUCO":  "SUCO LIURAI",
+        "ALDEIA":  "LACLO"
+    },
+    {
+        "SUCO":  "SUCO LIURAI",
+        "ALDEIA":  "QUIRILELO"
+    },
+    {
+        "SUCO":  "SUCO LIURAI",
+        "ALDEIA":  "RAIMANSO"
+    },
+    {
+        "SUCO":  "SUCO LIURAI",
+        "ALDEIA":  "RAIREMA"
+    },
+    {
+        "SUCO":  "BOCOLELO",
+        "ALDEIA":  "DONFONAMO"
+    },
+    {
+        "SUCO":  "BOCOLELO",
+        "ALDEIA":  "MAUBERHATAN"
+    },
+    {
+        "SUCO":  "BOCOLELO",
+        "ALDEIA":  "ERMEQUI"
+    },
+    {
+        "SUCO":  "BOCOLELO",
+        "ALDEIA":  "KUNCIN"
+    },
+    {
+        "SUCO":  "COTOLAU",
+        "ALDEIA":  "BINONA"
+    },
+    {
+        "SUCO":  "COTOLAU",
+        "ALDEIA":  "COTOLAU"
+    },
+    {
+        "SUCO":  "COTOLAU",
+        "ALDEIA":  "LEBUCUCU"
+    },
+    {
+        "SUCO":  "COTOLAU",
+        "ALDEIA":  "ORNAI"
+    },
+    {
+        "SUCO":  "COTOLAU",
+        "ALDEIA":  "RAMERLAU"
+    },
+    {
+        "SUCO":  "FATISI",
+        "ALDEIA":  "BANRO"
+    },
+    {
+        "SUCO":  "FATISI",
+        "ALDEIA":  "MAUBOUC"
+    },
+    {
+        "SUCO":  "FATISI",
+        "ALDEIA":  "UMANLAU"
+    },
+    {
+        "SUCO":  "MADABENO",
+        "ALDEIA":  "BELUMHATU"
+    },
+    {
+        "SUCO":  "MADABENO",
+        "ALDEIA":  "DESMANHATA"
+    },
+    {
+        "SUCO":  "MADABENO",
+        "ALDEIA":  "LISMORI"
+    },
+    {
+        "SUCO":  "MADABENO",
+        "ALDEIA":  "MANEHALO"
+    },
+    {
+        "SUCO":  "MADABENO",
+        "ALDEIA":  "MANUFONI"
+    },
+    {
+        "SUCO":  "MADABENO",
+        "ALDEIA":  "REMAPATI"
+    },
+    {
+        "SUCO":  "TALITU",
+        "ALDEIA":  "CASMANTUTU"
+    },
+    {
+        "SUCO":  "TALITU",
+        "ALDEIA":  "FATUC-HUN"
+    },
+    {
+        "SUCO":  "TALITU",
+        "ALDEIA":  "QUELAE"
+    },
+    {
+        "SUCO":  "TALITU",
+        "ALDEIA":  "TALITU"
+    },
+    {
+        "SUCO":  "TOHUMETA",
+        "ALDEIA":  "ACADIRO"
+    },
+    {
+        "SUCO":  "TOHUMETA",
+        "ALDEIA":  "BERLIHU-META"
+    },
+    {
+        "SUCO":  "TOHUMETA",
+        "ALDEIA":  "TOHUMETA"
+    },
+    {
+        "SUCO":  "ACUBILITOHO",
+        "ALDEIA":  "ACUMATA"
+    },
+    {
+        "SUCO":  "ACUBILITOHO",
+        "ALDEIA":  "BIILOCO"
+    },
+    {
+        "SUCO":  "ACUBILITOHO",
+        "ALDEIA":  "HAUTOHO"
+    },
+    {
+        "SUCO":  "BERELEU",
+        "ALDEIA":  "BERELEU"
+    },
+    {
+        "SUCO":  "BERELEU",
+        "ALDEIA":  "LEBUMETAN"
+    },
+    {
+        "SUCO":  "BERELEU",
+        "ALDEIA":  "LEBUTU"
+    },
+    {
+        "SUCO":  "BERELEU",
+        "ALDEIA":  "RIAMORI"
+    },
+    {
+        "SUCO":  "BERELEU",
+        "ALDEIA":  "TATARESI"
+    },
+    {
+        "SUCO":  "BETULAU",
+        "ALDEIA":  "LEBUTUN"
+    },
+    {
+        "SUCO":  "BETULAU",
+        "ALDEIA":  "NAUMATA"
+    },
+    {
+        "SUCO":  "BETULAU",
+        "ALDEIA":  "SARABERE"
+    },
+    {
+        "SUCO":  "FAHISOI",
+        "ALDEIA":  "DAILORLUTA"
+    },
+    {
+        "SUCO":  "FAHISOI",
+        "ALDEIA":  "LOCOTOI"
+    },
+    {
+        "SUCO":  "FAHISOI",
+        "ALDEIA":  "TATILISAME"
+    },
+    {
+        "SUCO":  "FATURILAU",
+        "ALDEIA":  "CAIREMA"
+    },
+    {
+        "SUCO":  "FATURILAU",
+        "ALDEIA":  "LEBUMERAN"
+    },
+    {
+        "SUCO":  "MANUCASSA",
+        "ALDEIA":  "FATUMERIN"
+    },
+    {
+        "SUCO":  "MANUCASSA",
+        "ALDEIA":  "MANUTAI"
+    },
+    {
+        "SUCO":  "NAMOLESSO",
+        "ALDEIA":  "AITOIN"
+    },
+    {
+        "SUCO":  "NAMOLESSO",
+        "ALDEIA":  "LACABOU"
+    },
+    {
+        "SUCO":  "NAMOLESSO",
+        "ALDEIA":  "MAUCURUNAMO"
+    },
+    {
+        "SUCO":  "NAMOLESSO",
+        "ALDEIA":  "SEREMA"
+    },
+    {
+        "SUCO":  "ACUMAU",
+        "ALDEIA":  "AIMERAHUN"
+    },
+    {
+        "SUCO":  "ACUMAU",
+        "ALDEIA":  "FATUMANARO"
+    },
+    {
+        "SUCO":  "ACUMAU",
+        "ALDEIA":  "LEROLIÇA"
+    },
+    {
+        "SUCO":  "FADABLOCO",
+        "ALDEIA":  "LEQUIÇA"
+    },
+    {
+        "SUCO":  "FADABLOCO",
+        "ALDEIA":  "LILITEI"
+    },
+    {
+        "SUCO":  "FADABLOCO",
+        "ALDEIA":  "RAIFATU"
+    },
+    {
+        "SUCO":  "FADABLOCO",
+        "ALDEIA":  "RILEU"
+    },
+    {
+        "SUCO":  "FAHISOI",
+        "ALDEIA":  "BERELIURAI"
+    },
+    {
+        "SUCO":  "FAHISOI",
+        "ALDEIA":  "DERUTI"
+    },
+    {
+        "SUCO":  "FAHISOI",
+        "ALDEIA":  "MAUTOBA"
+    },
+    {
+        "SUCO":  "FATURASA",
+        "ALDEIA":  "BERELIÇO"
+    },
+    {
+        "SUCO":  "FATURASA",
+        "ALDEIA":  "CAITASO"
+    },
+    {
+        "SUCO":  "FATURASA",
+        "ALDEIA":  "FACULAU"
+    },
+    {
+        "SUCO":  "FATURASA",
+        "ALDEIA":  "RAEMERHEI"
+    },
+    {
+        "SUCO":  "HAUTOHO",
+        "ALDEIA":  "AIBUTIHUN"
+    },
+    {
+        "SUCO":  "HAUTOHO",
+        "ALDEIA":  "LEBUTU"
+    },
+    {
+        "SUCO":  "HAUTOHO",
+        "ALDEIA":  "RAEMERHEI"
+    },
+    {
+        "SUCO":  "MAUMETA",
+        "ALDEIA":  "AIBANA"
+    },
+    {
+        "SUCO":  "MAUMETA",
+        "ALDEIA":  "AITOI TUQUEU"
+    },
+    {
+        "SUCO":  "SUCO LIURAI",
+        "ALDEIA":  "COTOMORI"
+    },
+    {
+        "SUCO":  "SUCO LIURAI",
+        "ALDEIA":  "LARALUHA"
+    },
+    {
+        "SUCO":  "SUCO LIURAI",
+        "ALDEIA":  "MANUTANE"
+    },
+    {
+        "SUCO":  "TULATAQUEO",
+        "ALDEIA":  "AICURUS"
+    },
+    {
+        "SUCO":  "TULATAQUEO",
+        "ALDEIA":  "ROLULI"
+    },
+    {
+        "SUCO":  "TULATAQUEO",
+        "ALDEIA":  "SAMALETE"
+    },
+    {
+        "SUCO":  "AINARO",
+        "ALDEIA":  "AINARO"
+    },
+    {
+        "SUCO":  "AINARO",
+        "ALDEIA":  "BUILICO"
+    },
+    {
+        "SUCO":  "AINARO",
+        "ALDEIA":  "HATO-MERA"
+    },
+    {
+        "SUCO":  "AINARO",
+        "ALDEIA":  "LUGATÚ"
+    },
+    {
+        "SUCO":  "AINARO",
+        "ALDEIA":  "NUGUFÚ"
+    },
+    {
+        "SUCO":  "AINARO",
+        "ALDEIA":  "SEBAGULAU"
+    },
+    {
+        "SUCO":  "AINARO",
+        "ALDEIA":  "ELIGA"
+    },
+    {
+        "SUCO":  "CASSA",
+        "ALDEIA":  "BOLTAMA"
+    },
+    {
+        "SUCO":  "CASSA",
+        "ALDEIA":  "CIVIL"
+    },
+    {
+        "SUCO":  "CASSA",
+        "ALDEIA":  "LAILIMA"
+    },
+    {
+        "SUCO":  "CASSA",
+        "ALDEIA":  "AU-SUCA BEMORIS"
+    },
+    {
+        "SUCO":  "CASSA",
+        "ALDEIA":  "QUEÇA-MAU"
+    },
+    {
+        "SUCO":  "MANUTACI",
+        "ALDEIA":  "BAU-HATI-LAU"
+    },
+    {
+        "SUCO":  "MANUTACI",
+        "ALDEIA":  "CANUDO"
+    },
+    {
+        "SUCO":  "MANUTACI",
+        "ALDEIA":  "HATO-META-UDO"
+    },
+    {
+        "SUCO":  "MANUTACI",
+        "ALDEIA":  "RAE-BUTI-UDO"
+    },
+    {
+        "SUCO":  "MAU-NUNO",
+        "ALDEIA":  "AILEU"
+    },
+    {
+        "SUCO":  "MAU-NUNO",
+        "ALDEIA":  "MAMA-LAU"
+    },
+    {
+        "SUCO":  "MAU-NUNO",
+        "ALDEIA":  "MAU-SUCA"
+    },
+    {
+        "SUCO":  "MAU-ULO",
+        "ALDEIA":  "DAGAMESSA"
+    },
+    {
+        "SUCO":  "MAU-ULO",
+        "ALDEIA":  "HATO-LAU"
+    },
+    {
+        "SUCO":  "MAU-ULO",
+        "ALDEIA":  "HATO-LELO"
+    },
+    {
+        "SUCO":  "MAU-ULO",
+        "ALDEIA":  "MAU-ULO-PÚ"
+    },
+    {
+        "SUCO":  "MAU-ULO",
+        "ALDEIA":  "MAU-ULU-LAU"
+    },
+    {
+        "SUCO":  "SORO",
+        "ALDEIA":  "GUER-UDO"
+    },
+    {
+        "SUCO":  "SORO",
+        "ALDEIA":  "LEOLALA"
+    },
+    {
+        "SUCO":  "SORO",
+        "ALDEIA":  "POELAU"
+    },
+    {
+        "SUCO":  "SORO",
+        "ALDEIA":  "TERLORA"
+    },
+    {
+        "SUCO":  "SURO-CRAIC",
+        "ALDEIA":  "AILAU"
+    },
+    {
+        "SUCO":  "SURO-CRAIC",
+        "ALDEIA":  "BAZAR"
+    },
+    {
+        "SUCO":  "SURO-CRAIC",
+        "ALDEIA":  "NÓ-ULO"
+    },
+    {
+        "SUCO":  "SURO-CRAIC",
+        "ALDEIA":  "RIA-MORI"
+    },
+    {
+        "SUCO":  "FOHO-AI-LICO",
+        "ALDEIA":  "AILORA"
+    },
+    {
+        "SUCO":  "FOHO-AI-LICO",
+        "ALDEIA":  "AINARO-QUIC"
+    },
+    {
+        "SUCO":  "FOHO-AI-LICO",
+        "ALDEIA":  "BAHA"
+    },
+    {
+        "SUCO":  "FOHO-AI-LICO",
+        "ALDEIA":  "LEBO-MERA"
+    },
+    {
+        "SUCO":  "FOHO-AI-LICO",
+        "ALDEIA":  "LESSO"
+    },
+    {
+        "SUCO":  "FOHO-AI-LICO",
+        "ALDEIA":  "RAIMERLAU"
+    },
+    {
+        "SUCO":  "LEOLIMA",
+        "ALDEIA":  "AIMERLEU"
+    },
+    {
+        "SUCO":  "LEOLIMA",
+        "ALDEIA":  "DAUSUR"
+    },
+    {
+        "SUCO":  "LEOLIMA",
+        "ALDEIA":  "GOULAU"
+    },
+    {
+        "SUCO":  "LEOLIMA",
+        "ALDEIA":  "GROTO"
+    },
+    {
+        "SUCO":  "LEOLIMA",
+        "ALDEIA":  "HUTSEO"
+    },
+    {
+        "SUCO":  "LEOLIMA",
+        "ALDEIA":  "LESSE"
+    },
+    {
+        "SUCO":  "LEOLIMA",
+        "ALDEIA":  "LURO"
+    },
+    {
+        "SUCO":  "LEOLIMA",
+        "ALDEIA":  "NUNO-BOCO"
+    },
+    {
+        "SUCO":  "LEOLIMA",
+        "ALDEIA":  "RAE-SORO"
+    },
+    {
+        "SUCO":  "LEOLIMA",
+        "ALDEIA":  "SURO-CRAIC"
+    },
+    {
+        "SUCO":  "MAUCHIGA",
+        "ALDEIA":  "GOULORA"
+    },
+    {
+        "SUCO":  "MAUCHIGA",
+        "ALDEIA":  "HATO-QUERO"
+    },
+    {
+        "SUCO":  "MAUCHIGA",
+        "ALDEIA":  "LEOTELO I"
+    },
+    {
+        "SUCO":  "MAUCHIGA",
+        "ALDEIA":  "LEOTELO II"
+    },
+    {
+        "SUCO":  "MAUCHIGA",
+        "ALDEIA":  "MAUCHIGA"
+    },
+    {
+        "SUCO":  "MULO",
+        "ALDEIA":  "AITUTO"
+    },
+    {
+        "SUCO":  "MULO",
+        "ALDEIA":  "BLEHETO"
+    },
+    {
+        "SUCO":  "MULO",
+        "ALDEIA":  "HAUTIO"
+    },
+    {
+        "SUCO":  "MULO",
+        "ALDEIA":  "MANO-MERA"
+    },
+    {
+        "SUCO":  "MULO",
+        "ALDEIA":  "MAULAHULO"
+    },
+    {
+        "SUCO":  "MULO",
+        "ALDEIA":  "MULO"
+    },
+    {
+        "SUCO":  "MULO",
+        "ALDEIA":  "QUEORUDO"
+    },
+    {
+        "SUCO":  "MULO",
+        "ALDEIA":  "TATIRI"
+    },
+    {
+        "SUCO":  "NUNO-MOGUE",
+        "ALDEIA":  "HATO-BUILICO"
+    },
+    {
+        "SUCO":  "NUNO-MOGUE",
+        "ALDEIA":  "HATO-SERAQUEI"
+    },
+    {
+        "SUCO":  "NUNO-MOGUE",
+        "ALDEIA":  "LAQUECO"
+    },
+    {
+        "SUCO":  "NUNO-MOGUE",
+        "ALDEIA":  "LEBULAU"
+    },
+    {
+        "SUCO":  "TULATAQUEO",
+        "ALDEIA":  "DACILELO"
+    },
+    {
+        "SUCO":  "NUNO-MOGUE",
+        "ALDEIA":  "MAUSOROMATA"
+    },
+    {
+        "SUCO":  "NUNO-MOGUE",
+        "ALDEIA":  "NUNO-MOGUE-LAU"
+    },
+    {
+        "SUCO":  "NUNO-MOGUE",
+        "ALDEIA":  "QEOREMA"
+    },
+    {
+        "SUCO":  "NUNO-MOGUE",
+        "ALDEIA":  "TUCARO"
+    },
+    {
+        "SUCO":  "AITUTO",
+        "ALDEIA":  "AIHOU"
+    },
+    {
+        "SUCO":  "AITUTO",
+        "ALDEIA":  "AIRACA-LAU"
+    },
+    {
+        "SUCO":  "AITUTO",
+        "ALDEIA":  "BETULALA"
+    },
+    {
+        "SUCO":  "AITUTO",
+        "ALDEIA":  "GOULOLO"
+    },
+    {
+        "SUCO":  "AITUTO",
+        "ALDEIA":  "HATO-BUTI"
+    },
+    {
+        "SUCO":  "AITUTO",
+        "ALDEIA":  "LEBUTUTO"
+    },
+    {
+        "SUCO":  "AITUTO",
+        "ALDEIA":  "LIENTUTO"
+    },
+    {
+        "SUCO":  "AITUTO",
+        "ALDEIA":  "MAU-LEFO"
+    },
+    {
+        "SUCO":  "AITUTO",
+        "ALDEIA":  "RUSSULAU"
+    },
+    {
+        "SUCO":  "EDI",
+        "ALDEIA":  "DEMUTETE"
+    },
+    {
+        "SUCO":  "EDI",
+        "ALDEIA":  "HEBAU"
+    },
+    {
+        "SUCO":  "EDI",
+        "ALDEIA":  "LOBIBO"
+    },
+    {
+        "SUCO":  "EDI",
+        "ALDEIA":  "RAI-MERA"
+    },
+    {
+        "SUCO":  "EDI",
+        "ALDEIA":  "TALALE"
+    },
+    {
+        "SUCO":  "EDI",
+        "ALDEIA":  "TALI-FELO"
+    },
+    {
+        "SUCO":  "FATUBESSI",
+        "ALDEIA":  "CAITARA"
+    },
+    {
+        "SUCO":  "FATUBESSI",
+        "ALDEIA":  "CASSIMIDEI"
+    },
+    {
+        "SUCO":  "FATUBESSI",
+        "ALDEIA":  "HOHULO"
+    },
+    {
+        "SUCO":  "FATUBESSI",
+        "ALDEIA":  "RAE-BUTI-LAU"
+    },
+    {
+        "SUCO":  "FATUBESSI",
+        "ALDEIA":  "TITIBAURIA"
+    },
+    {
+        "SUCO":  "FATUBESSI",
+        "ALDEIA":  "TUTU-FILI"
+    },
+    {
+        "SUCO":  "HORAI-QUIC",
+        "ALDEIA":  "CARTOLO"
+    },
+    {
+        "SUCO":  "HORAI-QUIC",
+        "ALDEIA":  "GOUREMA"
+    },
+    {
+        "SUCO":  "HORAI-QUIC",
+        "ALDEIA":  "HATUSSAO"
+    },
+    {
+        "SUCO":  "HORAI-QUIC",
+        "ALDEIA":  "LAU-HELI"
+    },
+    {
+        "SUCO":  "SUCO LIURAI",
+        "ALDEIA":  "BERE-TAI"
+    },
+    {
+        "SUCO":  "SUCO LIURAI",
+        "ALDEIA":  "ERBEAN"
+    },
+    {
+        "SUCO":  "SUCO LIURAI",
+        "ALDEIA":  "HOHO-NARO"
+    },
+    {
+        "SUCO":  "SUCO LIURAI",
+        "ALDEIA":  "MAU-MUDE"
+    },
+    {
+        "SUCO":  "MANELOBAS",
+        "ALDEIA":  "COTOMATA"
+    },
+    {
+        "SUCO":  "MANELOBAS",
+        "ALDEIA":  "ERNARO"
+    },
+    {
+        "SUCO":  "MANELOBAS",
+        "ALDEIA":  "AUTEI"
+    },
+    {
+        "SUCO":  "MANELOBAS",
+        "ALDEIA":  "HAUTILO"
+    },
+    {
+        "SUCO":  "MANETÚ",
+        "ALDEIA":  "BORO-ULO"
+    },
+    {
+        "SUCO":  "MANETÚ",
+        "ALDEIA":  "DAU-LELO"
+    },
+    {
+        "SUCO":  "MANETÚ",
+        "ALDEIA":  "HAHI-TALI"
+    },
+    {
+        "SUCO":  "MANETÚ",
+        "ALDEIA":  "LEBO-LULI"
+    },
+    {
+        "SUCO":  "MANETÚ",
+        "ALDEIA":  "MAU-LAI"
+    },
+    {
+        "SUCO":  "MANETÚ",
+        "ALDEIA":  "QUIRI-COLI"
+    },
+    {
+        "SUCO":  "MANETÚ",
+        "ALDEIA":  "RUSSULAU"
+    },
+    {
+        "SUCO":  "MAUBISSE",
+        "ALDEIA":  "CANO-REMA"
+    },
+    {
+        "SUCO":  "MAUBISSE",
+        "ALDEIA":  "GOULALA"
+    },
+    {
+        "SUCO":  "MAUBISSE",
+        "ALDEIA":  "HATO-FAE"
+    },
+    {
+        "SUCO":  "MAUBISSE",
+        "ALDEIA":  "HATO-LULI"
+    },
+    {
+        "SUCO":  "MAUBISSE",
+        "ALDEIA":  "HAUTADO"
+    },
+    {
+        "SUCO":  "MAUBISSE",
+        "ALDEIA":  "LEQUI-TEI"
+    },
+    {
+        "SUCO":  "MAUBISSE",
+        "ALDEIA":  "RIA-LECO"
+    },
+    {
+        "SUCO":  "MAUBISSE",
+        "ALDEIA":  "RIA-MORI"
+    },
+    {
+        "SUCO":  "MAUBISSE",
+        "ALDEIA":  "SARLALA"
+    },
+    {
+        "SUCO":  "MAUBISSE",
+        "ALDEIA":  "TELI-TUCO"
+    },
+    {
+        "SUCO":  "MAUBISSE",
+        "ALDEIA":  "URA-HOU"
+    },
+    {
+        "SUCO":  "MAUBISSE",
+        "ALDEIA":  "VILA"
+    },
+    {
+        "SUCO":  "MAULAU",
+        "ALDEIA":  "AIHOSAN"
+    },
+    {
+        "SUCO":  "MAULAU",
+        "ALDEIA":  "HAHI-MAU"
+    },
+    {
+        "SUCO":  "MAULAU",
+        "ALDEIA":  "HATO-CADE"
+    },
+    {
+        "SUCO":  "MAULAU",
+        "ALDEIA":  "HATO-LETE"
+    },
+    {
+        "SUCO":  "MAULAU",
+        "ALDEIA":  "LACA-MALI-CAU"
+    },
+    {
+        "SUCO":  "MAULAU",
+        "ALDEIA":  "LUMO-LULI"
+    },
+    {
+        "SUCO":  "MAULAU",
+        "ALDEIA":  "MALERIA"
+    },
+    {
+        "SUCO":  "MAULAU",
+        "ALDEIA":  "RITA"
+    },
+    {
+        "SUCO":  "MAULAU",
+        "ALDEIA":  "TARA-BULA"
+    },
+    {
+        "SUCO":  "MAULAU",
+        "ALDEIA":  "USSULULI"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "BUIBELA"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "LENA"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "OQUI-LARI"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "UAI-MATA"
+    },
+    {
+        "SUCO":  "ALAWA CRAIK",
+        "ALDEIA":  "AFAGUIA"
+    },
+    {
+        "SUCO":  "ALAWA CRAIK",
+        "ALDEIA":  "ALAUA"
+    },
+    {
+        "SUCO":  "ALAWA CRAIK",
+        "ALDEIA":  "NE-OLIDAE"
+    },
+    {
+        "SUCO":  "ALAWA CRAIK",
+        "ALDEIA":  "SORUCAMA"
+    },
+    {
+        "SUCO":  "ALAWA CRAIK",
+        "ALDEIA":  "UA-SUFA"
+    },
+    {
+        "SUCO":  "ALAWA LETEN",
+        "ALDEIA":  "AE-AFA"
+    },
+    {
+        "SUCO":  "ALAWA LETEN",
+        "ALDEIA":  "ALAUA"
+    },
+    {
+        "SUCO":  "ALAWA LETEN",
+        "ALDEIA":  "BIBILALARI"
+    },
+    {
+        "SUCO":  "ALAWA LETEN",
+        "ALDEIA":  "MAURUBI-ASSA"
+    },
+    {
+        "SUCO":  "ALAWA LETEN",
+        "ALDEIA":  "SELIBERE"
+    },
+    {
+        "SUCO":  "DEFAWASI",
+        "ALDEIA":  "DEFAWASI"
+    },
+    {
+        "SUCO":  "DEFAWASI",
+        "ALDEIA":  "LARI-BERE"
+    },
+    {
+        "SUCO":  "DEFAWASI",
+        "ALDEIA":  "SAE-META"
+    },
+    {
+        "SUCO":  "DEFAWASI",
+        "ALDEIA":  "UAROU"
+    },
+    {
+        "SUCO":  "HAE CONI",
+        "ALDEIA":  "AFALARI"
+    },
+    {
+        "SUCO":  "HAE CONI",
+        "ALDEIA":  "BAHATATA"
+    },
+    {
+        "SUCO":  "HAE CONI",
+        "ALDEIA":  "BASARAUAI"
+    },
+    {
+        "SUCO":  "HAE CONI",
+        "ALDEIA":  "LARI SULA"
+    },
+    {
+        "SUCO":  "HAE CONI",
+        "ALDEIA":  "LARIGUA"
+    },
+    {
+        "SUCO":  "HAE CONI",
+        "ALDEIA":  "UAIBORO"
+    },
+    {
+        "SUCO":  "LARISULA",
+        "ALDEIA":  "BAIANA"
+    },
+    {
+        "SUCO":  "LARISULA",
+        "ALDEIA":  "BIBIDAE"
+    },
+    {
+        "SUCO":  "LARISULA",
+        "ALDEIA":  "BUBU-HA"
+    },
+    {
+        "SUCO":  "LARISULA",
+        "ALDEIA":  "LAUHARE"
+    },
+    {
+        "SUCO":  "LARISULA",
+        "ALDEIA":  "TIRIFALO"
+    },
+    {
+        "SUCO":  "LARISULA",
+        "ALDEIA":  "UATA TEFO"
+    },
+    {
+        "SUCO":  "LARISULA",
+        "ALDEIA":  "URO"
+    },
+    {
+        "SUCO":  "LAVATERI",
+        "ALDEIA":  "FANALOLO"
+    },
+    {
+        "SUCO":  "LAVATERI",
+        "ALDEIA":  "LEDANA"
+    },
+    {
+        "SUCO":  "LAVATERI",
+        "ALDEIA":  "ONORTIBALARI"
+    },
+    {
+        "SUCO":  "LAVATERI",
+        "ALDEIA":  "OSSO ISSI LARI"
+    },
+    {
+        "SUCO":  "LAVATERI",
+        "ALDEIA":  "UABUBO"
+    },
+    {
+        "SUCO":  "OSSO HUNA",
+        "ALDEIA":  "BETULARI"
+    },
+    {
+        "SUCO":  "OSSO HUNA",
+        "ALDEIA":  "UAIBUITA\u0027I"
+    },
+    {
+        "SUCO":  "OSSO HUNA",
+        "ALDEIA":  "UAICADAE"
+    },
+    {
+        "SUCO":  "SAMALARI",
+        "ALDEIA":  "DARALOI LETEN"
+    },
+    {
+        "SUCO":  "SAMALARI",
+        "ALDEIA":  "DARALOI-CRAIK"
+    },
+    {
+        "SUCO":  "SAMALARI",
+        "ALDEIA":  "IRAOSSO"
+    },
+    {
+        "SUCO":  "SAMALARI",
+        "ALDEIA":  "TAUBERE"
+    },
+    {
+        "SUCO":  "UACALA",
+        "ALDEIA":  "BABORO"
+    },
+    {
+        "SUCO":  "UACALA",
+        "ALDEIA":  "BAIAFA"
+    },
+    {
+        "SUCO":  "UACALA",
+        "ALDEIA":  "BETU-MUTO"
+    },
+    {
+        "SUCO":  "UACALA",
+        "ALDEIA":  "UACALA"
+    },
+    {
+        "SUCO":  "BAHU",
+        "ALDEIA":  "ANA-ULO"
+    },
+    {
+        "SUCO":  "BAHU",
+        "ALDEIA":  "BOI-LE"
+    },
+    {
+        "SUCO":  "BAHU",
+        "ALDEIA":  "LAMEGUA"
+    },
+    {
+        "SUCO":  "BAHU",
+        "ALDEIA":  "MACADAI"
+    },
+    {
+        "SUCO":  "BAHU",
+        "ALDEIA":  "RO-ULO"
+    },
+    {
+        "SUCO":  "BUCOLI",
+        "ALDEIA":  "AUBACA"
+    },
+    {
+        "SUCO":  "BUCOLI",
+        "ALDEIA":  "LEQUI LOI UATO"
+    },
+    {
+        "SUCO":  "BUCOLI",
+        "ALDEIA":  "LULIHENI"
+    },
+    {
+        "SUCO":  "BUCOLI",
+        "ALDEIA":  "MACADAI DE BAIXO"
+    },
+    {
+        "SUCO":  "BUCOLI",
+        "ALDEIA":  "MACADAI DE CIMA"
+    },
+    {
+        "SUCO":  "BUCOLI",
+        "ALDEIA":  "UAISEMO"
+    },
+    {
+        "SUCO":  "BUIBAU",
+        "ALDEIA":  "ALALA"
+    },
+    {
+        "SUCO":  "BUIBAU",
+        "ALDEIA":  "BUIBAU"
+    },
+    {
+        "SUCO":  "BUIBAU",
+        "ALDEIA":  "BUILAI"
+    },
+    {
+        "SUCO":  "BUIBAU",
+        "ALDEIA":  "LOIDUA"
+    },
+    {
+        "SUCO":  "BUIBAU",
+        "ALDEIA":  "MANULAI"
+    },
+    {
+        "SUCO":  "BUIBAU",
+        "ALDEIA":  "SAMALACULIBA"
+    },
+    {
+        "SUCO":  "BURUMA",
+        "ALDEIA":  "CASMUTO"
+    },
+    {
+        "SUCO":  "BURUMA",
+        "ALDEIA":  "ONO-SERE"
+    },
+    {
+        "SUCO":  "BURUMA",
+        "ALDEIA":  "SOLI-UA"
+    },
+    {
+        "SUCO":  "BURUMA",
+        "ALDEIA":  "TACI"
+    },
+    {
+        "SUCO":  "CAIBADA",
+        "ALDEIA":  "ANA-UARO"
+    },
+    {
+        "SUCO":  "CAIBADA",
+        "ALDEIA":  "BORU-BAHA"
+    },
+    {
+        "SUCO":  "CAIBADA",
+        "ALDEIA":  "CAIOBILALE"
+    },
+    {
+        "SUCO":  "CAIBADA",
+        "ALDEIA":  "DATA-UA"
+    },
+    {
+        "SUCO":  "CAIBADA",
+        "ALDEIA":  "HAUROBU"
+    },
+    {
+        "SUCO":  "CAIBADA",
+        "ALDEIA":  "MAULAME"
+    },
+    {
+        "SUCO":  "CAIBADA",
+        "ALDEIA":  "UANI-UMA"
+    },
+    {
+        "SUCO":  "GARIUAI",
+        "ALDEIA":  "BAHAMORI"
+    },
+    {
+        "SUCO":  "GARIUAI",
+        "ALDEIA":  "CAIRIRI"
+    },
+    {
+        "SUCO":  "GARIUAI",
+        "ALDEIA":  "DARASULA"
+    },
+    {
+        "SUCO":  "GARIUAI",
+        "ALDEIA":  "GARIUAI"
+    },
+    {
+        "SUCO":  "GARIUAI",
+        "ALDEIA":  "MAUCALE"
+    },
+    {
+        "SUCO":  "GARIUAI",
+        "ALDEIA":  "UAIBEHANA"
+    },
+    {
+        "SUCO":  "GARIUAI",
+        "ALDEIA":  "UATU-UA"
+    },
+    {
+        "SUCO":  "GARIUAI",
+        "ALDEIA":  "UATURAU"
+    },
+    {
+        "SUCO":  "SAMALARI",
+        "ALDEIA":  "FESTAU"
+    },
+    {
+        "SUCO":  "SAMALARI",
+        "ALDEIA":  "OSSOLUGA"
+    },
+    {
+        "SUCO":  "SAMALARI",
+        "ALDEIA":  "SAMALARI"
+    },
+    {
+        "SUCO":  "SAMALARI",
+        "ALDEIA":  "SORULAI"
+    },
+    {
+        "SUCO":  "SEIÇAL",
+        "ALDEIA":  "AGUE"
+    },
+    {
+        "SUCO":  "SEIÇAL",
+        "ALDEIA":  "HENE-UABUBO"
+    },
+    {
+        "SUCO":  "SEIÇAL",
+        "ALDEIA":  "LACODA"
+    },
+    {
+        "SUCO":  "SEIÇAL",
+        "ALDEIA":  "LOIBOROUAI"
+    },
+    {
+        "SUCO":  "SEIÇAL",
+        "ALDEIA":  "UMAQUEREK"
+    },
+    {
+        "SUCO":  "TIRILOLO",
+        "ALDEIA":  "BETULALE"
+    },
+    {
+        "SUCO":  "TIRILOLO",
+        "ALDEIA":  "CAICIDO"
+    },
+    {
+        "SUCO":  "TIRILOLO",
+        "ALDEIA":  "LIALAILESSO"
+    },
+    {
+        "SUCO":  "TIRILOLO",
+        "ALDEIA":  "LUTUMUTO"
+    },
+    {
+        "SUCO":  "TIRILOLO",
+        "ALDEIA":  "OSSO-UA"
+    },
+    {
+        "SUCO":  "TIRILOLO",
+        "ALDEIA":  "PARLAMENTO"
+    },
+    {
+        "SUCO":  "TRILOCA",
+        "ALDEIA":  "AUBACA"
+    },
+    {
+        "SUCO":  "TRILOCA",
+        "ALDEIA":  "BADO-HO\u0027O"
+    },
+    {
+        "SUCO":  "TRILOCA",
+        "ALDEIA":  "LEQUILOI UATO"
+    },
+    {
+        "SUCO":  "TRILOCA",
+        "ALDEIA":  "MACADAI"
+    },
+    {
+        "SUCO":  "UAILILI",
+        "ALDEIA":  "AFACAIMAU"
+    },
+    {
+        "SUCO":  "UAILILI",
+        "ALDEIA":  "AFAGUA"
+    },
+    {
+        "SUCO":  "UAILILI",
+        "ALDEIA":  "ALALA"
+    },
+    {
+        "SUCO":  "UAILILI",
+        "ALDEIA":  "LEDATAME"
+    },
+    {
+        "SUCO":  "UAILILI",
+        "ALDEIA":  "MANULAI"
+    },
+    {
+        "SUCO":  "UAILILI",
+        "ALDEIA":  "SAMALACULIBA"
+    },
+    {
+        "SUCO":  "UAILILI",
+        "ALDEIA":  "UAIMANUBOE"
+    },
+    {
+        "SUCO":  "UAILILI",
+        "ALDEIA":  "UATUBALA"
+    },
+    {
+        "SUCO":  "UAILILI",
+        "ALDEIA":  "UATURAU DE BAIXO"
+    },
+    {
+        "SUCO":  "UAILILI",
+        "ALDEIA":  "UATURAU DE CIMA"
+    },
+    {
+        "SUCO":  "ATELARI",
+        "ALDEIA":  "ATELARI"
+    },
+    {
+        "SUCO":  "ATELARI",
+        "ALDEIA":  "AURABA"
+    },
+    {
+        "SUCO":  "ATELARI",
+        "ALDEIA":  "LAUADAE"
+    },
+    {
+        "SUCO":  "ATELARI",
+        "ALDEIA":  "LIARAFA"
+    },
+    {
+        "SUCO":  "ATELARI",
+        "ALDEIA":  "LOILARI"
+    },
+    {
+        "SUCO":  "ATELARI",
+        "ALDEIA":  "NELU UAI"
+    },
+    {
+        "SUCO":  "ATELARI",
+        "ALDEIA":  "SAMAGATA"
+    },
+    {
+        "SUCO":  "ATELARI",
+        "ALDEIA":  "SIGUILABA"
+    },
+    {
+        "SUCO":  "ATELARI",
+        "ALDEIA":  "SIRIMANA"
+    },
+    {
+        "SUCO":  "ATELARI",
+        "ALDEIA":  "UATALOFO"
+    },
+    {
+        "SUCO":  "LIBAGUA",
+        "ALDEIA":  "BUIBATA"
+    },
+    {
+        "SUCO":  "LIBAGUA",
+        "ALDEIA":  "LARIMUTA"
+    },
+    {
+        "SUCO":  "LIBAGUA",
+        "ALDEIA":  "LARINO"
+    },
+    {
+        "SUCO":  "LIBAGUA",
+        "ALDEIA":  "LIBAGUA"
+    },
+    {
+        "SUCO":  "LIBAGUA",
+        "ALDEIA":  "TIRILOLO"
+    },
+    {
+        "SUCO":  "NUNIRA",
+        "ALDEIA":  "BORULAU"
+    },
+    {
+        "SUCO":  "NUNIRA",
+        "ALDEIA":  "BUSCAULARI"
+    },
+    {
+        "SUCO":  "NUNIRA",
+        "ALDEIA":  "LALULAI"
+    },
+    {
+        "SUCO":  "NUNIRA",
+        "ALDEIA":  "LOILACO"
+    },
+    {
+        "SUCO":  "NUNIRA",
+        "ALDEIA":  "UASILAUA"
+    },
+    {
+        "SUCO":  "SAELARI",
+        "ALDEIA":  "BUBULOMA"
+    },
+    {
+        "SUCO":  "SAELARI",
+        "ALDEIA":  "LARI-LEDANA"
+    },
+    {
+        "SUCO":  "SAELARI",
+        "ALDEIA":  "LARI SULA"
+    },
+    {
+        "SUCO":  "SAELARI",
+        "ALDEIA":  "LARI TAU"
+    },
+    {
+        "SUCO":  "SAELARI",
+        "ALDEIA":  "LAU HARE"
+    },
+    {
+        "SUCO":  "SAELARI",
+        "ALDEIA":  "RIADAE"
+    },
+    {
+        "SUCO":  "SAELARI",
+        "ALDEIA":  "SAELARI"
+    },
+    {
+        "SUCO":  "SAELARI",
+        "ALDEIA":  "SAMALOLO"
+    },
+    {
+        "SUCO":  "SAELARI",
+        "ALDEIA":  "TERUBALA"
+    },
+    {
+        "SUCO":  "SAGADATE",
+        "ALDEIA":  "ABUTI"
+    },
+    {
+        "SUCO":  "SAGADATE",
+        "ALDEIA":  "ALASAFA"
+    },
+    {
+        "SUCO":  "SAGADATE",
+        "ALDEIA":  "AURABA"
+    },
+    {
+        "SUCO":  "SAGADATE",
+        "ALDEIA":  "BELIUALI"
+    },
+    {
+        "SUCO":  "SAGADATE",
+        "ALDEIA":  "IA SULA"
+    },
+    {
+        "SUCO":  "SAGADATE",
+        "ALDEIA":  "NAHA-AFA"
+    },
+    {
+        "SUCO":  "SAGADATE",
+        "ALDEIA":  "ONE-BU\u0027O"
+    },
+    {
+        "SUCO":  "SAGADATE",
+        "ALDEIA":  "SAMAGATA"
+    },
+    {
+        "SUCO":  "SAGADATE",
+        "ALDEIA":  "SELEGUA"
+    },
+    {
+        "SUCO":  "SAGADATE",
+        "ALDEIA":  "SIRE-BU\u0027U"
+    },
+    {
+        "SUCO":  "SAGADATE",
+        "ALDEIA":  "ULABUTI"
+    },
+    {
+        "SUCO":  "SAMALARI",
+        "ALDEIA":  "DESAGUA"
+    },
+    {
+        "SUCO":  "SAMALARI",
+        "ALDEIA":  "LALU UAI"
+    },
+    {
+        "SUCO":  "SAMALARI",
+        "ALDEIA":  "LUALARI"
+    },
+    {
+        "SUCO":  "SAMALARI",
+        "ALDEIA":  "SAE UATA ISSI"
+    },
+    {
+        "SUCO":  "SAMALARI",
+        "ALDEIA":  "SAMALARI"
+    },
+    {
+        "SUCO":  "SAMALARI",
+        "ALDEIA":  "SORUGUA"
+    },
+    {
+        "SUCO":  "SAMALARI",
+        "ALDEIA":  "UERU-MATA"
+    },
+    {
+        "SUCO":  "SOBA",
+        "ALDEIA":  "ASSA-NUNO"
+    },
+    {
+        "SUCO":  "SOBA",
+        "ALDEIA":  "BOLE HA"
+    },
+    {
+        "SUCO":  "SOBA",
+        "ALDEIA":  "BUTUFALO"
+    },
+    {
+        "SUCO":  "SOBA",
+        "ALDEIA":  "FATILIRI"
+    },
+    {
+        "SUCO":  "SOBA",
+        "ALDEIA":  "HEU-UAI"
+    },
+    {
+        "SUCO":  "SOBA",
+        "ALDEIA":  "LAICUA"
+    },
+    {
+        "SUCO":  "TEQUINAUMATA",
+        "ALDEIA":  "BULUBAI"
+    },
+    {
+        "SUCO":  "TEQUINAUMATA",
+        "ALDEIA":  "CAICASALARI"
+    },
+    {
+        "SUCO":  "TEQUINAUMATA",
+        "ALDEIA":  "ITI-DAHO"
+    },
+    {
+        "SUCO":  "TEQUINAUMATA",
+        "ALDEIA":  "SAMAGUIA"
+    },
+    {
+        "SUCO":  "ABAFALA",
+        "ALDEIA":  "ASSA-LOQUI"
+    },
+    {
+        "SUCO":  "ABAFALA",
+        "ALDEIA":  "CARANU"
+    },
+    {
+        "SUCO":  "ABAFALA",
+        "ALDEIA":  "MUMANA"
+    },
+    {
+        "SUCO":  "ABAFALA",
+        "ALDEIA":  "TELAHA"
+    },
+    {
+        "SUCO":  "ABO",
+        "ALDEIA":  "ABO CAIREDO"
+    },
+    {
+        "SUCO":  "ABO",
+        "ALDEIA":  "ABO-DA\u0027E-MENA"
+    },
+    {
+        "SUCO":  "ABO",
+        "ALDEIA":  "ABO-LIR"
+    },
+    {
+        "SUCO":  "ABO",
+        "ALDEIA":  "ABO-MATEBIAN"
+    },
+    {
+        "SUCO":  "AFAÇÀ",
+        "ALDEIA":  "BORALAI"
+    },
+    {
+        "SUCO":  "AFAÇÀ",
+        "ALDEIA":  "ULIGATA"
+    },
+    {
+        "SUCO":  "AFAÇÀ",
+        "ALDEIA":  "VECUBUTI"
+    },
+    {
+        "SUCO":  "BAGUIA",
+        "ALDEIA":  "BUTILEO"
+    },
+    {
+        "SUCO":  "BAGUIA",
+        "ALDEIA":  "LAUA-LIU"
+    },
+    {
+        "SUCO":  "BAGUIA",
+        "ALDEIA":  "SARAIDA"
+    },
+    {
+        "SUCO":  "BUALALE",
+        "ALDEIA":  "LIALURA"
+    },
+    {
+        "SUCO":  "BUALALE",
+        "ALDEIA":  "OSSO-MESSA"
+    },
+    {
+        "SUCO":  "GURUÇÀ",
+        "ALDEIA":  "EU-AFA"
+    },
+    {
+        "SUCO":  "GURUÇÀ",
+        "ALDEIA":  "FAE-UA"
+    },
+    {
+        "SUCO":  "GURUÇÀ",
+        "ALDEIA":  "LACULELA"
+    },
+    {
+        "SUCO":  "GURUÇÀ",
+        "ALDEIA":  "SAEBERE"
+    },
+    {
+        "SUCO":  "GURUÇÀ",
+        "ALDEIA":  "UADABORU"
+    },
+    {
+        "SUCO":  "LACOLIU",
+        "ALDEIA":  "LACODALA"
+    },
+    {
+        "SUCO":  "LACOLIU",
+        "ALDEIA":  "MUCUBUBO"
+    },
+    {
+        "SUCO":  "LACOLIU",
+        "ALDEIA":  "UAULE"
+    },
+    {
+        "SUCO":  "LAISOROLAI DE BAIXO",
+        "ALDEIA":  "DARA-OMA"
+    },
+    {
+        "SUCO":  "LAISOROLAI DE BAIXO",
+        "ALDEIA":  "LEGO"
+    },
+    {
+        "SUCO":  "LAISOROLAI DE BAIXO",
+        "ALDEIA":  "SAUA-CASSA"
+    },
+    {
+        "SUCO":  "LAISOROLAI DE BAIXO",
+        "ALDEIA":  "ULU-SOR"
+    },
+    {
+        "SUCO":  "LAISOROLAI DE CIMA",
+        "ALDEIA":  "BATICASSA"
+    },
+    {
+        "SUCO":  "LAISOROLAI DE CIMA",
+        "ALDEIA":  "UAIDABA"
+    },
+    {
+        "SUCO":  "LAISOROLAI DE CIMA",
+        "ALDEIA":  "UATA-LIU"
+    },
+    {
+        "SUCO":  "LELALAI",
+        "ALDEIA":  "DAUADUCA"
+    },
+    {
+        "SUCO":  "LELALAI",
+        "ALDEIA":  "DESSA"
+    },
+    {
+        "SUCO":  "LELALAI",
+        "ALDEIA":  "MALURO"
+    },
+    {
+        "SUCO":  "LELALAI",
+        "ALDEIA":  "OSSOLIRO"
+    },
+    {
+        "SUCO":  "LETEMUMO",
+        "ALDEIA":  "LAU-MANA"
+    },
+    {
+        "SUCO":  "LETEMUMO",
+        "ALDEIA":  "LEBENEI"
+    },
+    {
+        "SUCO":  "LETEMUMO",
+        "ALDEIA":  "MANOME"
+    },
+    {
+        "SUCO":  "LETEMUMO",
+        "ALDEIA":  "RUTA"
+    },
+    {
+        "SUCO":  "LETEMUMO",
+        "ALDEIA":  "UAIDORA"
+    },
+    {
+        "SUCO":  "MACALACO",
+        "ALDEIA":  "BOCILAI"
+    },
+    {
+        "SUCO":  "MACALACO",
+        "ALDEIA":  "DEFADAE"
+    },
+    {
+        "SUCO":  "MACALACO",
+        "ALDEIA":  "MACALIRA"
+    },
+    {
+        "SUCO":  "MALURO",
+        "ALDEIA":  "LOILUBO-UAGUA"
+    },
+    {
+        "SUCO":  "MALURO",
+        "ALDEIA":  "NAMANEI"
+    },
+    {
+        "SUCO":  "MALURO",
+        "ALDEIA":  "SAMAFALO"
+    },
+    {
+        "SUCO":  "MALURO",
+        "ALDEIA":  "UA-ROBO"
+    },
+    {
+        "SUCO":  "NAMANEI",
+        "ALDEIA":  "CIRILACO"
+    },
+    {
+        "SUCO":  "NAMANEI",
+        "ALDEIA":  "DAICOU"
+    },
+    {
+        "SUCO":  "NAMANEI",
+        "ALDEIA":  "LOIRAE"
+    },
+    {
+        "SUCO":  "NAMANEI",
+        "ALDEIA":  "UA-SUFA"
+    },
+    {
+        "SUCO":  "UAITAME",
+        "ALDEIA":  "CARANU"
+    },
+    {
+        "SUCO":  "UAITAME",
+        "ALDEIA":  "GAMANA"
+    },
+    {
+        "SUCO":  "UAITAME",
+        "ALDEIA":  "GUGULAI"
+    },
+    {
+        "SUCO":  "UAITAME",
+        "ALDEIA":  "SIALIMO"
+    },
+    {
+        "SUCO":  "CAICUA",
+        "ALDEIA":  "BAHAMORI"
+    },
+    {
+        "SUCO":  "CAICUA",
+        "ALDEIA":  "CAICUA"
+    },
+    {
+        "SUCO":  "LOILUBO",
+        "ALDEIA":  "CAITARANAU"
+    },
+    {
+        "SUCO":  "LOILUBO",
+        "ALDEIA":  "NUNOTI"
+    },
+    {
+        "SUCO":  "LOILUBO",
+        "ALDEIA":  "UAIDAU"
+    },
+    {
+        "SUCO":  "OSSOUALA",
+        "ALDEIA":  "CAIDENULALE"
+    },
+    {
+        "SUCO":  "OSSOUALA",
+        "ALDEIA":  "HOINEUAI"
+    },
+    {
+        "SUCO":  "OSSOUALA",
+        "ALDEIA":  "LOLINUNO"
+    },
+    {
+        "SUCO":  "OSSOUALA",
+        "ALDEIA":  "UAICNASSA"
+    },
+    {
+        "SUCO":  "OSSOUALA",
+        "ALDEIA":  "UMA ANA ICO"
+    },
+    {
+        "SUCO":  "OSTICO",
+        "ALDEIA":  "BAHAMORI"
+    },
+    {
+        "SUCO":  "OSTICO",
+        "ALDEIA":  "HAUNAU"
+    },
+    {
+        "SUCO":  "OSTICO",
+        "ALDEIA":  "OSTICO"
+    },
+    {
+        "SUCO":  "UAIGAE",
+        "ALDEIA":  "LARI"
+    },
+    {
+        "SUCO":  "UAIGAE",
+        "ALDEIA":  "MOTA"
+    },
+    {
+        "SUCO":  "UATO-LARI",
+        "ALDEIA":  "BAHALALE"
+    },
+    {
+        "SUCO":  "UATO-LARI",
+        "ALDEIA":  "NAULALE"
+    },
+    {
+        "SUCO":  "UATO-LARI",
+        "ALDEIA":  "UAIHARABO\u0027O"
+    },
+    {
+        "SUCO":  "VEMASSE",
+        "ALDEIA":  "BETULALE"
+    },
+    {
+        "SUCO":  "VEMASSE",
+        "ALDEIA":  "LOR"
+    },
+    {
+        "SUCO":  "VEMASSE",
+        "ALDEIA":  "ORALAN"
+    },
+    {
+        "SUCO":  "VEMASSE",
+        "ALDEIA":  "RAHA"
+    },
+    {
+        "SUCO":  "BADO-HO\u0027O",
+        "ALDEIA":  "UAIBOBO"
+    },
+    {
+        "SUCO":  "BADO-HO\u0027O",
+        "ALDEIA":  "UAICANA"
+    },
+    {
+        "SUCO":  "BADO-HO\u0027O",
+        "ALDEIA":  "UTABELA OLI"
+    },
+    {
+        "SUCO":  "BADO-HO\u0027O",
+        "ALDEIA":  "UMA ANA ICO"
+    },
+    {
+        "SUCO":  "BAHA MORI",
+        "ALDEIA":  "CAIMALE - HO\u0027O"
+    },
+    {
+        "SUCO":  "BAHA MORI",
+        "ALDEIA":  "CUMO-OLI"
+    },
+    {
+        "SUCO":  "BAHA MORI",
+        "ALDEIA":  "LACO-UMA"
+    },
+    {
+        "SUCO":  "BAHA MORI",
+        "ALDEIA":  "LIA-OLI"
+    },
+    {
+        "SUCO":  "BAHA MORI",
+        "ALDEIA":  "NEO - HO\u0027O"
+    },
+    {
+        "SUCO":  "BAHA MORI",
+        "ALDEIA":  "UAI - TOQUI"
+    },
+    {
+        "SUCO":  "FATULIA",
+        "ALDEIA":  "BAHADATO"
+    },
+    {
+        "SUCO":  "FATULIA",
+        "ALDEIA":  "OSSO - UAQUE"
+    },
+    {
+        "SUCO":  "FATULIA",
+        "ALDEIA":  "UAI-TO-BONO"
+    },
+    {
+        "SUCO":  "FATULIA",
+        "ALDEIA":  "UATULIA-ANA"
+    },
+    {
+        "SUCO":  "UAI OLI",
+        "ALDEIA":  "ACA UATU"
+    },
+    {
+        "SUCO":  "UAI OLI",
+        "ALDEIA":  "LULI BAU"
+    },
+    {
+        "SUCO":  "UAI OLI",
+        "ALDEIA":  "UALAE"
+    },
+    {
+        "SUCO":  "UAI OLI",
+        "ALDEIA":  "UATU MISSA"
+    },
+    {
+        "SUCO":  "UAILAHA",
+        "ALDEIA":  "CAIHURULALE DE BAIXO"
+    },
+    {
+        "SUCO":  "UAILAHA",
+        "ALDEIA":  "CAIHURULALE DE CIMA"
+    },
+    {
+        "SUCO":  "UAILAHA",
+        "ALDEIA":  "CAUBAI"
+    },
+    {
+        "SUCO":  "UAILAHA",
+        "ALDEIA":  "LUHA OLI"
+    },
+    {
+        "SUCO":  "UATU HACO",
+        "ALDEIA":  "LIA BALA"
+    },
+    {
+        "SUCO":  "UATU HACO",
+        "ALDEIA":  "OSSOGORI"
+    },
+    {
+        "SUCO":  "UATU HACO",
+        "ALDEIA":  "UAI-TALI-BU\u0027U"
+    },
+    {
+        "SUCO":  "UATU HACO",
+        "ALDEIA":  "UATU UASA"
+    },
+    {
+        "SUCO":  "UMA ANA ICO",
+        "ALDEIA":  "BETUNAU"
+    },
+    {
+        "SUCO":  "UMA ANA ICO",
+        "ALDEIA":  "QUELE-BORO-UAI"
+    },
+    {
+        "SUCO":  "UMA ANA ICO",
+        "ALDEIA":  "UAI-TE"
+    },
+    {
+        "SUCO":  "UMA ANA ICO",
+        "ALDEIA":  "UATU-NAU"
+    },
+    {
+        "SUCO":  "UMA ANA ULO",
+        "ALDEIA":  "CAIHULA"
+    },
+    {
+        "SUCO":  "UMA ANA ULO",
+        "ALDEIA":  "NUNO DOCO"
+    },
+    {
+        "SUCO":  "UMA ANA ULO",
+        "ALDEIA":  "OSSO-GUI-GUI"
+    },
+    {
+        "SUCO":  "UMA ANA ULO",
+        "ALDEIA":  "VENILALE"
+    },
+    {
+        "SUCO":  "AIDABALETEN",
+        "ALDEIA":  "AIDABALETEN"
+    },
+    {
+        "SUCO":  "AIDABALETEN",
+        "ALDEIA":  "BIACOU"
+    },
+    {
+        "SUCO":  "AIDABALETEN",
+        "ALDEIA":  "HARAME"
+    },
+    {
+        "SUCO":  "AIDABALETEN",
+        "ALDEIA":  "MEGUIR"
+    },
+    {
+        "SUCO":  "AIDABALETEN",
+        "ALDEIA":  "SULILARAN"
+    },
+    {
+        "SUCO":  "AIDABALETEN",
+        "ALDEIA":  "TASI MEAN"
+    },
+    {
+        "SUCO":  "AIDABALETEN",
+        "ALDEIA":  "TUTUBABA"
+    },
+    {
+        "SUCO":  "ATABAE",
+        "ALDEIA":  "FATUBEIS"
+    },
+    {
+        "SUCO":  "ATABAE",
+        "ALDEIA":  "HELESU"
+    },
+    {
+        "SUCO":  "ATABAE",
+        "ALDEIA":  "LOLOCOLO"
+    },
+    {
+        "SUCO":  "ATABAE",
+        "ALDEIA":  "MADE BAU"
+    },
+    {
+        "SUCO":  "ATABAE",
+        "ALDEIA":  "SABURAPO"
+    },
+    {
+        "SUCO":  "HATAZ",
+        "ALDEIA":  "AIDABALETEN"
+    },
+    {
+        "SUCO":  "HATAZ",
+        "ALDEIA":  "AIDABASALALA"
+    },
+    {
+        "SUCO":  "HATAZ",
+        "ALDEIA":  "BIAMARAEN"
+    },
+    {
+        "SUCO":  "HATAZ",
+        "ALDEIA":  "BOLOI"
+    },
+    {
+        "SUCO":  "RAIROBO",
+        "ALDEIA":  "FATURASE"
+    },
+    {
+        "SUCO":  "RAIROBO",
+        "ALDEIA":  "LIMANARO"
+    },
+    {
+        "SUCO":  "RAIROBO",
+        "ALDEIA":  "RAIROBO"
+    },
+    {
+        "SUCO":  "RAIROBO",
+        "ALDEIA":  "VILAMARIA"
+    },
+    {
+        "SUCO":  "BALIBO VILA",
+        "ALDEIA":  "AMANDATO"
+    },
+    {
+        "SUCO":  "BALIBO VILA",
+        "ALDEIA":  "ATARA BALIBO"
+    },
+    {
+        "SUCO":  "BALIBO VILA",
+        "ALDEIA":  "VILA BELOLA"
+    },
+    {
+        "SUCO":  "BALIBO VILA",
+        "ALDEIA":  "BUILEKUN"
+    },
+    {
+        "SUCO":  "BALIBO VILA",
+        "ALDEIA":  "FATUK LARAN"
+    },
+    {
+        "SUCO":  "BALIBO VILA",
+        "ALDEIA":  "FATULULIK"
+    },
+    {
+        "SUCO":  "BATUGADE",
+        "ALDEIA":  "BATUGADE"
+    },
+    {
+        "SUCO":  "BATUGADE",
+        "ALDEIA":  "LOTAN"
+    },
+    {
+        "SUCO":  "BATUGADE",
+        "ALDEIA":  "NU BADAC"
+    },
+    {
+        "SUCO":  "COWA",
+        "ALDEIA":  "BAWAI"
+    },
+    {
+        "SUCO":  "COWA",
+        "ALDEIA":  "FUTATAS"
+    },
+    {
+        "SUCO":  "COWA",
+        "ALDEIA":  "LALIS"
+    },
+    {
+        "SUCO":  "COWA",
+        "ALDEIA":  "MANEHAT"
+    },
+    {
+        "SUCO":  "COWA",
+        "ALDEIA":  "RAI LULI"
+    },
+    {
+        "SUCO":  "LEOHITO",
+        "ALDEIA":  "AIASA"
+    },
+    {
+        "SUCO":  "LEOHITO",
+        "ALDEIA":  "FALOAI"
+    },
+    {
+        "SUCO":  "LEOHITO",
+        "ALDEIA":  "FERIK KATUAS"
+    },
+    {
+        "SUCO":  "LEOHITO",
+        "ALDEIA":  "MOHAK"
+    },
+    {
+        "SUCO":  "LEOHITO",
+        "ALDEIA":  "RAI ULUN"
+    },
+    {
+        "SUCO":  "LEOLIMA",
+        "ALDEIA":  "BOUR"
+    },
+    {
+        "SUCO":  "LEOLIMA",
+        "ALDEIA":  "DUADEROC"
+    },
+    {
+        "SUCO":  "LEOLIMA",
+        "ALDEIA":  "FATURUI"
+    },
+    {
+        "SUCO":  "LEOLIMA",
+        "ALDEIA":  "RAIFATUK"
+    },
+    {
+        "SUCO":  "SANIRIN",
+        "ALDEIA":  "CACO"
+    },
+    {
+        "SUCO":  "SANIRIN",
+        "ALDEIA":  "PALACA"
+    },
+    {
+        "SUCO":  "SANIRIN",
+        "ALDEIA":  "SUBALECO"
+    },
+    {
+        "SUCO":  "AI-ASSA",
+        "ALDEIA":  "AI-ASSA"
+    },
+    {
+        "SUCO":  "AI-ASSA",
+        "ALDEIA":  "AISALGUSUN"
+    },
+    {
+        "SUCO":  "AI-ASSA",
+        "ALDEIA":  "LAHO"
+    },
+    {
+        "SUCO":  "AI-ASSA",
+        "ALDEIA":  "MAZOP"
+    },
+    {
+        "SUCO":  "AI-ASSA",
+        "ALDEIA":  "OALGOMO"
+    },
+    {
+        "SUCO":  "AI-ASSA",
+        "ALDEIA":  "ODELGOMO"
+    },
+    {
+        "SUCO":  "ATU-ABEN",
+        "ALDEIA":  "ATUABEN"
+    },
+    {
+        "SUCO":  "ATU-ABEN",
+        "ALDEIA":  "TALITE"
+    },
+    {
+        "SUCO":  "BOBONARO",
+        "ALDEIA":  "LACTIL"
+    },
+    {
+        "SUCO":  "BOBONARO",
+        "ALDEIA":  "LESIGATAL"
+    },
+    {
+        "SUCO":  "BOBONARO",
+        "ALDEIA":  "TULUATA"
+    },
+    {
+        "SUCO":  "CARABAU",
+        "ALDEIA":  "ATUMNARO"
+    },
+    {
+        "SUCO":  "CARABAU",
+        "ALDEIA":  "CARABAU"
+    },
+    {
+        "SUCO":  "CARABAU",
+        "ALDEIA":  "NUNUBUTI"
+    },
+    {
+        "SUCO":  "CARABAU",
+        "ALDEIA":  "TASIBALU"
+    },
+    {
+        "SUCO":  "CARABAU",
+        "ALDEIA":  "UDU-AI"
+    },
+    {
+        "SUCO":  "COLIMAU",
+        "ALDEIA":  "ATUBLOGO"
+    },
+    {
+        "SUCO":  "COLIMAU",
+        "ALDEIA":  "BEAMOAS"
+    },
+    {
+        "SUCO":  "COLIMAU",
+        "ALDEIA":  "LO\u0027O DASI"
+    },
+    {
+        "SUCO":  "COLIMAU",
+        "ALDEIA":  "MANUNIA"
+    },
+    {
+        "SUCO":  "COLIMAU",
+        "ALDEIA":  "TEGOABE"
+    },
+    {
+        "SUCO":  "COTA BO\u0027OT",
+        "ALDEIA":  "AIMETA"
+    },
+    {
+        "SUCO":  "COTA BO\u0027OT",
+        "ALDEIA":  "OBOE"
+    },
+    {
+        "SUCO":  "ILAT-LAUN",
+        "ALDEIA":  "ILAT-LAUN"
+    },
+    {
+        "SUCO":  "ILAT-LAUN",
+        "ALDEIA":  "PURUGOA"
+    },
+    {
+        "SUCO":  "ILAT-LAUN",
+        "ALDEIA":  "TUNERO"
+    },
+    {
+        "SUCO":  "LEBER",
+        "ALDEIA":  "BUTUC"
+    },
+    {
+        "SUCO":  "LEBER",
+        "ALDEIA":  "HOLBESE"
+    },
+    {
+        "SUCO":  "LEBER",
+        "ALDEIA":  "HOLSA TAZ"
+    },
+    {
+        "SUCO":  "LEBER",
+        "ALDEIA":  "LEBER-TAZ"
+    },
+    {
+        "SUCO":  "LEBER",
+        "ALDEIA":  "MABELIS"
+    },
+    {
+        "SUCO":  "LOUR",
+        "ALDEIA":  "GALITAZ"
+    },
+    {
+        "SUCO":  "LOUR",
+        "ALDEIA":  "HELIQUEI"
+    },
+    {
+        "SUCO":  "LOUR",
+        "ALDEIA":  "OLO-OLO"
+    },
+    {
+        "SUCO":  "LOUR",
+        "ALDEIA":  "TAZGOLO"
+    },
+    {
+        "SUCO":  "LOURBA",
+        "ALDEIA":  "GUMER"
+    },
+    {
+        "SUCO":  "LOURBA",
+        "ALDEIA":  "LOURBA LETEN"
+    },
+    {
+        "SUCO":  "LOURBA",
+        "ALDEIA":  "SORDOLI"
+    },
+    {
+        "SUCO":  "LOURBA",
+        "ALDEIA":  "ZO-BELIS"
+    },
+    {
+        "SUCO":  "MALIUBU",
+        "ALDEIA":  "ATU LARA"
+    },
+    {
+        "SUCO":  "MALIUBU",
+        "ALDEIA":  "HATU-UDU"
+    },
+    {
+        "SUCO":  "MALIUBU",
+        "ALDEIA":  "LICAUBU"
+    },
+    {
+        "SUCO":  "MALIUBU",
+        "ALDEIA":  "MALIUBU"
+    },
+    {
+        "SUCO":  "MALIUBU",
+        "ALDEIA":  "NUNUPA"
+    },
+    {
+        "SUCO":  "MALILAIT",
+        "ALDEIA":  "MALILU"
+    },
+    {
+        "SUCO":  "MALILAIT",
+        "ALDEIA":  "MALILAIT"
+    },
+    {
+        "SUCO":  "MALILAIT",
+        "ALDEIA":  "TAIMEA"
+    },
+    {
+        "SUCO":  "MOLOP",
+        "ALDEIA":  "ANAPAL"
+    },
+    {
+        "SUCO":  "MOLOP",
+        "ALDEIA":  "LONLOLO"
+    },
+    {
+        "SUCO":  "MOLOP",
+        "ALDEIA":  "MOLOP TAZ"
+    },
+    {
+        "SUCO":  "MOLOP",
+        "ALDEIA":  "OMELAI"
+    },
+    {
+        "SUCO":  "OELEO",
+        "ALDEIA":  "MOLOGUEN"
+    },
+    {
+        "SUCO":  "OELEO",
+        "ALDEIA":  "OELEO TAZ"
+    },
+    {
+        "SUCO":  "SIBUNI",
+        "ALDEIA":  "HOLMESEL"
+    },
+    {
+        "SUCO":  "SIBUNI",
+        "ALDEIA":  "MAPEOP"
+    },
+    {
+        "SUCO":  "SIBUNI",
+        "ALDEIA":  "SIBUNI"
+    },
+    {
+        "SUCO":  "SOILECO",
+        "ALDEIA":  "AI-ARAS"
+    },
+    {
+        "SUCO":  "SOILECO",
+        "ALDEIA":  "SOILECO"
+    },
+    {
+        "SUCO":  "TAPO",
+        "ALDEIA":  "OE-PO"
+    },
+    {
+        "SUCO":  "TAPO",
+        "ALDEIA":  "TAPO TAS"
+    },
+    {
+        "SUCO":  "TEBABUI",
+        "ALDEIA":  "ATUPAE"
+    },
+    {
+        "SUCO":  "TEBABUI",
+        "ALDEIA":  "BUGAS"
+    },
+    {
+        "SUCO":  "TEBABUI",
+        "ALDEIA":  "TEBABUI"
+    },
+    {
+        "SUCO":  "ATUDARA",
+        "ALDEIA":  "ATUBUTI"
+    },
+    {
+        "SUCO":  "ATUDARA",
+        "ALDEIA":  "BIATEHO"
+    },
+    {
+        "SUCO":  "ATUDARA",
+        "ALDEIA":  "NUAPU"
+    },
+    {
+        "SUCO":  "ATUDARA",
+        "ALDEIA":  "TUTUREMA"
+    },
+    {
+        "SUCO":  "DAU UDO",
+        "ALDEIA":  "CAULOCO LETE"
+    },
+    {
+        "SUCO":  "DAU UDO",
+        "ALDEIA":  "SAH-HE"
+    },
+    {
+        "SUCO":  "GOULOLO",
+        "ALDEIA":  "ILAT-BOTE"
+    },
+    {
+        "SUCO":  "GOULOLO",
+        "ALDEIA":  "MALILIA"
+    },
+    {
+        "SUCO":  "GOULOLO",
+        "ALDEIA":  "POETETE"
+    },
+    {
+        "SUCO":  "GOULOLO",
+        "ALDEIA":  "SURI-UBU"
+    },
+    {
+        "SUCO":  "GUENU LAI",
+        "ALDEIA":  "BIABORO"
+    },
+    {
+        "SUCO":  "GUENU LAI",
+        "ALDEIA":  "MELEMAGA"
+    },
+    {
+        "SUCO":  "GUENU LAI",
+        "ALDEIA":  "TIRIMOSO"
+    },
+    {
+        "SUCO":  "MANAPA",
+        "ALDEIA":  "LUGULULI"
+    },
+    {
+        "SUCO":  "MANAPA",
+        "ALDEIA":  "TAPOMEAK"
+    },
+    {
+        "SUCO":  "MANAPA",
+        "ALDEIA":  "TATELORI"
+    },
+    {
+        "SUCO":  "MELIGO",
+        "ALDEIA":  "BERLEU"
+    },
+    {
+        "SUCO":  "MELIGO",
+        "ALDEIA":  "DAULELO"
+    },
+    {
+        "SUCO":  "MELIGO",
+        "ALDEIA":  "LIABOTE"
+    },
+    {
+        "SUCO":  "MELIGO",
+        "ALDEIA":  "MUDE"
+    },
+    {
+        "SUCO":  "PURUGUA",
+        "ALDEIA":  "HEDA"
+    },
+    {
+        "SUCO":  "PURUGUA",
+        "ALDEIA":  "LESUPU"
+    },
+    {
+        "SUCO":  "RAIHEU",
+        "ALDEIA":  "DARU ASA"
+    },
+    {
+        "SUCO":  "RAIHEU",
+        "ALDEIA":  "LETE AITUTO"
+    },
+    {
+        "SUCO":  "RAIHEU",
+        "ALDEIA":  "OHOANA"
+    },
+    {
+        "SUCO":  "DEUDET",
+        "ALDEIA":  "BOU-TAL"
+    },
+    {
+        "SUCO":  "DEUDET",
+        "ALDEIA":  "GOLE"
+    },
+    {
+        "SUCO":  "DEUDET",
+        "ALDEIA":  "OE-LACA"
+    },
+    {
+        "SUCO":  "GILDAPIL",
+        "ALDEIA":  "ATOS"
+    },
+    {
+        "SUCO":  "GILDAPIL",
+        "ALDEIA":  "GILDAPIL"
+    },
+    {
+        "SUCO":  "GUDA",
+        "ALDEIA":  "ANON"
+    },
+    {
+        "SUCO":  "GUDA",
+        "ALDEIA":  "GUDATAZ"
+    },
+    {
+        "SUCO":  "GUDA",
+        "ALDEIA":  "OCELI"
+    },
+    {
+        "SUCO":  "GUDA",
+        "ALDEIA":  "ZOILPO"
+    },
+    {
+        "SUCO":  "LEBOS",
+        "ALDEIA":  "MABELIS"
+    },
+    {
+        "SUCO":  "LEBOS",
+        "ALDEIA":  "MAPELAI"
+    },
+    {
+        "SUCO":  "LONTAS",
+        "ALDEIA":  "OZO"
+    },
+    {
+        "SUCO":  "LONTAS",
+        "ALDEIA":  "PIRON"
+    },
+    {
+        "SUCO":  "LONTAS",
+        "ALDEIA":  "TASMIL"
+    },
+    {
+        "SUCO":  "LUPAL",
+        "ALDEIA":  "DILAI"
+    },
+    {
+        "SUCO":  "LUPAL",
+        "ALDEIA":  "LUPALTAZ"
+    },
+    {
+        "SUCO":  "LUPAL",
+        "ALDEIA":  "SILAGOLO"
+    },
+    {
+        "SUCO":  "OPA",
+        "ALDEIA":  "MAPE"
+    },
+    {
+        "SUCO":  "OPA",
+        "ALDEIA":  "RAIMEA"
+    },
+    {
+        "SUCO":  "OPA",
+        "ALDEIA":  "TEPA"
+    },
+    {
+        "SUCO":  "HOLSA",
+        "ALDEIA":  "BILICOU"
+    },
+    {
+        "SUCO":  "HOLSA",
+        "ALDEIA":  "LOLOOA"
+    },
+    {
+        "SUCO":  "HOLSA",
+        "ALDEIA":  "OPLEGUL"
+    },
+    {
+        "SUCO":  "HOLSA",
+        "ALDEIA":  "SECAR"
+    },
+    {
+        "SUCO":  "HOLSA",
+        "ALDEIA":  "SOLUGOLO"
+    },
+    {
+        "SUCO":  "HOLSA",
+        "ALDEIA":  "TAS"
+    },
+    {
+        "SUCO":  "LAHOMEA",
+        "ALDEIA":  "GALUSAPULU"
+    },
+    {
+        "SUCO":  "LAHOMEA",
+        "ALDEIA":  "GUENUHA\u0027AN"
+    },
+    {
+        "SUCO":  "LAHOMEA",
+        "ALDEIA":  "ACULACA"
+    },
+    {
+        "SUCO":  "LAHOMEA",
+        "ALDEIA":  "LAHOMEA"
+    },
+    {
+        "SUCO":  "LAHOMEA",
+        "ALDEIA":  "MALIANA"
+    },
+    {
+        "SUCO":  "ODOMAU",
+        "ALDEIA":  "ANAHUN"
+    },
+    {
+        "SUCO":  "ODOMAU",
+        "ALDEIA":  "GUENUHA\u0027AN"
+    },
+    {
+        "SUCO":  "ODOMAU",
+        "ALDEIA":  "RAI MATEN"
+    },
+    {
+        "SUCO":  "ODOMAU",
+        "ALDEIA":  "ROCON"
+    },
+    {
+        "SUCO":  "RAIFUN",
+        "ALDEIA":  "NUNUTANA"
+    },
+    {
+        "SUCO":  "RAIFUN",
+        "ALDEIA":  "RAIFUN FOHO"
+    },
+    {
+        "SUCO":  "RAIFUN",
+        "ALDEIA":  "RAIFUN VILA"
+    },
+    {
+        "SUCO":  "RITABOU",
+        "ALDEIA":  "COR LULI"
+    },
+    {
+        "SUCO":  "RITABOU",
+        "ALDEIA":  "DAI TETE"
+    },
+    {
+        "SUCO":  "RITABOU",
+        "ALDEIA":  "DIRUABEN"
+    },
+    {
+        "SUCO":  "RITABOU",
+        "ALDEIA":  "HALECOU"
+    },
+    {
+        "SUCO":  "RITABOU",
+        "ALDEIA":  "MA\u0027A HUI"
+    },
+    {
+        "SUCO":  "RITABOU",
+        "ALDEIA":  "MAGANUTU"
+    },
+    {
+        "SUCO":  "RITABOU",
+        "ALDEIA":  "MOLEANA"
+    },
+    {
+        "SUCO":  "RITABOU",
+        "ALDEIA":  "RITABOU"
+    },
+    {
+        "SUCO":  "RITABOU",
+        "ALDEIA":  "RITIUDU"
+    },
+    {
+        "SUCO":  "RITABOU",
+        "ALDEIA":  "SAMELAUN"
+    },
+    {
+        "SUCO":  "RITABOU",
+        "ALDEIA":  "TIMATAN"
+    },
+    {
+        "SUCO":  "RITABOU",
+        "ALDEIA":  "UAT"
+    },
+    {
+        "SUCO":  "SABURAI",
+        "ALDEIA":  "COSSAL"
+    },
+    {
+        "SUCO":  "SABURAI",
+        "ALDEIA":  "MABILOA"
+    },
+    {
+        "SUCO":  "SABURAI",
+        "ALDEIA":  "TAZMASAC"
+    },
+    {
+        "SUCO":  "TAPO/MEMO",
+        "ALDEIA":  "LEPGUEN"
+    },
+    {
+        "SUCO":  "TAPO/MEMO",
+        "ALDEIA":  "MANU AMAN"
+    },
+    {
+        "SUCO":  "TAPO/MEMO",
+        "ALDEIA":  "PIP GALAG 1"
+    },
+    {
+        "SUCO":  "TAPO/MEMO",
+        "ALDEIA":  "PIP GALAG 2"
+    },
+    {
+        "SUCO":  "TAPO/MEMO",
+        "ALDEIA":  "TUNU BIBI"
+    },
+    {
+        "SUCO":  "TAPO/MEMO",
+        "ALDEIA":  "ULUATIN"
+    },
+    {
+        "SUCO":  "FATULULIC",
+        "ALDEIA":  "AITOUN"
+    },
+    {
+        "SUCO":  "FATULULIC",
+        "ALDEIA":  "BECO"
+    },
+    {
+        "SUCO":  "FATULULIC",
+        "ALDEIA":  "BEIDASI"
+    },
+    {
+        "SUCO":  "TAROMAN",
+        "ALDEIA":  "FATULORO"
+    },
+    {
+        "SUCO":  "TAROMAN",
+        "ALDEIA":  "HOLBA LIA"
+    },
+    {
+        "SUCO":  "TAROMAN",
+        "ALDEIA":  "NAIN"
+    },
+    {
+        "SUCO":  "TAROMAN",
+        "ALDEIA":  "MACOUS"
+    },
+    {
+        "SUCO":  "TAROMAN",
+        "ALDEIA":  "TAROMAN"
+    },
+    {
+        "SUCO":  "BELULIC LETEN",
+        "ALDEIA":  "BALEO QUIC"
+    },
+    {
+        "SUCO":  "BELULIC LETEN",
+        "ALDEIA":  "BELULIC CRAIC"
+    },
+    {
+        "SUCO":  "BELULIC LETEN",
+        "ALDEIA":  "CLAU HALEC"
+    },
+    {
+        "SUCO":  "BELULIC LETEN",
+        "ALDEIA":  "MANE QUIC"
+    },
+    {
+        "SUCO":  "FATUMEA",
+        "ALDEIA":  "FATUMEA"
+    },
+    {
+        "SUCO":  "FATUMEA",
+        "ALDEIA":  "LEBO"
+    },
+    {
+        "SUCO":  "FATUMEA",
+        "ALDEIA":  "MOATA ULUN"
+    },
+    {
+        "SUCO":  "FATUMEA",
+        "ALDEIA":  "RAI OA"
+    },
+    {
+        "SUCO":  "NANU",
+        "ALDEIA":  "HALIC NAI"
+    },
+    {
+        "SUCO":  "NANU",
+        "ALDEIA":  "MACOCON"
+    },
+    {
+        "SUCO":  "NANU",
+        "ALDEIA":  "NANU"
+    },
+    {
+        "SUCO":  "NANU",
+        "ALDEIA":  "TRADU CAMA"
+    },
+    {
+        "SUCO":  "DATO RUA",
+        "ALDEIA":  "AITOS"
+    },
+    {
+        "SUCO":  "DATO RUA",
+        "ALDEIA":  "FATULIDUN"
+    },
+    {
+        "SUCO":  "DATO RUA",
+        "ALDEIA":  "HALI-LARAN"
+    },
+    {
+        "SUCO":  "DATO TOLU",
+        "ALDEIA":  "FATUC CABUAR CRAIC"
+    },
+    {
+        "SUCO":  "DATO TOLU",
+        "ALDEIA":  "FATUC CABUAR LETEN"
+    },
+    {
+        "SUCO":  "DATO TOLU",
+        "ALDEIA":  "NATARDIC"
+    },
+    {
+        "SUCO":  "FOHOREN",
+        "ALDEIA":  "FATUC BITIC LARAN"
+    },
+    {
+        "SUCO":  "FOHOREN",
+        "ALDEIA":  "FATUC LARAN"
+    },
+    {
+        "SUCO":  "FOHOREN",
+        "ALDEIA":  "LO\u0027O HALI"
+    },
+    {
+        "SUCO":  "FOHOREN",
+        "ALDEIA":  "LOROQUIDA"
+    },
+    {
+        "SUCO":  "FOHOREN",
+        "ALDEIA":  "SADAHUR"
+    },
+    {
+        "SUCO":  "LACTOS",
+        "ALDEIA":  "AU-LULIC"
+    },
+    {
+        "SUCO":  "LACTOS",
+        "ALDEIA":  "CACAUT"
+    },
+    {
+        "SUCO":  "LACTOS",
+        "ALDEIA":  "CALOBOR"
+    },
+    {
+        "SUCO":  "LACTOS",
+        "ALDEIA":  "FATUC LARAN"
+    },
+    {
+        "SUCO":  "BELECASAC",
+        "ALDEIA":  "BUSADO"
+    },
+    {
+        "SUCO":  "BELECASAC",
+        "ALDEIA":  "DAIS"
+    },
+    {
+        "SUCO":  "BELECASAC",
+        "ALDEIA":  "DU\u0027UT"
+    },
+    {
+        "SUCO":  "BELECASAC",
+        "ALDEIA":  "GAZOLO"
+    },
+    {
+        "SUCO":  "BELECASAC",
+        "ALDEIA":  "ILA"
+    },
+    {
+        "SUCO":  "BELECASAC",
+        "ALDEIA":  "LOLOBA"
+    },
+    {
+        "SUCO":  "BELECASAC",
+        "ALDEIA":  "LOLOWA"
+    },
+    {
+        "SUCO":  "HOLPILAT",
+        "ALDEIA":  "FATUC OAN"
+    },
+    {
+        "SUCO":  "HOLPILAT",
+        "ALDEIA":  "HATU"
+    },
+    {
+        "SUCO":  "HOLPILAT",
+        "ALDEIA":  "LELA"
+    },
+    {
+        "SUCO":  "HOLPILAT",
+        "ALDEIA":  "LEOGORE"
+    },
+    {
+        "SUCO":  "HOLPILAT",
+        "ALDEIA":  "MANULOR"
+    },
+    {
+        "SUCO":  "HOLPILAT",
+        "ALDEIA":  "NAINARE"
+    },
+    {
+        "SUCO":  "MATAI",
+        "ALDEIA":  "MATAI"
+    },
+    {
+        "SUCO":  "MATAI",
+        "ALDEIA":  "LOHORAI"
+    },
+    {
+        "SUCO":  "MATAI",
+        "ALDEIA":  "MAIOR/CUNAIN"
+    },
+    {
+        "SUCO":  "MATAI",
+        "ALDEIA":  "MATAI"
+    },
+    {
+        "SUCO":  "OGUES",
+        "ALDEIA":  "BAULELA"
+    },
+    {
+        "SUCO":  "OGUES",
+        "ALDEIA":  "FOHO RUA"
+    },
+    {
+        "SUCO":  "OGUES",
+        "ALDEIA":  "OGUES"
+    },
+    {
+        "SUCO":  "OGUES",
+        "ALDEIA":  "ORUN"
+    },
+    {
+        "SUCO":  "OGUES",
+        "ALDEIA":  "SOGA"
+    },
+    {
+        "SUCO":  "BECO",
+        "ALDEIA":  "AIDANTUIC"
+    },
+    {
+        "SUCO":  "BECO",
+        "ALDEIA":  "BECO"
+    },
+    {
+        "SUCO":  "BECO",
+        "ALDEIA":  "BIBIATAN"
+    },
+    {
+        "SUCO":  "BECO",
+        "ALDEIA":  "HAEMANU"
+    },
+    {
+        "SUCO":  "BECO",
+        "ALDEIA":  "HALIC"
+    },
+    {
+        "SUCO":  "BECO",
+        "ALDEIA":  "HOLBOLU"
+    },
+    {
+        "SUCO":  "BECO",
+        "ALDEIA":  "LEOWALU"
+    },
+    {
+        "SUCO":  "BECO",
+        "ALDEIA":  "MAUCOLA"
+    },
+    {
+        "SUCO":  "BECO",
+        "ALDEIA":  "TEDA"
+    },
+    {
+        "SUCO":  "BECO",
+        "ALDEIA":  "TOBUR"
+    },
+    {
+        "SUCO":  "BECO",
+        "ALDEIA":  "ZUWAC"
+    },
+    {
+        "SUCO":  "CAMENAÇA",
+        "ALDEIA":  "AILOC LARAN"
+    },
+    {
+        "SUCO":  "CAMENAÇA",
+        "ALDEIA":  "FATUISIN"
+    },
+    {
+        "SUCO":  "CAMENAÇA",
+        "ALDEIA":  "MANEQUIN"
+    },
+    {
+        "SUCO":  "CAMENAÇA",
+        "ALDEIA":  "SANFUC"
+    },
+    {
+        "SUCO":  "DEBOS",
+        "ALDEIA":  "AHINARAI"
+    },
+    {
+        "SUCO":  "DEBOS",
+        "ALDEIA":  "ASUMATEN"
+    },
+    {
+        "SUCO":  "DEBOS",
+        "ALDEIA":  "ASURAI"
+    },
+    {
+        "SUCO":  "DEBOS",
+        "ALDEIA":  "BUSACUCUN"
+    },
+    {
+        "SUCO":  "DEBOS",
+        "ALDEIA":  "LACONAC BABU"
+    },
+    {
+        "SUCO":  "DEBOS",
+        "ALDEIA":  "LACONAC BESIC"
+    },
+    {
+        "SUCO":  "DEBOS",
+        "ALDEIA":  "LO\u0027OQUE"
+    },
+    {
+        "SUCO":  "DEBOS",
+        "ALDEIA":  "LONTALE"
+    },
+    {
+        "SUCO":  "DEBOS",
+        "ALDEIA":  "TABACOLOT"
+    },
+    {
+        "SUCO":  "LABARAI",
+        "ALDEIA":  "BONUC"
+    },
+    {
+        "SUCO":  "LABARAI",
+        "ALDEIA":  "HOLBA"
+    },
+    {
+        "SUCO":  "LABARAI",
+        "ALDEIA":  "MEOP"
+    },
+    {
+        "SUCO":  "LABARAI",
+        "ALDEIA":  "MUCBELIS"
+    },
+    {
+        "SUCO":  "LABARAI",
+        "ALDEIA":  "ROEC"
+    },
+    {
+        "SUCO":  "SUAI LORO",
+        "ALDEIA":  "ACAR LARAN"
+    },
+    {
+        "SUCO":  "SUAI LORO",
+        "ALDEIA":  "LO\u0027O"
+    },
+    {
+        "SUCO":  "SUAI LORO",
+        "ALDEIA":  "MANE ICUN"
+    },
+    {
+        "SUCO":  "SUAI LORO",
+        "ALDEIA":  "SUCABE LARAN"
+    },
+    {
+        "SUCO":  "SUAI LORO",
+        "ALDEIA":  "SUCO LORO"
+    },
+    {
+        "SUCO":  "BEISEUC",
+        "ALDEIA":  "BAER"
+    },
+    {
+        "SUCO":  "BEISEUC",
+        "ALDEIA":  "FATUC METAN"
+    },
+    {
+        "SUCO":  "BEISEUC",
+        "ALDEIA":  "FOHOLULIC"
+    },
+    {
+        "SUCO":  "BEISEUC",
+        "ALDEIA":  "MAUBESI"
+    },
+    {
+        "SUCO":  "BEISEUC",
+        "ALDEIA":  "NIQUIIR"
+    },
+    {
+        "SUCO":  "BEISEUC",
+        "ALDEIA":  "WALA"
+    },
+    {
+        "SUCO":  "BEISEUC",
+        "ALDEIA":  "WETABA"
+    },
+    {
+        "SUCO":  "CASABAUC",
+        "ALDEIA":  "CAWAUMAN"
+    },
+    {
+        "SUCO":  "CASABAUC",
+        "ALDEIA":  "COLOAMA"
+    },
+    {
+        "SUCO":  "CASABAUC",
+        "ALDEIA":  "TABOLO"
+    },
+    {
+        "SUCO":  "LALAWA",
+        "ALDEIA":  "AI OAN"
+    },
+    {
+        "SUCO":  "LALAWA",
+        "ALDEIA":  "BITIS"
+    },
+    {
+        "SUCO":  "LALAWA",
+        "ALDEIA":  "HALEMEA"
+    },
+    {
+        "SUCO":  "LALAWA",
+        "ALDEIA":  "KOTA FOUN"
+    },
+    {
+        "SUCO":  "LALAWA",
+        "ALDEIA":  "SALELE BOT"
+    },
+    {
+        "SUCO":  "LALAWA",
+        "ALDEIA":  "TULAEDUC"
+    },
+    {
+        "SUCO":  "MAUDEMO",
+        "ALDEIA":  "AI-TAMAN"
+    },
+    {
+        "SUCO":  "MAUDEMO",
+        "ALDEIA":  "BESAC OAN"
+    },
+    {
+        "SUCO":  "MAUDEMO",
+        "ALDEIA":  "CAICOLI"
+    },
+    {
+        "SUCO":  "MAUDEMO",
+        "ALDEIA":  "COITAU"
+    },
+    {
+        "SUCO":  "MAUDEMO",
+        "ALDEIA":  "FAU-LARAN"
+    },
+    {
+        "SUCO":  "MAUDEMO",
+        "ALDEIA":  "ONU-LARAN"
+    },
+    {
+        "SUCO":  "MAUDEMO",
+        "ALDEIA":  "SADAHUR"
+    },
+    {
+        "SUCO":  "FATULETO",
+        "ALDEIA":  "BIATA"
+    },
+    {
+        "SUCO":  "FATULETO",
+        "ALDEIA":  "COLU"
+    },
+    {
+        "SUCO":  "FATULETO",
+        "ALDEIA":  "NALAOP"
+    },
+    {
+        "SUCO":  "FATULETO",
+        "ALDEIA":  "ZOBETE"
+    },
+    {
+        "SUCO":  "LEPO",
+        "ALDEIA":  "AISAL LEUC"
+    },
+    {
+        "SUCO":  "LEPO",
+        "ALDEIA":  "BAULOLO"
+    },
+    {
+        "SUCO":  "LEPO",
+        "ALDEIA":  "BIATUMA"
+    },
+    {
+        "SUCO":  "LEPO",
+        "ALDEIA":  "HORBA"
+    },
+    {
+        "SUCO":  "LEPO",
+        "ALDEIA":  "LEPO CANUA"
+    },
+    {
+        "SUCO":  "LOUR",
+        "ALDEIA":  "LAE GATAL"
+    },
+    {
+        "SUCO":  "LOUR",
+        "ALDEIA":  "PELET"
+    },
+    {
+        "SUCO":  "LOUR",
+        "ALDEIA":  "RITILULI"
+    },
+    {
+        "SUCO":  "LOUR",
+        "ALDEIA":  "SALASA"
+    },
+    {
+        "SUCO":  "LOUR",
+        "ALDEIA":  "SOMO KANUA"
+    },
+    {
+        "SUCO":  "LOUR",
+        "ALDEIA":  "TILIS"
+    },
+    {
+        "SUCO":  "LOUR",
+        "ALDEIA":  "ULUC LOLO"
+    },
+    {
+        "SUCO":  "MAPE",
+        "ALDEIA":  "DARO"
+    },
+    {
+        "SUCO":  "MAPE",
+        "ALDEIA":  "MAPE CANUA"
+    },
+    {
+        "SUCO":  "MAPE",
+        "ALDEIA":  "POLO"
+    },
+    {
+        "SUCO":  "RAIMEA",
+        "ALDEIA":  "BEILACO"
+    },
+    {
+        "SUCO":  "RAIMEA",
+        "ALDEIA":  "LORO"
+    },
+    {
+        "SUCO":  "RAIMEA",
+        "ALDEIA":  "UMA CLARAN"
+    },
+    {
+        "SUCO":  "RAIMEA",
+        "ALDEIA":  "WEBABA"
+    },
+    {
+        "SUCO":  "TASHILIN",
+        "ALDEIA":  "LEUDULA"
+    },
+    {
+        "SUCO":  "TASHILIN",
+        "ALDEIA":  "REAÇU"
+    },
+    {
+        "SUCO":  "ZULO",
+        "ALDEIA":  "LALE"
+    },
+    {
+        "SUCO":  "ZULO",
+        "ALDEIA":  "LEOGOL"
+    },
+    {
+        "SUCO":  "ZULO",
+        "ALDEIA":  "OBUC MIL"
+    },
+    {
+        "SUCO":  "ZULO",
+        "ALDEIA":  "ZULO TAS"
+    },
+    {
+        "SUCO":  "BELOI",
+        "ALDEIA":  "ADARA"
+    },
+    {
+        "SUCO":  "BELOI",
+        "ALDEIA":  "ARLO"
+    },
+    {
+        "SUCO":  "BELOI",
+        "ALDEIA":  "MAQUER"
+    },
+    {
+        "SUCO":  "BELOI",
+        "ALDEIA":  "USUBEMAÇO"
+    },
+    {
+        "SUCO":  "BIQUELI",
+        "ALDEIA":  "ILICNAMO"
+    },
+    {
+        "SUCO":  "BIQUELI",
+        "ALDEIA":  "ILIDUA DOURO"
+    },
+    {
+        "SUCO":  "BIQUELI",
+        "ALDEIA":  "PALA"
+    },
+    {
+        "SUCO":  "BIQUELI",
+        "ALDEIA":  "UARO-ANA"
+    },
+    {
+        "SUCO":  "MACADADE",
+        "ALDEIA":  "ANARTUTO"
+    },
+    {
+        "SUCO":  "MACADADE",
+        "ALDEIA":  "BERAU"
+    },
+    {
+        "SUCO":  "MACADADE",
+        "ALDEIA":  "BITE"
+    },
+    {
+        "SUCO":  "MACADADE",
+        "ALDEIA":  "ILI-TIMUR"
+    },
+    {
+        "SUCO":  "MAQUILI",
+        "ALDEIA":  "FATULELA"
+    },
+    {
+        "SUCO":  "MAQUILI",
+        "ALDEIA":  "MACELIHU"
+    },
+    {
+        "SUCO":  "MAQUILI",
+        "ALDEIA":  "MAU-LAKU"
+    },
+    {
+        "SUCO":  "MAQUILI",
+        "ALDEIA":  "MAU-META"
+    },
+    {
+        "SUCO":  "VILA MAUMETA",
+        "ALDEIA":  "ECLAE"
+    },
+    {
+        "SUCO":  "VILA MAUMETA",
+        "ALDEIA":  "ILIMANU"
+    },
+    {
+        "SUCO":  "VILA MAUMETA",
+        "ALDEIA":  "ILITECARAQUIA"
+    },
+    {
+        "SUCO":  "AILOK",
+        "ALDEIA":  "CARAU MATE"
+    },
+    {
+        "SUCO":  "AILOK",
+        "ALDEIA":  "CULAU LALETEC"
+    },
+    {
+        "SUCO":  "AILOK",
+        "ALDEIA":  "MALBORO/MALIQUEO"
+    },
+    {
+        "SUCO":  "AILOK",
+        "ALDEIA":  "QUITUTO"
+    },
+    {
+        "SUCO":  "BALIBAR",
+        "ALDEIA":  "FATU LODA"
+    },
+    {
+        "SUCO":  "BALIBAR",
+        "ALDEIA":  "LACOTO"
+    },
+    {
+        "SUCO":  "BALIBAR",
+        "ALDEIA":  "LORICO"
+    },
+    {
+        "SUCO":  "BALIBAR",
+        "ALDEIA":  "TANCAE"
+    },
+    {
+        "SUCO":  "BECORA",
+        "ALDEIA":  "AU-HUN"
+    },
+    {
+        "SUCO":  "BECORA",
+        "ALDEIA":  "BECUSI CENTRO"
+    },
+    {
+        "SUCO":  "BECORA",
+        "ALDEIA":  "BECUSI CRAIC"
+    },
+    {
+        "SUCO":  "BECORA",
+        "ALDEIA":  "BEREBIDU"
+    },
+    {
+        "SUCO":  "BECORA",
+        "ALDEIA":  "CAQUEU LARAN"
+    },
+    {
+        "SUCO":  "BECORA",
+        "ALDEIA":  "CLAC FUIC"
+    },
+    {
+        "SUCO":  "BECORA",
+        "ALDEIA":  "DARLAU"
+    },
+    {
+        "SUCO":  "BECORA",
+        "ALDEIA":  "MAUCOCOMATE"
+    },
+    {
+        "SUCO":  "BECORA",
+        "ALDEIA":  "MOTA ULUN"
+    },
+    {
+        "SUCO":  "BECORA",
+        "ALDEIA":  "ROMIT"
+    },
+    {
+        "SUCO":  "BIDAU SANTANA",
+        "ALDEIA":  "BIDAU MOTA CLARAN"
+    },
+    {
+        "SUCO":  "BIDAU SANTANA",
+        "ALDEIA":  "MANU MATA"
+    },
+    {
+        "SUCO":  "BIDAU SANTANA",
+        "ALDEIA":  "SAGRADA FAMILIA"
+    },
+    {
+        "SUCO":  "BIDAU SANTANA",
+        "ALDEIA":  "TOKO BARU"
+    },
+    {
+        "SUCO":  "CAMEA",
+        "ALDEIA":  "AIDAC BIHARE"
+    },
+    {
+        "SUCO":  "CAMEA",
+        "ALDEIA":  "AILELE HUN"
+    },
+    {
+        "SUCO":  "CAMEA",
+        "ALDEIA":  "AILOC LARAN"
+    },
+    {
+        "SUCO":  "CAMEA",
+        "ALDEIA":  "BEDOIS"
+    },
+    {
+        "SUCO":  "CAMEA",
+        "ALDEIA":  "BUBURLAU"
+    },
+    {
+        "SUCO":  "CAMEA",
+        "ALDEIA":  "CAISABE"
+    },
+    {
+        "SUCO":  "CAMEA",
+        "ALDEIA":  "FATUC FRANCISCO"
+    },
+    {
+        "SUCO":  "CAMEA",
+        "ALDEIA":  "HAS LARAN"
+    },
+    {
+        "SUCO":  "CAMEA",
+        "ALDEIA":  "LASES"
+    },
+    {
+        "SUCO":  "CAMEA",
+        "ALDEIA":  "LENUC HUN"
+    },
+    {
+        "SUCO":  "CAMEA",
+        "ALDEIA":  "NAMALAI"
+    },
+    {
+        "SUCO":  "CAMEA",
+        "ALDEIA":  "SUCO LARAN"
+    },
+    {
+        "SUCO":  "CAMEA",
+        "ALDEIA":  "TERMINAL"
+    },
+    {
+        "SUCO":  "CULU HUN",
+        "ALDEIA":  "FUNU HOTU"
+    },
+    {
+        "SUCO":  "CULU HUN",
+        "ALDEIA":  "LAO RAI / CAREGATIRO"
+    },
+    {
+        "SUCO":  "CULU HUN",
+        "ALDEIA":  "LOE LACO"
+    },
+    {
+        "SUCO":  "CULU HUN",
+        "ALDEIA":  "NATO"
+    },
+    {
+        "SUCO":  "CULU HUN",
+        "ALDEIA":  "SORU MOTU BADAME"
+    },
+    {
+        "SUCO":  "CULU HUN",
+        "ALDEIA":  "TANE MUTO"
+    },
+    {
+        "SUCO":  "CULU HUN",
+        "ALDEIA":  "TOKO BARU II"
+    },
+    {
+        "SUCO":  "HERA",
+        "ALDEIA":  "ACANUNO"
+    },
+    {
+        "SUCO":  "HERA",
+        "ALDEIA":  "AILOC LARAN"
+    },
+    {
+        "SUCO":  "HERA",
+        "ALDEIA":  "HALI DOLAR"
+    },
+    {
+        "SUCO":  "HERA",
+        "ALDEIA":  "MORIS FOUN"
+    },
+    {
+        "SUCO":  "HERA",
+        "ALDEIA":  "MOTA QUIC"
+    },
+    {
+        "SUCO":  "HERA",
+        "ALDEIA":  "SUCAER LARAN"
+    },
+    {
+        "SUCO":  "METI AUT",
+        "ALDEIA":  "17 DE ABRIL"
+    },
+    {
+        "SUCO":  "METI AUT",
+        "ALDEIA":  "CARUNGU LAU"
+    },
+    {
+        "SUCO":  "METI AUT",
+        "ALDEIA":  "FATU CAMA"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "5 DE OUTUBRO"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "ANDEVIL"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "AVANÇA"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "BITA-BA"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "BUCA FINI"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "EFACA"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "FATUMETA"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "FRECAT"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "FUSLAM"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "HABURAS"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "HALE MUTIN"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "LALORAN"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "LICARAPOMA"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "MORIS BA DAME"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "NIKEN"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "RAINAIN"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "RIBEIRA MALOA"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "RIO DE JANEIRO"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "RUIN NACLECAR"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "TANETIMOR"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "TEKI-TEKI"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "TIMOR CMANEC"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "TRANSPORTE AIR TIMOR"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "WE DALAC"
+    },
+    {
+        "SUCO":  "BAIRO PITE",
+        "ALDEIA":  "XAMATAMA"
+    },
+    {
+        "SUCO":  "BEBONUK",
+        "ALDEIA":  "20 DE SETEMBRO"
+    },
+    {
+        "SUCO":  "BEBONUK",
+        "ALDEIA":  "METIN I"
+    },
+    {
+        "SUCO":  "BEBONUK",
+        "ALDEIA":  "METIN II"
+    },
+    {
+        "SUCO":  "BEBONUK",
+        "ALDEIA":  "METIN III"
+    },
+    {
+        "SUCO":  "BEBONUK",
+        "ALDEIA":  "METIN IV"
+    },
+    {
+        "SUCO":  "COMORO",
+        "ALDEIA":  "12 DE OUTUBRO"
+    },
+    {
+        "SUCO":  "COMORO",
+        "ALDEIA":  "30 DE AGOSTO"
+    },
+    {
+        "SUCO":  "COMORO",
+        "ALDEIA":  "4 DE SETEMBRO"
+    },
+    {
+        "SUCO":  "COMORO",
+        "ALDEIA":  "AIMUTIN"
+    },
+    {
+        "SUCO":  "COMORO",
+        "ALDEIA":  "BAYALESTE"
+    },
+    {
+        "SUCO":  "COMORO",
+        "ALDEIA":  "FOMENTO I"
+    },
+    {
+        "SUCO":  "COMORO",
+        "ALDEIA":  "FOMENTO II"
+    },
+    {
+        "SUCO":  "COMORO",
+        "ALDEIA":  "FOMENTO III"
+    },
+    {
+        "SUCO":  "COMORO",
+        "ALDEIA":  "GOLGOTA"
+    },
+    {
+        "SUCO":  "COMORO",
+        "ALDEIA":  "MORIS DAME"
+    },
+    {
+        "SUCO":  "COMORO",
+        "ALDEIA":  "MORIS FOUN"
+    },
+    {
+        "SUCO":  "COMORO",
+        "ALDEIA":  "POSTO PENAL"
+    },
+    {
+        "SUCO":  "COMORO",
+        "ALDEIA":  "RAMELAU DELTA"
+    },
+    {
+        "SUCO":  "COMORO",
+        "ALDEIA":  "SÃO JOSÉ"
+    },
+    {
+        "SUCO":  "COMORO",
+        "ALDEIA":  "SÃO JOSÉ NAZARE"
+    },
+    {
+        "SUCO":  "COMORO",
+        "ALDEIA":  "SÃO MIGUEL"
+    },
+    {
+        "SUCO":  "FATUHADA",
+        "ALDEIA":  "ZERO I"
+    },
+    {
+        "SUCO":  "FATUHADA",
+        "ALDEIA":  "ZERO II"
+    },
+    {
+        "SUCO":  "FATUHADA",
+        "ALDEIA":  "ZERO III"
+    },
+    {
+        "SUCO":  "FATUHADA",
+        "ALDEIA":  "ZERO IV"
+    },
+    {
+        "SUCO":  "FATUHADA",
+        "ALDEIA":  "ZERO V"
+    },
+    {
+        "SUCO":  "KAMPUNG ALOR",
+        "ALDEIA":  "ANIN FUIC (ATARAC LARAN)"
+    },
+    {
+        "SUCO":  "KAMPUNG ALOR",
+        "ALDEIA":  "HAMAHON"
+    },
+    {
+        "SUCO":  "KAMPUNG ALOR",
+        "ALDEIA":  "RAI LACAN"
+    },
+    {
+        "SUCO":  "MADOHI",
+        "ALDEIA":  "7 DE DESEMBRO"
+    },
+    {
+        "SUCO":  "MADOHI",
+        "ALDEIA":  "ANINFUIC"
+    },
+    {
+        "SUCO":  "MADOHI",
+        "ALDEIA":  "BETO LESTE"
+    },
+    {
+        "SUCO":  "MADOHI",
+        "ALDEIA":  "BETOTASI"
+    },
+    {
+        "SUCO":  "MADOHI",
+        "ALDEIA":  "LORON MATAN B.T"
+    },
+    {
+        "SUCO":  "MADOHI",
+        "ALDEIA":  "NAROMAN B.T"
+    },
+    {
+        "SUCO":  "MADOHI",
+        "ALDEIA":  "ROSARIO"
+    },
+    {
+        "SUCO":  "MADOHI",
+        "ALDEIA":  "TERRA SANTA"
+    },
+    {
+        "SUCO":  "MANLEU-ANA",
+        "ALDEIA":  "BADIAC"
+    },
+    {
+        "SUCO":  "MANLEU-ANA",
+        "ALDEIA":  "LAU-LORA"
+    },
+    {
+        "SUCO":  "MANLEU-ANA",
+        "ALDEIA":  "LEMOCARI"
+    },
+    {
+        "SUCO":  "MANLEU-ANA",
+        "ALDEIA":  "LISBUTAC"
+    },
+    {
+        "SUCO":  "MANLEU-ANA",
+        "ALDEIA":  "MANE MESAC"
+    },
+    {
+        "SUCO":  "MANLEU-ANA",
+        "ALDEIA":  "MANLEU-ANA"
+    },
+    {
+        "SUCO":  "MANLEU-ANA",
+        "ALDEIA":  "MAUC"
+    },
+    {
+        "SUCO":  "MANLEU-ANA",
+        "ALDEIA":  "MUNDO PERDIDO"
+    },
+    {
+        "SUCO":  "MANLEU-ANA",
+        "ALDEIA":  "RAMELAU"
+    },
+    {
+        "SUCO":  "DUYUNG",
+        "ALDEIA":  "BENUNUC"
+    },
+    {
+        "SUCO":  "DUYUNG",
+        "ALDEIA":  "BESAHE"
+    },
+    {
+        "SUCO":  "DUYUNG",
+        "ALDEIA":  "BIRAHU MATAN"
+    },
+    {
+        "SUCO":  "DUYUNG",
+        "ALDEIA":  "HAS LARAN"
+    },
+    {
+        "SUCO":  "DUYUNG",
+        "ALDEIA":  "LEBUTUN"
+    },
+    {
+        "SUCO":  "DUYUNG",
+        "ALDEIA":  "MANTELOLAO"
+    },
+    {
+        "SUCO":  "DUYUNG",
+        "ALDEIA":  "MANULARAN"
+    },
+    {
+        "SUCO":  "DUYUNG",
+        "ALDEIA":  "MANULEU"
+    },
+    {
+        "SUCO":  "DUYUNG",
+        "ALDEIA":  "RAI-MEAN"
+    },
+    {
+        "SUCO":  "DUYUNG",
+        "ALDEIA":  "SAHAN"
+    },
+    {
+        "SUCO":  "SABULI",
+        "ALDEIA":  "ACADIRU LARAN"
+    },
+    {
+        "SUCO":  "SABULI",
+        "ALDEIA":  "BEHAUC"
+    },
+    {
+        "SUCO":  "SABULI",
+        "ALDEIA":  "BEHOQUIR"
+    },
+    {
+        "SUCO":  "SABULI",
+        "ALDEIA":  "SABULI"
+    },
+    {
+        "SUCO":  "ACADIRU HUN",
+        "ALDEIA":  "BEDIC"
+    },
+    {
+        "SUCO":  "ACADIRU HUN",
+        "ALDEIA":  "CULUHUN DE BAIXO"
+    },
+    {
+        "SUCO":  "ACADIRU HUN",
+        "ALDEIA":  "NU\u0027U BADAC"
+    },
+    {
+        "SUCO":  "BEMORI",
+        "ALDEIA":  "AILELE HUN"
+    },
+    {
+        "SUCO":  "BEMORI",
+        "ALDEIA":  "BABA LIU RAI LESTE"
+    },
+    {
+        "SUCO":  "BEMORI",
+        "ALDEIA":  "BABA LIU RAI OESTE"
+    },
+    {
+        "SUCO":  "BEMORI",
+        "ALDEIA":  "BEMORI CENTRAL"
+    },
+    {
+        "SUCO":  "BEMORI",
+        "ALDEIA":  "CENTRO"
+    },
+    {
+        "SUCO":  "BEMORI",
+        "ALDEIA":  "HAS LARAN"
+    },
+    {
+        "SUCO":  "BEMORI",
+        "ALDEIA":  "MY FRIEND"
+    },
+    {
+        "SUCO":  "BIDAU LECIDERE",
+        "ALDEIA":  "CAPELA"
+    },
+    {
+        "SUCO":  "BIDAU LECIDERE",
+        "ALDEIA":  "LECIDERE"
+    },
+    {
+        "SUCO":  "GRICENFOR",
+        "ALDEIA":  "BAIRO CENTRAL"
+    },
+    {
+        "SUCO":  "GRICENFOR",
+        "ALDEIA":  "BAIRO DOS GRILOS"
+    },
+    {
+        "SUCO":  "GRICENFOR",
+        "ALDEIA":  "BAIRO FORMOSA"
+    },
+    {
+        "SUCO":  "LAHANE ORIENTAL",
+        "ALDEIA":  "ALCRIN"
+    },
+    {
+        "SUCO":  "LAHANE ORIENTAL",
+        "ALDEIA":  "BECOE"
+    },
+    {
+        "SUCO":  "LAHANE ORIENTAL",
+        "ALDEIA":  "DEAMBATA BESSI"
+    },
+    {
+        "SUCO":  "LAHANE ORIENTAL",
+        "ALDEIA":  "DEPOSITO PENAL"
+    },
+    {
+        "SUCO":  "LAHANE ORIENTAL",
+        "ALDEIA":  "MARABIA"
+    },
+    {
+        "SUCO":  "LAHANE ORIENTAL",
+        "ALDEIA":  "METIN"
+    },
+    {
+        "SUCO":  "LAHANE ORIENTAL",
+        "ALDEIA":  "MONUMENTO CALMA"
+    },
+    {
+        "SUCO":  "LAHANE ORIENTAL",
+        "ALDEIA":  "RAI MEAN"
+    },
+    {
+        "SUCO":  "LAHANE ORIENTAL",
+        "ALDEIA":  "SARE"
+    },
+    {
+        "SUCO":  "LAHANE ORIENTAL",
+        "ALDEIA":  "SUHU RAMA"
+    },
+    {
+        "SUCO":  "LAHANE ORIENTAL",
+        "ALDEIA":  "TEMPORAL"
+    },
+    {
+        "SUCO":  "LAHANE ORIENTAL",
+        "ALDEIA":  "TUBARAI"
+    },
+    {
+        "SUCO":  "LAHANE ORIENTAL",
+        "ALDEIA":  "VALE DE LAHANE"
+    },
+    {
+        "SUCO":  "SANTA CRUZ",
+        "ALDEIA":  "12 DE NOVEMBRO"
+    },
+    {
+        "SUCO":  "SANTA CRUZ",
+        "ALDEIA":  "25 DE ABRIL"
+    },
+    {
+        "SUCO":  "SANTA CRUZ",
+        "ALDEIA":  "4 DE SETEMBRO"
+    },
+    {
+        "SUCO":  "SANTA CRUZ",
+        "ALDEIA":  "7 DE DEZEMBRO"
+    },
+    {
+        "SUCO":  "SANTA CRUZ",
+        "ALDEIA":  "AUDIAN"
+    },
+    {
+        "SUCO":  "SANTA CRUZ",
+        "ALDEIA":  "BAHEDA"
+    },
+    {
+        "SUCO":  "SANTA CRUZ",
+        "ALDEIA":  "DONOGE"
+    },
+    {
+        "SUCO":  "SANTA CRUZ",
+        "ALDEIA":  "LOCENEON"
+    },
+    {
+        "SUCO":  "SANTA CRUZ",
+        "ALDEIA":  "MORIS FOUN"
+    },
+    {
+        "SUCO":  "SANTA CRUZ",
+        "ALDEIA":  "MURA"
+    },
+    {
+        "SUCO":  "CAICOLI",
+        "ALDEIA":  "CENTRO DA UNIDADE"
+    },
+    {
+        "SUCO":  "CAICOLI",
+        "ALDEIA":  "DE 12 DIVINO"
+    },
+    {
+        "SUCO":  "CAICOLI",
+        "ALDEIA":  "SACOCO"
+    },
+    {
+        "SUCO":  "CAICOLI",
+        "ALDEIA":  "TAHU LARAN"
+    },
+    {
+        "SUCO":  "CAICOLI",
+        "ALDEIA":  "FOHO RAI BOOT"
+    },
+    {
+        "SUCO":  "COLMERA",
+        "ALDEIA":  "MANU FUIC"
+    },
+    {
+        "SUCO":  "COLMERA",
+        "ALDEIA":  "RAI NAIN"
+    },
+    {
+        "SUCO":  "DARE",
+        "ALDEIA":  "CASNAFAR"
+    },
+    {
+        "SUCO":  "DARE",
+        "ALDEIA":  "COALAU I"
+    },
+    {
+        "SUCO":  "DARE",
+        "ALDEIA":  "COALAU II"
+    },
+    {
+        "SUCO":  "DARE",
+        "ALDEIA":  "FATU NABA"
+    },
+    {
+        "SUCO":  "DARE",
+        "ALDEIA":  "FILA BEBA TUA"
+    },
+    {
+        "SUCO":  "DARE",
+        "ALDEIA":  "FUGUIRA / BAULOC"
+    },
+    {
+        "SUCO":  "DARE",
+        "ALDEIA":  "LEILAUS"
+    },
+    {
+        "SUCO":  "DARE",
+        "ALDEIA":  "LEMORANA"
+    },
+    {
+        "SUCO":  "DARE",
+        "ALDEIA":  "NAHAEC"
+    },
+    {
+        "SUCO":  "DARE",
+        "ALDEIA":  "SUCA LAU"
+    },
+    {
+        "SUCO":  "LAHANE OCIDENTAL",
+        "ALDEIA":  "AINITAS HUN"
+    },
+    {
+        "SUCO":  "LAHANE OCIDENTAL",
+        "ALDEIA":  "BEDOIS BELA"
+    },
+    {
+        "SUCO":  "LAHANE OCIDENTAL",
+        "ALDEIA":  "VISTA CARE"
+    },
+    {
+        "SUCO":  "LAHANE OCIDENTAL",
+        "ALDEIA":  "LARAN"
+    },
+    {
+        "SUCO":  "LAHANE OCIDENTAL",
+        "ALDEIA":  "CORREIO"
+    },
+    {
+        "SUCO":  "LAHANE OCIDENTAL",
+        "ALDEIA":  "GOMES ARAUJO"
+    },
+    {
+        "SUCO":  "LAHANE OCIDENTAL",
+        "ALDEIA":  "HOSPITAL MILITAR"
+    },
+    {
+        "SUCO":  "LAHANE OCIDENTAL",
+        "ALDEIA":  "MOTA ULUN"
+    },
+    {
+        "SUCO":  "LAHANE OCIDENTAL",
+        "ALDEIA":  "PAIOL"
+    },
+    {
+        "SUCO":  "LAHANE OCIDENTAL",
+        "ALDEIA":  "RAI CUAC"
+    },
+    {
+        "SUCO":  "LAHANE OCIDENTAL",
+        "ALDEIA":  "TECA HUDI LARAN"
+    },
+    {
+        "SUCO":  "MASCARENHAS",
+        "ALDEIA":  "ALDEIA 03"
+    },
+    {
+        "SUCO":  "MASCARENHAS",
+        "ALDEIA":  "ALTO BALIDE"
+    },
+    {
+        "SUCO":  "MASCARENHAS",
+        "ALDEIA":  "ALTO P.M"
+    },
+    {
+        "SUCO":  "MASCARENHAS",
+        "ALDEIA":  "BAIXO BALIDE"
+    },
+    {
+        "SUCO":  "MASCARENHAS",
+        "ALDEIA":  "BAIXO P.M."
+    },
+    {
+        "SUCO":  "MASCARENHAS",
+        "ALDEIA":  "MANU COCOREC"
+    },
+    {
+        "SUCO":  "MOTAEL",
+        "ALDEIA":  "BEE DALAN"
+    },
+    {
+        "SUCO":  "MOTAEL",
+        "ALDEIA":  "BOA MORENA"
+    },
+    {
+        "SUCO":  "MOTAEL",
+        "ALDEIA":  "HALIBUR"
+    },
+    {
+        "SUCO":  "MOTAEL",
+        "ALDEIA":  "HURA"
+    },
+    {
+        "SUCO":  "MOTAEL",
+        "ALDEIA":  "LIRIO"
+    },
+    {
+        "SUCO":  "VILA VERDE",
+        "ALDEIA":  "1 DE SETEMBRO"
+    },
+    {
+        "SUCO":  "VILA VERDE",
+        "ALDEIA":  "GIDEON"
+    },
+    {
+        "SUCO":  "VILA VERDE",
+        "ALDEIA":  "LEMORAI"
+    },
+    {
+        "SUCO":  "VILA VERDE",
+        "ALDEIA":  "MATE MORIS"
+    },
+    {
+        "SUCO":  "VILA VERDE",
+        "ALDEIA":  "MATE RESTU"
+    },
+    {
+        "SUCO":  "VILA VERDE",
+        "ALDEIA":  "MATUA"
+    },
+    {
+        "SUCO":  "VILA VERDE",
+        "ALDEIA":  "NOPEN"
+    },
+    {
+        "SUCO":  "VILA VERDE",
+        "ALDEIA":  "TERUS NAIN"
+    },
+    {
+        "SUCO":  "VILA VERDE",
+        "ALDEIA":  "VIRGOLOSA"
+    },
+    {
+        "SUCO":  "ATARA",
+        "ALDEIA":  "AIRAE"
+    },
+    {
+        "SUCO":  "ATARA",
+        "ALDEIA":  "BATUBALA"
+    },
+    {
+        "SUCO":  "ATARA",
+        "ALDEIA":  "DADUBERE"
+    },
+    {
+        "SUCO":  "ATARA",
+        "ALDEIA":  "MALIMEA / UABE"
+    },
+    {
+        "SUCO":  "ATARA",
+        "ALDEIA":  "MANIA"
+    },
+    {
+        "SUCO":  "ATARA",
+        "ALDEIA":  "TAPOABE"
+    },
+    {
+        "SUCO":  "ATARA",
+        "ALDEIA":  "UABE-NC"
+    },
+    {
+        "SUCO":  "BABOI CRAIC",
+        "ALDEIA":  "ATUDOSE"
+    },
+    {
+        "SUCO":  "BABOI CRAIC",
+        "ALDEIA":  "CAILULIK"
+    },
+    {
+        "SUCO":  "BABOI CRAIC",
+        "ALDEIA":  "COLIMALI"
+    },
+    {
+        "SUCO":  "BABOI CRAIC",
+        "ALDEIA":  "LAUABE"
+    },
+    {
+        "SUCO":  "BABOI CRAIC",
+        "ALDEIA":  "LELOBERE"
+    },
+    {
+        "SUCO":  "BABOI CRAIC",
+        "ALDEIA":  "RAIBUTI"
+    },
+    {
+        "SUCO":  "BABOI LETEN",
+        "ALDEIA":  "COILEQUI"
+    },
+    {
+        "SUCO":  "BABOI LETEN",
+        "ALDEIA":  "ILAT"
+    },
+    {
+        "SUCO":  "BABOI LETEN",
+        "ALDEIA":  "LIABE"
+    },
+    {
+        "SUCO":  "BABOI LETEN",
+        "ALDEIA":  "RAELAU"
+    },
+    {
+        "SUCO":  "BATU MANO",
+        "ALDEIA":  "BATU ERO"
+    },
+    {
+        "SUCO":  "BATU MANO",
+        "ALDEIA":  "BATU\u0027U"
+    },
+    {
+        "SUCO":  "BATU MANO",
+        "ALDEIA":  "BATUMANO"
+    },
+    {
+        "SUCO":  "BATU MANO",
+        "ALDEIA":  "MUTUBAU"
+    },
+    {
+        "SUCO":  "LACAO",
+        "ALDEIA":  "AIABE"
+    },
+    {
+        "SUCO":  "LACAO",
+        "ALDEIA":  "ATAUBU"
+    },
+    {
+        "SUCO":  "LACAO",
+        "ALDEIA":  "NUNUMEA"
+    },
+    {
+        "SUCO":  "LACAO",
+        "ALDEIA":  "TAIUBU"
+    },
+    {
+        "SUCO":  "LACLO",
+        "ALDEIA":  "AILESO"
+    },
+    {
+        "SUCO":  "LACLO",
+        "ALDEIA":  "MALITADA"
+    },
+    {
+        "SUCO":  "LACLO",
+        "ALDEIA":  "SORATE"
+    },
+    {
+        "SUCO":  "LACLO",
+        "ALDEIA":  "TAPOMEA"
+    },
+    {
+        "SUCO":  "LAUBONO",
+        "ALDEIA":  "BIABOTE"
+    },
+    {
+        "SUCO":  "LAUBONO",
+        "ALDEIA":  "PUROGOA"
+    },
+    {
+        "SUCO":  "LAUBONO",
+        "ALDEIA":  "SIRUI / PUROGOA"
+    },
+    {
+        "SUCO":  "LEIMEA LETEN",
+        "ALDEIA":  "AHIGARA"
+    },
+    {
+        "SUCO":  "LEIMEA LETEN",
+        "ALDEIA":  "BIABUTI"
+    },
+    {
+        "SUCO":  "LEIMEA LETEN",
+        "ALDEIA":  "BUIBARO"
+    },
+    {
+        "SUCO":  "LEIMEA LETEN",
+        "ALDEIA":  "LEULARA"
+    },
+    {
+        "SUCO":  "LEIMEA LETEN",
+        "ALDEIA":  "OLACATA"
+    },
+    {
+        "SUCO":  "LEIMEA LETEN",
+        "ALDEIA":  "ORBETO"
+    },
+    {
+        "SUCO":  "LEIMEA LETEN",
+        "ALDEIA":  "RAEBOU"
+    },
+    {
+        "SUCO":  "LEIMEA LETEN",
+        "ALDEIA":  "RAELIA"
+    },
+    {
+        "SUCO":  "MALABE",
+        "ALDEIA":  "BATUMIGI"
+    },
+    {
+        "SUCO":  "MALABE",
+        "ALDEIA":  "BOBALETA"
+    },
+    {
+        "SUCO":  "MALABE",
+        "ALDEIA":  "ILAT KORA"
+    },
+    {
+        "SUCO":  "MALABE",
+        "ALDEIA":  "MALABE"
+    },
+    {
+        "SUCO":  "OBULO",
+        "ALDEIA":  "ATUBRAO"
+    },
+    {
+        "SUCO":  "OBULO",
+        "ALDEIA":  "ATULARA"
+    },
+    {
+        "SUCO":  "OBULO",
+        "ALDEIA":  "BILIUBU"
+    },
+    {
+        "SUCO":  "OBULO",
+        "ALDEIA":  "LOCOUBU"
+    },
+    {
+        "SUCO":  "OBULO",
+        "ALDEIA":  "MOTOUBU"
+    },
+    {
+        "SUCO":  "OBULO",
+        "ALDEIA":  "OBETO"
+    },
+    {
+        "SUCO":  "OBULO",
+        "ALDEIA":  "SURIUBU"
+    },
+    {
+        "SUCO":  "PARAMI",
+        "ALDEIA":  "AIRAE"
+    },
+    {
+        "SUCO":  "PARAMI",
+        "ALDEIA":  "ALIATU / AILESO"
+    },
+    {
+        "SUCO":  "PARAMI",
+        "ALDEIA":  "ASIO"
+    },
+    {
+        "SUCO":  "PARAMI",
+        "ALDEIA":  "ATUBUTI"
+    },
+    {
+        "SUCO":  "PARAMI",
+        "ALDEIA":  "ATUPAE"
+    },
+    {
+        "SUCO":  "PARAMI",
+        "ALDEIA":  "ILAT"
+    },
+    {
+        "SUCO":  "TIARLELO",
+        "ALDEIA":  "TIARLELO-ILAT"
+    },
+    {
+        "SUCO":  "TIARLELO",
+        "ALDEIA":  "KO"
+    },
+    {
+        "SUCO":  "TIARLELO",
+        "ALDEIA":  "SOILACUDU"
+    },
+    {
+        "SUCO":  "ESTADO",
+        "ALDEIA":  "CORACAO DE JESUS"
+    },
+    {
+        "SUCO":  "ESTADO",
+        "ALDEIA":  "COULAO HABURAS"
+    },
+    {
+        "SUCO":  "ESTADO",
+        "ALDEIA":  "HAMRIK METIN"
+    },
+    {
+        "SUCO":  "ESTADO",
+        "ALDEIA":  "HUITASO"
+    },
+    {
+        "SUCO":  "ESTADO",
+        "ALDEIA":  "INDAU LULIK"
+    },
+    {
+        "SUCO":  "ESTADO",
+        "ALDEIA":  "LIHMO"
+    },
+    {
+        "SUCO":  "ESTADO",
+        "ALDEIA":  "MORIS MESAK"
+    },
+    {
+        "SUCO":  "ESTADO",
+        "ALDEIA":  "RAILAKAN"
+    },
+    {
+        "SUCO":  "ESTADO",
+        "ALDEIA":  "SARAMATA"
+    },
+    {
+        "SUCO":  "ESTADO",
+        "ALDEIA":  "SINAI"
+    },
+    {
+        "SUCO":  "ESTADO",
+        "ALDEIA":  "TAJAQUINA"
+    },
+    {
+        "SUCO":  "ESTADO",
+        "ALDEIA":  "TATOLI"
+    },
+    {
+        "SUCO":  "HUMBOE",
+        "ALDEIA":  "BOROHEI"
+    },
+    {
+        "SUCO":  "HUMBOE",
+        "ALDEIA":  "DIRLAU"
+    },
+    {
+        "SUCO":  "HUMBOE",
+        "ALDEIA":  "HATALI"
+    },
+    {
+        "SUCO":  "HUMBOE",
+        "ALDEIA":  "POEANA"
+    },
+    {
+        "SUCO":  "LAUALA",
+        "ALDEIA":  "ERVILHAT"
+    },
+    {
+        "SUCO":  "LAUALA",
+        "ALDEIA":  "NONA BITE"
+    },
+    {
+        "SUCO":  "LAUALA",
+        "ALDEIA":  "SARI"
+    },
+    {
+        "SUCO":  "LEGUIMEA",
+        "ALDEIA":  "HATULETA"
+    },
+    {
+        "SUCO":  "LEGUIMEA",
+        "ALDEIA":  "LEGUIMEA"
+    },
+    {
+        "SUCO":  "LEGUIMEA",
+        "ALDEIA":  "POEHEI"
+    },
+    {
+        "SUCO":  "LEGUIMEA",
+        "ALDEIA":  "SINLELO"
+    },
+    {
+        "SUCO":  "LEGUIMEA",
+        "ALDEIA":  "TIDIR"
+    },
+    {
+        "SUCO":  "LEGUIMEA",
+        "ALDEIA":  "TITIHAR"
+    },
+    {
+        "SUCO":  "MERTUTO",
+        "ALDEIA":  "APIDO"
+    },
+    {
+        "SUCO":  "MERTUTO",
+        "ALDEIA":  "HOTINO"
+    },
+    {
+        "SUCO":  "MERTUTO",
+        "ALDEIA":  "RAILORI"
+    },
+    {
+        "SUCO":  "POETETE",
+        "ALDEIA":  "ALDEIA VILA"
+    },
+    {
+        "SUCO":  "POETETE",
+        "ALDEIA":  "BILULI"
+    },
+    {
+        "SUCO":  "POETETE",
+        "ALDEIA":  "GUEGUEMARA"
+    },
+    {
+        "SUCO":  "POETETE",
+        "ALDEIA":  "LEQUISI"
+    },
+    {
+        "SUCO":  "POETETE",
+        "ALDEIA":  "LOBLALA"
+    },
+    {
+        "SUCO":  "POETETE",
+        "ALDEIA":  "POEPUN"
+    },
+    {
+        "SUCO":  "POETETE",
+        "ALDEIA":  "REMATU"
+    },
+    {
+        "SUCO":  "POETETE",
+        "ALDEIA":  "SAMATRAE"
+    },
+    {
+        "SUCO":  "POETETE",
+        "ALDEIA":  "TAKLELA"
+    },
+    {
+        "SUCO":  "POETETE",
+        "ALDEIA":  "TIDIBESSI"
+    },
+    {
+        "SUCO":  "POETETE",
+        "ALDEIA":  "URLETOHO"
+    },
+    {
+        "SUCO":  "POETETE",
+        "ALDEIA":  "URLULI"
+    },
+    {
+        "SUCO":  "PONILALA",
+        "ALDEIA":  "COTA HEU"
+    },
+    {
+        "SUCO":  "PONILALA",
+        "ALDEIA":  "EROHO"
+    },
+    {
+        "SUCO":  "PONILALA",
+        "ALDEIA":  "HATUPOSI"
+    },
+    {
+        "SUCO":  "PONILALA",
+        "ALDEIA":  "NUNUPU"
+    },
+    {
+        "SUCO":  "PONILALA",
+        "ALDEIA":  "SAKOKO"
+    },
+    {
+        "SUCO":  "RAIMERHEI",
+        "ALDEIA":  "LOHMO"
+    },
+    {
+        "SUCO":  "RAIMERHEI",
+        "ALDEIA":  "MATE RESTO"
+    },
+    {
+        "SUCO":  "RAIMERHEI",
+        "ALDEIA":  "MORIS FOUN"
+    },
+    {
+        "SUCO":  "RAIMERHEI",
+        "ALDEIA":  "NAZARE"
+    },
+    {
+        "SUCO":  "RAIMERHEI",
+        "ALDEIA":  "RAI MARAN"
+    },
+    {
+        "SUCO":  "RAIMERHEI",
+        "ALDEIA":  "TIMLELE BURAS"
+    },
+    {
+        "SUCO":  "RIHEU",
+        "ALDEIA":  "GOMHEI"
+    },
+    {
+        "SUCO":  "RIHEU",
+        "ALDEIA":  "HATLOUR"
+    },
+    {
+        "SUCO":  "RIHEU",
+        "ALDEIA":  "MANGERO"
+    },
+    {
+        "SUCO":  "RIHEU",
+        "ALDEIA":  "RAEBLIRI"
+    },
+    {
+        "SUCO":  "RIHEU",
+        "ALDEIA":  "SASOHER"
+    },
+    {
+        "SUCO":  "TALIMORO",
+        "ALDEIA":  "BURA"
+    },
+    {
+        "SUCO":  "TALIMORO",
+        "ALDEIA":  "LEBERTI"
+    },
+    {
+        "SUCO":  "TALIMORO",
+        "ALDEIA":  "LIMA MESAK"
+    },
+    {
+        "SUCO":  "TALIMORO",
+        "ALDEIA":  "MORIS FOUN"
+    },
+    {
+        "SUCO":  "TALIMORO",
+        "ALDEIA":  "NUNUSUA"
+    },
+    {
+        "SUCO":  "ACULAU",
+        "ALDEIA":  "BERMOSLAU"
+    },
+    {
+        "SUCO":  "ACULAU",
+        "ALDEIA":  "DIRHATILAU"
+    },
+    {
+        "SUCO":  "ACULAU",
+        "ALDEIA":  "POELETE"
+    },
+    {
+        "SUCO":  "ACULAU",
+        "ALDEIA":  "RAIMATE"
+    },
+    {
+        "SUCO":  "ACULAU",
+        "ALDEIA":  "SARE"
+    },
+    {
+        "SUCO":  "ACULAU",
+        "ALDEIA":  "NOEREM"
+    },
+    {
+        "SUCO":  "AILELO",
+        "ALDEIA":  "BETOPU"
+    },
+    {
+        "SUCO":  "AILELO",
+        "ALDEIA":  "LEIREMA"
+    },
+    {
+        "SUCO":  "AILELO",
+        "ALDEIA":  "SANTA CRUZ"
+    },
+    {
+        "SUCO":  "AILELO",
+        "ALDEIA":  "TATA"
+    },
+    {
+        "SUCO":  "COILATE-LETELO",
+        "ALDEIA":  "AIHATADIU"
+    },
+    {
+        "SUCO":  "COILATE-LETELO",
+        "ALDEIA":  "CLETREMA"
+    },
+    {
+        "SUCO":  "COILATE-LETELO",
+        "ALDEIA":  "HAU-HEI"
+    },
+    {
+        "SUCO":  "COILATE-LETELO",
+        "ALDEIA":  "MANUCATE"
+    },
+    {
+        "SUCO":  "COILATE-LETELO",
+        "ALDEIA":  "MANULETE"
+    },
+    {
+        "SUCO":  "COILATE-LETELO",
+        "ALDEIA":  "RAEGOA"
+    },
+    {
+        "SUCO":  "COILATE-LETELO",
+        "ALDEIA":  "TEURO"
+    },
+    {
+        "SUCO":  "FATUBESSI",
+        "ALDEIA":  "ASSULAU HAUTETE"
+    },
+    {
+        "SUCO":  "FATUBESSI",
+        "ALDEIA":  "LEBUMEO"
+    },
+    {
+        "SUCO":  "FATUBESSI",
+        "ALDEIA":  "MATANOBA"
+    },
+    {
+        "SUCO":  "FATUBESSI",
+        "ALDEIA":  "PEREGRINACAO"
+    },
+    {
+        "SUCO":  "FATUBESSI",
+        "ALDEIA":  "SABSOI"
+    },
+    {
+        "SUCO":  "FATUBESSI",
+        "ALDEIA":  "SAO FRANCISCO"
+    },
+    {
+        "SUCO":  "FATUBOLO",
+        "ALDEIA":  "AITEMUA"
+    },
+    {
+        "SUCO":  "FATUBOLO",
+        "ALDEIA":  "APIRADO"
+    },
+    {
+        "SUCO":  "FATUBOLO",
+        "ALDEIA":  "FATUBOLO"
+    },
+    {
+        "SUCO":  "FATUBOLO",
+        "ALDEIA":  "POEREMA"
+    },
+    {
+        "SUCO":  "HATOLIA VILA",
+        "ALDEIA":  "AIMERAULO"
+    },
+    {
+        "SUCO":  "HATOLIA VILA",
+        "ALDEIA":  "HATU BATU"
+    },
+    {
+        "SUCO":  "HATOLIA VILA",
+        "ALDEIA":  "HOHOPU"
+    },
+    {
+        "SUCO":  "HATOLIA VILA",
+        "ALDEIA":  "SIMOHEI"
+    },
+    {
+        "SUCO":  "LEIMEA-CRAIC",
+        "ALDEIA":  "GUNUTUR"
+    },
+    {
+        "SUCO":  "LEIMEA-CRAIC",
+        "ALDEIA":  "HATUPAE"
+    },
+    {
+        "SUCO":  "LEIMEA-CRAIC",
+        "ALDEIA":  "LAQUIAMA"
+    },
+    {
+        "SUCO":  "LEIMEA-SORINBALO",
+        "ALDEIA":  "BRUG-BOU"
+    },
+    {
+        "SUCO":  "LEIMEA-SORINBALO",
+        "ALDEIA":  "LEO-DATO"
+    },
+    {
+        "SUCO":  "LISAPAT",
+        "ALDEIA":  "GAELEMA"
+    },
+    {
+        "SUCO":  "LISAPAT",
+        "ALDEIA":  "HATUPAE"
+    },
+    {
+        "SUCO":  "LISAPAT",
+        "ALDEIA":  "LAURAEHOU"
+    },
+    {
+        "SUCO":  "LISAPAT",
+        "ALDEIA":  "NAUMANARO"
+    },
+    {
+        "SUCO":  "LISAPAT",
+        "ALDEIA":  "TATAEULO"
+    },
+    {
+        "SUCO":  "LISAPAT",
+        "ALDEIA":  "TIDIBESSI"
+    },
+    {
+        "SUCO":  "MANUSAE",
+        "ALDEIA":  "BAUANA"
+    },
+    {
+        "SUCO":  "MANUSAE",
+        "ALDEIA":  "CUCCARA"
+    },
+    {
+        "SUCO":  "MANUSAE",
+        "ALDEIA":  "HATETE"
+    },
+    {
+        "SUCO":  "MANUSAE",
+        "ALDEIA":  "LUGULAULAU"
+    },
+    {
+        "SUCO":  "MANUSAE",
+        "ALDEIA":  "OTETE"
+    },
+    {
+        "SUCO":  "MAU-UBO",
+        "ALDEIA":  "ARLEU"
+    },
+    {
+        "SUCO":  "MAU-UBO",
+        "ALDEIA":  "CAISORU"
+    },
+    {
+        "SUCO":  "MAU-UBO",
+        "ALDEIA":  "GROTU"
+    },
+    {
+        "SUCO":  "MAU-UBO",
+        "ALDEIA":  "LEBUREMA"
+    },
+    {
+        "SUCO":  "SAMARA",
+        "ALDEIA":  "PETALARA"
+    },
+    {
+        "SUCO":  "SAMARA",
+        "ALDEIA":  "RAILULI"
+    },
+    {
+        "SUCO":  "URAHOU",
+        "ALDEIA":  "CAITURLOA"
+    },
+    {
+        "SUCO":  "URAHOU",
+        "ALDEIA":  "DOSMAGAR"
+    },
+    {
+        "SUCO":  "URAHOU",
+        "ALDEIA":  "HATLAILETE"
+    },
+    {
+        "SUCO":  "URAHOU",
+        "ALDEIA":  "LAULEMA"
+    },
+    {
+        "SUCO":  "URAHOU",
+        "ALDEIA":  "MANUHATU"
+    },
+    {
+        "SUCO":  "URAHOU",
+        "ALDEIA":  "RAIMEAN"
+    },
+    {
+        "SUCO":  "CATRAI LETEN",
+        "ALDEIA":  "DUHOHO"
+    },
+    {
+        "SUCO":  "CATRAI LETEN",
+        "ALDEIA":  "FAHILUHA"
+    },
+    {
+        "SUCO":  "CATRAI LETEN",
+        "ALDEIA":  "HOHULO"
+    },
+    {
+        "SUCO":  "CATRAI LETEN",
+        "ALDEIA":  "LUMUTOU"
+    },
+    {
+        "SUCO":  "CATRAI LETEN",
+        "ALDEIA":  "MERIGUE"
+    },
+    {
+        "SUCO":  "CATRAI LETEN",
+        "ALDEIA":  "RAEBOU"
+    },
+    {
+        "SUCO":  "CATRAI LETEN",
+        "ALDEIA":  "TUNUFAHI"
+    },
+    {
+        "SUCO":  "DUCURAI",
+        "ALDEIA":  "ASSUI KRAIK"
+    },
+    {
+        "SUCO":  "DUCURAI",
+        "ALDEIA":  "ASSUI LETEN"
+    },
+    {
+        "SUCO":  "DUCURAI",
+        "ALDEIA":  "ERATOI"
+    },
+    {
+        "SUCO":  "DUCURAI",
+        "ALDEIA":  "HATUHEI LACAU"
+    },
+    {
+        "SUCO":  "DUCURAI",
+        "ALDEIA":  "LACLO"
+    },
+    {
+        "SUCO":  "DUCURAI",
+        "ALDEIA":  "LEBUDU"
+    },
+    {
+        "SUCO":  "DUCURAI",
+        "ALDEIA":  "LEBULULI"
+    },
+    {
+        "SUCO":  "DUCURAI",
+        "ALDEIA":  "MANUSAE"
+    },
+    {
+        "SUCO":  "DUCURAI",
+        "ALDEIA":  "RAEREMA"
+    },
+    {
+        "SUCO":  "DUCURAI",
+        "ALDEIA":  "RENOMATA"
+    },
+    {
+        "SUCO":  "DUCURAI",
+        "ALDEIA":  "ROTUTU"
+    },
+    {
+        "SUCO":  "DUCURAI",
+        "ALDEIA":  "SABELO"
+    },
+    {
+        "SUCO":  "ERAULO",
+        "ALDEIA":  "DARUDU"
+    },
+    {
+        "SUCO":  "ERAULO",
+        "ALDEIA":  "GOULALA"
+    },
+    {
+        "SUCO":  "ERAULO",
+        "ALDEIA":  "LEQUI SALA"
+    },
+    {
+        "SUCO":  "ERAULO",
+        "ALDEIA":  "MADEDE"
+    },
+    {
+        "SUCO":  "ERAULO",
+        "ALDEIA":  "OLOPANA"
+    },
+    {
+        "SUCO":  "ERAULO",
+        "ALDEIA":  "TAUREMA"
+    },
+    {
+        "SUCO":  "GOULOLO",
+        "ALDEIA":  "BETUREMA"
+    },
+    {
+        "SUCO":  "GOULOLO",
+        "ALDEIA":  "CAILITI"
+    },
+    {
+        "SUCO":  "GOULOLO",
+        "ALDEIA":  "GOULALA"
+    },
+    {
+        "SUCO":  "GOULOLO",
+        "ALDEIA":  "GOULOLO"
+    },
+    {
+        "SUCO":  "HATUGAU",
+        "ALDEIA":  "CAILITI"
+    },
+    {
+        "SUCO":  "HATUGAU",
+        "ALDEIA":  "HATUGAU"
+    },
+    {
+        "SUCO":  "HATUGAU",
+        "ALDEIA":  "HUNDA"
+    },
+    {
+        "SUCO":  "HATUGAU",
+        "ALDEIA":  "RIAHEU"
+    },
+    {
+        "SUCO":  "HATUGAU",
+        "ALDEIA":  "RIALAU"
+    },
+    {
+        "SUCO":  "HATUGAU",
+        "ALDEIA":  "SAURIA"
+    },
+    {
+        "SUCO":  "HAUPU",
+        "ALDEIA":  "ASSI"
+    },
+    {
+        "SUCO":  "HAUPU",
+        "ALDEIA":  "BETUREMA"
+    },
+    {
+        "SUCO":  "HAUPU",
+        "ALDEIA":  "DUHOHO"
+    },
+    {
+        "SUCO":  "HAUPU",
+        "ALDEIA":  "HATUHOU"
+    },
+    {
+        "SUCO":  "HAUPU",
+        "ALDEIA":  "HAULEO"
+    },
+    {
+        "SUCO":  "HAUPU",
+        "ALDEIA":  "HAUPU"
+    },
+    {
+        "SUCO":  "HAUPU",
+        "ALDEIA":  "KAIRIA"
+    },
+    {
+        "SUCO":  "HAUPU",
+        "ALDEIA":  "LUTLALA"
+    },
+    {
+        "SUCO":  "HAUPU",
+        "ALDEIA":  "MANUKATI LETEN"
+    },
+    {
+        "SUCO":  "HAUPU",
+        "ALDEIA":  "RAEPUSA"
+    },
+    {
+        "SUCO":  "HAUPU",
+        "ALDEIA":  "RIAMORI"
+    },
+    {
+        "SUCO":  "HAUPU",
+        "ALDEIA":  "RIATONI"
+    },
+    {
+        "SUCO":  "CATRAI CRAIC",
+        "ALDEIA":  "COLO COLI"
+    },
+    {
+        "SUCO":  "CATRAI CRAIC",
+        "ALDEIA":  "HATUDMEI"
+    },
+    {
+        "SUCO":  "CATRAI CRAIC",
+        "ALDEIA":  "HATUGEO"
+    },
+    {
+        "SUCO":  "CATRAI CRAIC",
+        "ALDEIA":  "HATULETE"
+    },
+    {
+        "SUCO":  "CATRAI CRAIC",
+        "ALDEIA":  "LEBUREMA"
+    },
+    {
+        "SUCO":  "CATRAI CRAIC",
+        "ALDEIA":  "MANTURAI"
+    },
+    {
+        "SUCO":  "CATRAI CRAIC",
+        "ALDEIA":  "MANUCOLIRIA"
+    },
+    {
+        "SUCO":  "CATRAI CRAIC",
+        "ALDEIA":  "MAUSORMATA"
+    },
+    {
+        "SUCO":  "CATRAI CRAIC",
+        "ALDEIA":  "BAULISURIA"
+    },
+    {
+        "SUCO":  "LAUANA",
+        "ALDEIA":  "ALOSAI"
+    },
+    {
+        "SUCO":  "LAUANA",
+        "ALDEIA":  "GROTU"
+    },
+    {
+        "SUCO":  "LAUANA",
+        "ALDEIA":  "HATUGEO"
+    },
+    {
+        "SUCO":  "LAUANA",
+        "ALDEIA":  "LEMILUHI"
+    },
+    {
+        "SUCO":  "LAUANA",
+        "ALDEIA":  "LEUBASA"
+    },
+    {
+        "SUCO":  "LAUANA",
+        "ALDEIA":  "LIABE"
+    },
+    {
+        "SUCO":  "LAUANA",
+        "ALDEIA":  "QUIRI LELO"
+    },
+    {
+        "SUCO":  "LAUANA",
+        "ALDEIA":  "RAEBOU / AINAPA"
+    },
+    {
+        "SUCO":  "LAUANA",
+        "ALDEIA":  "RAEBOU / SLOI"
+    },
+    {
+        "SUCO":  "LAUANA",
+        "ALDEIA":  "ROULO"
+    },
+    {
+        "SUCO":  "DELESO",
+        "ALDEIA":  "BOEH-MATA"
+    },
+    {
+        "SUCO":  "DELESO",
+        "ALDEIA":  "LEBUBO"
+    },
+    {
+        "SUCO":  "FATUQUERO",
+        "ALDEIA":  "CAITARAHEI"
+    },
+    {
+        "SUCO":  "FATUQUERO",
+        "ALDEIA":  "PALIMANO"
+    },
+    {
+        "SUCO":  "LIHO",
+        "ALDEIA":  "CAMALPUN"
+    },
+    {
+        "SUCO":  "LIHO",
+        "ALDEIA":  "CAMALRAEHEI"
+    },
+    {
+        "SUCO":  "LIHO",
+        "ALDEIA":  "HI"
+    },
+    {
+        "SUCO":  "LIHO",
+        "ALDEIA":  "RAEUDU"
+    },
+    {
+        "SUCO":  "MATATA",
+        "ALDEIA":  "COLACO"
+    },
+    {
+        "SUCO":  "MATATA",
+        "ALDEIA":  "MAUANE"
+    },
+    {
+        "SUCO":  "MATATA",
+        "ALDEIA":  "TAEMAUSORU"
+    },
+    {
+        "SUCO":  "MATATA",
+        "ALDEIA":  "TITIBUTI"
+    },
+    {
+        "SUCO":  "RAILACO CRAIC",
+        "ALDEIA":  "CUCOA"
+    },
+    {
+        "SUCO":  "RAILACO CRAIC",
+        "ALDEIA":  "FATUCADO"
+    },
+    {
+        "SUCO":  "RAILACO CRAIC",
+        "ALDEIA":  "RIAMORI"
+    },
+    {
+        "SUCO":  "RAILACO CRAIC",
+        "ALDEIA":  "SOBREQUEQUE"
+    },
+    {
+        "SUCO":  "RAILACO LETEN",
+        "ALDEIA":  "COLHUINAMO"
+    },
+    {
+        "SUCO":  "RAILACO LETEN",
+        "ALDEIA":  "DAREMA"
+    },
+    {
+        "SUCO":  "RAILACO LETEN",
+        "ALDEIA":  "MANUPONIHEI"
+    },
+    {
+        "SUCO":  "RAILACO LETEN",
+        "ALDEIA":  "TUILESO"
+    },
+    {
+        "SUCO":  "RAILACO LETEN",
+        "ALDEIA":  "TUNLERO"
+    },
+    {
+        "SUCO":  "SAMALETE",
+        "ALDEIA":  "AIURLALA"
+    },
+    {
+        "SUCO":  "SAMALETE",
+        "ALDEIA":  "ERAULO"
+    },
+    {
+        "SUCO":  "SAMALETE",
+        "ALDEIA":  "LEBUREMA"
+    },
+    {
+        "SUCO":  "TARACO",
+        "ALDEIA":  "DATOLEO"
+    },
+    {
+        "SUCO":  "TARACO",
+        "ALDEIA":  "LAQUECO"
+    },
+    {
+        "SUCO":  "TOCOLULI",
+        "ALDEIA":  "KAISAHE"
+    },
+    {
+        "SUCO":  "TOCOLULI",
+        "ALDEIA":  "MAROBO"
+    },
+    {
+        "SUCO":  "TOCOLULI",
+        "ALDEIA":  "TAHOBOTE"
+    },
+    {
+        "SUCO":  "AELEBERE",
+        "ALDEIA":  "HEITALI"
+    },
+    {
+        "SUCO":  "AELEBERE",
+        "ALDEIA":  "LALUMATO"
+    },
+    {
+        "SUCO":  "AELEBERE",
+        "ALDEIA":  "LEILOR"
+    },
+    {
+        "SUCO":  "AELEBERE",
+        "ALDEIA":  "MARAFAL"
+    },
+    {
+        "SUCO":  "CAENLIO",
+        "ALDEIA":  "CAIDAVALARIN"
+    },
+    {
+        "SUCO":  "CAENLIO",
+        "ALDEIA":  "LARIMI"
+    },
+    {
+        "SUCO":  "CAENLIO",
+        "ALDEIA":  "LIUFALUN"
+    },
+    {
+        "SUCO":  "CAENLIO",
+        "ALDEIA":  "MALUHIRA"
+    },
+    {
+        "SUCO":  "CAENLIO",
+        "ALDEIA":  "TITIRAVEIN"
+    },
+    {
+        "SUCO":  "FUAT",
+        "ALDEIA":  "ACADIRULO"
+    },
+    {
+        "SUCO":  "FUAT",
+        "ALDEIA":  "RUMUTAU"
+    },
+    {
+        "SUCO":  "FUAT",
+        "ALDEIA":  "VATAOMAR"
+    },
+    {
+        "SUCO":  "ILIOMAR 1",
+        "ALDEIA":  "CAENTAU"
+    },
+    {
+        "SUCO":  "ILIOMAR 1",
+        "ALDEIA":  "ILIOMAR"
+    },
+    {
+        "SUCO":  "ILIOMAR 1",
+        "ALDEIA":  "OSSOHIRA"
+    },
+    {
+        "SUCO":  "ILIOMAR 1",
+        "ALDEIA":  "VATAMATAR"
+    },
+    {
+        "SUCO":  "ILIOMAR 1",
+        "ALDEIA":  "ARA\u0027ARA"
+    },
+    {
+        "SUCO":  "ILIOMAR 2",
+        "ALDEIA":  "ACARA"
+    },
+    {
+        "SUCO":  "ILIOMAR 2",
+        "ALDEIA":  "BOQUILA"
+    },
+    {
+        "SUCO":  "ILIOMAR 2",
+        "ALDEIA":  "CAIDABU"
+    },
+    {
+        "SUCO":  "ILIOMAR 2",
+        "ALDEIA":  "LIHINA"
+    },
+    {
+        "SUCO":  "ILIOMAR 2",
+        "ALDEIA":  "MADARIRA"
+    },
+    {
+        "SUCO":  "TIRILOLO",
+        "ALDEIA":  "ETEVATA"
+    },
+    {
+        "SUCO":  "TIRILOLO",
+        "ALDEIA":  "TATALALARIN"
+    },
+    {
+        "SUCO":  "TIRILOLO",
+        "ALDEIA":  "TIRILOLO"
+    },
+    {
+        "SUCO":  "BADURO",
+        "ALDEIA":  "IRAPALA"
+    },
+    {
+        "SUCO":  "BADURO",
+        "ALDEIA":  "LACULOMANO"
+    },
+    {
+        "SUCO":  "BADURO",
+        "ALDEIA":  "LUADAU"
+    },
+    {
+        "SUCO":  "BADURO",
+        "ALDEIA":  "MALAILADA"
+    },
+    {
+        "SUCO":  "BADURO",
+        "ALDEIA":  "TAMARO"
+    },
+    {
+        "SUCO":  "COM",
+        "ALDEIA":  "ETEPITI"
+    },
+    {
+        "SUCO":  "COM",
+        "ALDEIA":  "IRA\u0027ONO"
+    },
+    {
+        "SUCO":  "COM",
+        "ALDEIA":  "LOHOMATO"
+    },
+    {
+        "SUCO":  "COM",
+        "ALDEIA":  "MUAPUSSO"
+    },
+    {
+        "SUCO":  "COM",
+        "ALDEIA":  "PITILETI"
+    },
+    {
+        "SUCO":  "COM",
+        "ALDEIA":  "VAILOVAIA"
+    },
+    {
+        "SUCO":  "DAUDERE",
+        "ALDEIA":  "AELAFA"
+    },
+    {
+        "SUCO":  "DAUDERE",
+        "ALDEIA":  "ANARUA"
+    },
+    {
+        "SUCO":  "DAUDERE",
+        "ALDEIA":  "MACALODO"
+    },
+    {
+        "SUCO":  "DAUDERE",
+        "ALDEIA":  "NASSULOI"
+    },
+    {
+        "SUCO":  "DAUDERE",
+        "ALDEIA":  "SAGUELI"
+    },
+    {
+        "SUCO":  "DAUDERE",
+        "ALDEIA":  "SAMAIRA"
+    },
+    {
+        "SUCO":  "DAUDERE",
+        "ALDEIA":  "UANAMBERE"
+    },
+    {
+        "SUCO":  "DAUDERE",
+        "ALDEIA":  "VASSATOI"
+    },
+    {
+        "SUCO":  "EUQUISI",
+        "ALDEIA":  "BARLIU"
+    },
+    {
+        "SUCO":  "EUQUISI",
+        "ALDEIA":  "BORUBATU"
+    },
+    {
+        "SUCO":  "EUQUISI",
+        "ALDEIA":  "VANIRIA"
+    },
+    {
+        "SUCO":  "ILILAI",
+        "ALDEIA":  "SAMALARI"
+    },
+    {
+        "SUCO":  "ILILAI",
+        "ALDEIA":  "TITILARI"
+    },
+    {
+        "SUCO":  "MAINA 1\r\nMAUVEDARA\r\nNARUNTEINO\r\nPAIAHARA\r\nSOLERESI",
+        "ALDEIA":  "DAULUTURO"
+    },
+    {
+        "SUCO":  "MAINA 1\r\nMAUVEDARA\r\nNARUNTEINO\r\nPAIAHARA\r\nSOLERESI",
+        "ALDEIA":  "MAUVEDARA"
+    },
+    {
+        "SUCO":  "MAINA 1\r\nMAUVEDARA\r\nNARUNTEINO\r\nPAIAHARA\r\nSOLERESI",
+        "ALDEIA":  "NARUNTEINO"
+    },
+    {
+        "SUCO":  "MAINA 1\r\nMAUVEDARA\r\nNARUNTEINO\r\nPAIAHARA\r\nSOLERESI",
+        "ALDEIA":  "PAIAHARA"
+    },
+    {
+        "SUCO":  "MAINA 1\r\nMAUVEDARA\r\nNARUNTEINO\r\nPAIAHARA\r\nSOLERESI",
+        "ALDEIA":  "SOLERESI"
+    },
+    {
+        "SUCO":  "MAINA 2",
+        "ALDEIA":  "CODO"
+    },
+    {
+        "SUCO":  "MAINA 2",
+        "ALDEIA":  "LEREADO"
+    },
+    {
+        "SUCO":  "MAINA 2",
+        "ALDEIA":  "LEREIRA"
+    },
+    {
+        "SUCO":  "MAINA 2",
+        "ALDEIA":  "OIRATA"
+    },
+    {
+        "SUCO":  "MAINA 2",
+        "ALDEIA":  "QUEDULORO"
+    },
+    {
+        "SUCO":  "PAIRARA",
+        "ALDEIA":  "CAPORO"
+    },
+    {
+        "SUCO":  "PAIRARA",
+        "ALDEIA":  "IRA-TCHAU"
+    },
+    {
+        "SUCO":  "PAIRARA",
+        "ALDEIA":  "LEVONO"
+    },
+    {
+        "SUCO":  "PAIRARA",
+        "ALDEIA":  "PUNO"
+    },
+    {
+        "SUCO":  "PARLAMENTO",
+        "ALDEIA":  "IPARIRA"
+    },
+    {
+        "SUCO":  "PARLAMENTO",
+        "ALDEIA":  "IRA\u0027ARA"
+    },
+    {
+        "SUCO":  "PARLAMENTO",
+        "ALDEIA":  "LAIARA"
+    },
+    {
+        "SUCO":  "PARLAMENTO",
+        "ALDEIA":  "MORO"
+    },
+    {
+        "SUCO":  "PARLAMENTO",
+        "ALDEIA":  "SOIQUILI"
+    },
+    {
+        "SUCO":  "SERELAU",
+        "ALDEIA":  "ADAVARI"
+    },
+    {
+        "SUCO":  "SERELAU",
+        "ALDEIA":  "PORUVARI"
+    },
+    {
+        "SUCO":  "SERELAU",
+        "ALDEIA":  "RA\u0027ANO"
+    },
+    {
+        "SUCO":  "BAURO",
+        "ALDEIA":  "BAURO"
+    },
+    {
+        "SUCO":  "BAURO",
+        "ALDEIA":  "IRALAFAI"
+    },
+    {
+        "SUCO":  "BAURO",
+        "ALDEIA":  "SEPELATA"
+    },
+    {
+        "SUCO":  "BAURO",
+        "ALDEIA":  "SOMOTCHO"
+    },
+    {
+        "SUCO":  "BAURO",
+        "ALDEIA":  "LUARAI"
+    },
+    {
+        "SUCO":  "CACAVEI",
+        "ALDEIA":  "LAIARA"
+    },
+    {
+        "SUCO":  "CACAVEI",
+        "ALDEIA":  "PAIHIRA"
+    },
+    {
+        "SUCO":  "CACAVEI",
+        "ALDEIA":  "SOLEPARA"
+    },
+    {
+        "SUCO":  "CACAVEI",
+        "ALDEIA":  "TCHARANO"
+    },
+    {
+        "SUCO":  "FUILORO",
+        "ALDEIA":  "30 DE AGOSTO"
+    },
+    {
+        "SUCO":  "FUILORO",
+        "ALDEIA":  "ASSALAINO"
+    },
+    {
+        "SUCO":  "FUILORO",
+        "ALDEIA":  "BEMORIS"
+    },
+    {
+        "SUCO":  "FUILORO",
+        "ALDEIA":  "CENTRAL"
+    },
+    {
+        "SUCO":  "FUILORO",
+        "ALDEIA":  "IRA\u0027ARA"
+    },
+    {
+        "SUCO":  "FUILORO",
+        "ALDEIA":  "KULUHUN"
+    },
+    {
+        "SUCO":  "FUILORO",
+        "ALDEIA":  "LERELOHO"
+    },
+    {
+        "SUCO":  "FUILORO",
+        "ALDEIA":  "LOSPALA"
+    },
+    {
+        "SUCO":  "FUILORO",
+        "ALDEIA":  "NAKROMAN"
+    },
+    {
+        "SUCO":  "FUILORO",
+        "ALDEIA":  "TCHAULUTURO"
+    },
+    {
+        "SUCO":  "FUILORO",
+        "ALDEIA":  "TITILARI"
+    },
+    {
+        "SUCO":  "HOME",
+        "ALDEIA":  "LARINATCHA"
+    },
+    {
+        "SUCO":  "HOME",
+        "ALDEIA":  "LILAPUHU"
+    },
+    {
+        "SUCO":  "HOME",
+        "ALDEIA":  "REISORU"
+    },
+    {
+        "SUCO":  "HOME",
+        "ALDEIA":  "TCHENULORO"
+    },
+    {
+        "SUCO":  "LEURO",
+        "ALDEIA":  "LEURO"
+    },
+    {
+        "SUCO":  "LEURO",
+        "ALDEIA":  "LUTURULA"
+    },
+    {
+        "SUCO":  "LEURO",
+        "ALDEIA":  "SORO MOCO"
+    },
+    {
+        "SUCO":  "LEURO",
+        "ALDEIA":  "TCHARANO"
+    },
+    {
+        "SUCO":  "LORE 1",
+        "ALDEIA":  "HOROLATA"
+    },
+    {
+        "SUCO":  "LORE 1",
+        "ALDEIA":  "MALURO"
+    },
+    {
+        "SUCO":  "LORE 1",
+        "ALDEIA":  "OTCHO-TCHAU"
+    },
+    {
+        "SUCO":  "LORE 1",
+        "ALDEIA":  "TCHAI"
+    },
+    {
+        "SUCO":  "LORE 1",
+        "ALDEIA":  "TITILARI"
+    },
+    {
+        "SUCO":  "LORE 1",
+        "ALDEIA":  "VAILANA"
+    },
+    {
+        "SUCO":  "LORE 2",
+        "ALDEIA":  "HAITUPUCA"
+    },
+    {
+        "SUCO":  "LORE 2",
+        "ALDEIA":  "ILILAPA"
+    },
+    {
+        "SUCO":  "LORE 2",
+        "ALDEIA":  "NUHALATA"
+    },
+    {
+        "SUCO":  "MUAPITINE",
+        "ALDEIA":  "LOPULOHO"
+    },
+    {
+        "SUCO":  "MUAPITINE",
+        "ALDEIA":  "MALAHARA"
+    },
+    {
+        "SUCO":  "MUAPITINE",
+        "ALDEIA":  "MUAPITINE"
+    },
+    {
+        "SUCO":  "MUAPITINE",
+        "ALDEIA":  "PEHEFITO"
+    },
+    {
+        "SUCO":  "MUAPITINE",
+        "ALDEIA":  "VAILORO"
+    },
+    {
+        "SUCO":  "RAÇA",
+        "ALDEIA":  "MAULO\u0027O"
+    },
+    {
+        "SUCO":  "RAÇA",
+        "ALDEIA":  "RAÇA"
+    },
+    {
+        "SUCO":  "RAÇA",
+        "ALDEIA":  "TCHAILORO"
+    },
+    {
+        "SUCO":  "SOURO",
+        "ALDEIA":  "FOEMA\u0027A"
+    },
+    {
+        "SUCO":  "SOURO",
+        "ALDEIA":  "LOURO"
+    },
+    {
+        "SUCO":  "SOURO",
+        "ALDEIA":  "NAIRETE"
+    },
+    {
+        "SUCO":  "SOURO",
+        "ALDEIA":  "NANACURO"
+    },
+    {
+        "SUCO":  "SOURO",
+        "ALDEIA":  "OMOCANO"
+    },
+    {
+        "SUCO":  "SOURO",
+        "ALDEIA":  "SORU-LUA"
+    },
+    {
+        "SUCO":  "SOURO",
+        "ALDEIA":  "TCHAIVATCHA"
+    },
+    {
+        "SUCO":  "AFABUBU",
+        "ALDEIA":  "DALARI"
+    },
+    {
+        "SUCO":  "AFABUBU",
+        "ALDEIA":  "JEFALIU"
+    },
+    {
+        "SUCO":  "BARICAFA",
+        "ALDEIA":  "SARELARI"
+    },
+    {
+        "SUCO":  "BARICAFA",
+        "ALDEIA":  "USSUFASSU"
+    },
+    {
+        "SUCO":  "BARICAFA",
+        "ALDEIA":  "AFAIA"
+    },
+    {
+        "SUCO":  "COTAMUTU",
+        "ALDEIA":  "BUANOMAR"
+    },
+    {
+        "SUCO":  "COTAMUTU",
+        "ALDEIA":  "ETANISI"
+    },
+    {
+        "SUCO":  "COTAMUTU",
+        "ALDEIA":  "OUROMA"
+    },
+    {
+        "SUCO":  "LACAWA",
+        "ALDEIA":  "BORUGAE"
+    },
+    {
+        "SUCO":  "LACAWA",
+        "ALDEIA":  "BORUVALI"
+    },
+    {
+        "SUCO":  "LACAWA",
+        "ALDEIA":  "ONERABA"
+    },
+    {
+        "SUCO":  "LURO",
+        "ALDEIA":  "ABERE"
+    },
+    {
+        "SUCO":  "LURO",
+        "ALDEIA":  "ALAHIRA"
+    },
+    {
+        "SUCO":  "LURO",
+        "ALDEIA":  "AMAHIRA"
+    },
+    {
+        "SUCO":  "LURO",
+        "ALDEIA":  "HAILARINO"
+    },
+    {
+        "SUCO":  "LURO",
+        "ALDEIA":  "VATALARINO"
+    },
+    {
+        "SUCO":  "WAIROQUE",
+        "ALDEIA":  "AFANAMI"
+    },
+    {
+        "SUCO":  "WAIROQUE",
+        "ALDEIA":  "IUTO"
+    },
+    {
+        "SUCO":  "WAIROQUE",
+        "ALDEIA":  "LIARAFA"
+    },
+    {
+        "SUCO":  "WAIROQUE",
+        "ALDEIA":  "LUTURO"
+    },
+    {
+        "SUCO":  "WAIROQUE",
+        "ALDEIA":  "SOBA"
+    },
+    {
+        "SUCO":  "MEHARA",
+        "ALDEIA":  "LOIQUERO"
+    },
+    {
+        "SUCO":  "MEHARA",
+        "ALDEIA":  "PORLAMANO"
+    },
+    {
+        "SUCO":  "MEHARA",
+        "ALDEIA":  "POROS"
+    },
+    {
+        "SUCO":  "TUTUALA",
+        "ALDEIA":  "IORO"
+    },
+    {
+        "SUCO":  "TUTUALA",
+        "ALDEIA":  "PITILETI"
+    },
+    {
+        "SUCO":  "TUTUALA",
+        "ALDEIA":  "TCHAILORO"
+    },
+    {
+        "SUCO":  "TUTUALA",
+        "ALDEIA":  "VERO"
+    },
+    {
+        "SUCO":  "FAHILEBO",
+        "ALDEIA":  "FATUNESO"
+    },
+    {
+        "SUCO":  "FAHILEBO",
+        "ALDEIA":  "TUHILO CRAIC"
+    },
+    {
+        "SUCO":  "FAHILEBO",
+        "ALDEIA":  "TUHILO LETEN"
+    },
+    {
+        "SUCO":  "FATUMASI",
+        "ALDEIA":  "BAZARTETE"
+    },
+    {
+        "SUCO":  "FATUMASI",
+        "ALDEIA":  "DURUBASA"
+    },
+    {
+        "SUCO":  "FATUMASI",
+        "ALDEIA":  "LEGUMEA"
+    },
+    {
+        "SUCO":  "FATUMASI",
+        "ALDEIA":  "METIR"
+    },
+    {
+        "SUCO":  "LAUHATA",
+        "ALDEIA":  "CAIMEGULO"
+    },
+    {
+        "SUCO":  "LAUHATA",
+        "ALDEIA":  "CAMALEHOU"
+    },
+    {
+        "SUCO":  "LAUHATA",
+        "ALDEIA":  "PISSU CRAIC"
+    },
+    {
+        "SUCO":  "LAUHATA",
+        "ALDEIA":  "PISSU LETE"
+    },
+    {
+        "SUCO":  "LAUHATA",
+        "ALDEIA":  "RAUCASSA"
+    },
+    {
+        "SUCO":  "LEOREMA",
+        "ALDEIA":  "BAURA"
+    },
+    {
+        "SUCO":  "LEOREMA",
+        "ALDEIA":  "BUCUMERA"
+    },
+    {
+        "SUCO":  "LEOREMA",
+        "ALDEIA":  "CUTULAU"
+    },
+    {
+        "SUCO":  "LEOREMA",
+        "ALDEIA":  "ERGOA"
+    },
+    {
+        "SUCO":  "LEOREMA",
+        "ALDEIA":  "FATUNERO"
+    },
+    {
+        "SUCO":  "LEOREMA",
+        "ALDEIA":  "HATU-HOU"
+    },
+    {
+        "SUCO":  "LEOREMA",
+        "ALDEIA":  "MANU-LETE"
+    },
+    {
+        "SUCO":  "LEOREMA",
+        "ALDEIA":  "RAILULI"
+    },
+    {
+        "SUCO":  "LEOREMA",
+        "ALDEIA":  "UREMA"
+    },
+    {
+        "SUCO":  "LEOREMA",
+        "ALDEIA":  "URLULI"
+    },
+    {
+        "SUCO":  "MAUMETA",
+        "ALDEIA":  "CAIMEGOHOU"
+    },
+    {
+        "SUCO":  "MAUMETA",
+        "ALDEIA":  "DARMUDAPU"
+    },
+    {
+        "SUCO":  "MAUMETA",
+        "ALDEIA":  "MAUMETALAU"
+    },
+    {
+        "SUCO":  "MAUMETA",
+        "ALDEIA":  "NARTUTU"
+    },
+    {
+        "SUCO":  "METAGOU",
+        "ALDEIA":  "ASSORLEMA"
+    },
+    {
+        "SUCO":  "METAGOU",
+        "ALDEIA":  "CALEULEMA"
+    },
+    {
+        "SUCO":  "METAGOU",
+        "ALDEIA":  "METILULI"
+    },
+    {
+        "SUCO":  "MOTAULUN",
+        "ALDEIA":  "CLASSO"
+    },
+    {
+        "SUCO":  "MOTAULUN",
+        "ALDEIA":  "MAU-LUTO"
+    },
+    {
+        "SUCO":  "MOTAULUN",
+        "ALDEIA":  "MOTA ICUN"
+    },
+    {
+        "SUCO":  "TIBAR",
+        "ALDEIA":  "FATUNIA"
+    },
+    {
+        "SUCO":  "TIBAR",
+        "ALDEIA":  "LIBAULELO"
+    },
+    {
+        "SUCO":  "TIBAR",
+        "ALDEIA":  "MAU-SOI"
+    },
+    {
+        "SUCO":  "TIBAR",
+        "ALDEIA":  "TURLEU"
+    },
+    {
+        "SUCO":  "ULMERA",
+        "ALDEIA":  "ESSIRAT"
+    },
+    {
+        "SUCO":  "ULMERA",
+        "ALDEIA":  "FATUBESILOLO"
+    },
+    {
+        "SUCO":  "ULMERA",
+        "ALDEIA":  "MANE-MORI"
+    },
+    {
+        "SUCO":  "ULMERA",
+        "ALDEIA":  "MANE-MUNO"
+    },
+    {
+        "SUCO":  "ULMERA",
+        "ALDEIA":  "NAUNER"
+    },
+    {
+        "SUCO":  "ULMERA",
+        "ALDEIA":  "NERAN"
+    },
+    {
+        "SUCO":  "ULMERA",
+        "ALDEIA":  "TERLAU"
+    },
+    {
+        "SUCO":  "ULMERA",
+        "ALDEIA":  "TETSARI"
+    },
+    {
+        "SUCO":  "ULMERA",
+        "ALDEIA":  "ERMETA"
+    },
+    {
+        "SUCO":  "AÇUMANU",
+        "ALDEIA":  "CAICASAICO"
+    },
+    {
+        "SUCO":  "AÇUMANU",
+        "ALDEIA":  "HATUMATILU"
+    },
+    {
+        "SUCO":  "AÇUMANU",
+        "ALDEIA":  "QUIRILELO"
+    },
+    {
+        "SUCO":  "AÇUMANU",
+        "ALDEIA":  "SISCOELEMA"
+    },
+    {
+        "SUCO":  "DARULETE",
+        "ALDEIA":  "CAILELI"
+    },
+    {
+        "SUCO":  "DARULETE",
+        "ALDEIA":  "CARULEMA"
+    },
+    {
+        "SUCO":  "DARULETE",
+        "ALDEIA":  "LEBU-AE"
+    },
+    {
+        "SUCO":  "DARULETE",
+        "ALDEIA":  "MANUPATIA"
+    },
+    {
+        "SUCO":  "DATO",
+        "ALDEIA":  "CABUILIMO"
+    },
+    {
+        "SUCO":  "DATO",
+        "ALDEIA":  "CAMALEHOHORU"
+    },
+    {
+        "SUCO":  "DATO",
+        "ALDEIA":  "CAMALELARA"
+    },
+    {
+        "SUCO":  "DATO",
+        "ALDEIA":  "HECAR"
+    },
+    {
+        "SUCO":  "DATO",
+        "ALDEIA":  "LACLOLEMA"
+    },
+    {
+        "SUCO":  "DATO",
+        "ALDEIA":  "LEBUHEI"
+    },
+    {
+        "SUCO":  "DATO",
+        "ALDEIA":  "LEOPA LISA"
+    },
+    {
+        "SUCO":  "DATO",
+        "ALDEIA":  "PUQUELARA-ICO"
+    },
+    {
+        "SUCO":  "DATO",
+        "ALDEIA":  "QUIRILELO"
+    },
+    {
+        "SUCO":  "HATUQUESSI",
+        "ALDEIA":  "CAICOLETOHOHO"
+    },
+    {
+        "SUCO":  "HATUQUESSI",
+        "ALDEIA":  "CAIDICO"
+    },
+    {
+        "SUCO":  "HATUQUESSI",
+        "ALDEIA":  "HATARLEMA"
+    },
+    {
+        "SUCO":  "HATUQUESSI",
+        "ALDEIA":  "HATUQUESSILETE"
+    },
+    {
+        "SUCO":  "HATUQUESSI",
+        "ALDEIA":  "LEBUSALARA"
+    },
+    {
+        "SUCO":  "HATUQUESSI",
+        "ALDEIA":  "NUNUBRIHATI"
+    },
+    {
+        "SUCO":  "HATUQUESSI",
+        "ALDEIA":  "NUNUHOU"
+    },
+    {
+        "SUCO":  "HATUQUESSI",
+        "ALDEIA":  "TAUTALO"
+    },
+    {
+        "SUCO":  "LEOTALA",
+        "ALDEIA":  "CAIMEGOLULI"
+    },
+    {
+        "SUCO":  "LEOTALA",
+        "ALDEIA":  "HATUMASI"
+    },
+    {
+        "SUCO":  "LEOTALA",
+        "ALDEIA":  "LEPA"
+    },
+    {
+        "SUCO":  "LEOTALA",
+        "ALDEIA":  "MANATI"
+    },
+    {
+        "SUCO":  "LEOTALA",
+        "ALDEIA":  "TOLEMA"
+    },
+    {
+        "SUCO":  "LOIDAHAR",
+        "ALDEIA":  "COTALARA"
+    },
+    {
+        "SUCO":  "LOIDAHAR",
+        "ALDEIA":  "HATULULI"
+    },
+    {
+        "SUCO":  "LOIDAHAR",
+        "ALDEIA":  "MANUCOL-HATA"
+    },
+    {
+        "SUCO":  "LOIDAHAR",
+        "ALDEIA":  "SOATALA"
+    },
+    {
+        "SUCO":  "LUCULAI",
+        "ALDEIA":  "LEBUANA"
+    },
+    {
+        "SUCO":  "LUCULAI",
+        "ALDEIA":  "METAGOU"
+    },
+    {
+        "SUCO":  "LUCULAI",
+        "ALDEIA":  "NATARAE"
+    },
+    {
+        "SUCO":  "LUCULAI",
+        "ALDEIA":  "HUNEHEI"
+    },
+    {
+        "SUCO":  "GUGLEUR",
+        "ALDEIA":  "CAI-CASSA"
+    },
+    {
+        "SUCO":  "GUGLEUR",
+        "ALDEIA":  "DAIR ERITO"
+    },
+    {
+        "SUCO":  "GUGLEUR",
+        "ALDEIA":  "LAUTECAS"
+    },
+    {
+        "SUCO":  "GUGLEUR",
+        "ALDEIA":  "LAUVOU"
+    },
+    {
+        "SUCO":  "GUGLEUR",
+        "ALDEIA":  "LEBULUGOR"
+    },
+    {
+        "SUCO":  "GUGLEUR",
+        "ALDEIA":  "LISSA-LARA"
+    },
+    {
+        "SUCO":  "GUGLEUR",
+        "ALDEIA":  "PALISTLA"
+    },
+    {
+        "SUCO":  "GUGLEUR",
+        "ALDEIA":  "PUQUELETE"
+    },
+    {
+        "SUCO":  "GUGLEUR",
+        "ALDEIA":  "RAENABA"
+    },
+    {
+        "SUCO":  "GUGLEUR",
+        "ALDEIA":  "VATUMORI"
+    },
+    {
+        "SUCO":  "GUIÇO",
+        "ALDEIA":  "CAICASSAVOU"
+    },
+    {
+        "SUCO":  "GUIÇO",
+        "ALDEIA":  "IRLELO"
+    },
+    {
+        "SUCO":  "GUIÇO",
+        "ALDEIA":  "MAU-UNO"
+    },
+    {
+        "SUCO":  "GUIÇO",
+        "ALDEIA":  "PANDEVOU"
+    },
+    {
+        "SUCO":  "GUIÇO",
+        "ALDEIA":  "VATU-VEI"
+    },
+    {
+        "SUCO":  "LISSADILA",
+        "ALDEIA":  "BAUTALO"
+    },
+    {
+        "SUCO":  "LISSADILA",
+        "ALDEIA":  "CAI-CASSA"
+    },
+    {
+        "SUCO":  "LISSADILA",
+        "ALDEIA":  "DARULEMA"
+    },
+    {
+        "SUCO":  "LISSADILA",
+        "ALDEIA":  "GLAI"
+    },
+    {
+        "SUCO":  "LISSADILA",
+        "ALDEIA":  "LEBUHAE"
+    },
+    {
+        "SUCO":  "LISSADILA",
+        "ALDEIA":  "MANUQUIBIA"
+    },
+    {
+        "SUCO":  "LISSADILA",
+        "ALDEIA":  "NUNULISA"
+    },
+    {
+        "SUCO":  "MAUBARALISSA",
+        "ALDEIA":  "BAIQUENULAU"
+    },
+    {
+        "SUCO":  "MAUBARALISSA",
+        "ALDEIA":  "DARULEMA"
+    },
+    {
+        "SUCO":  "MAUBARALISSA",
+        "ALDEIA":  "LISSALARA"
+    },
+    {
+        "SUCO":  "MAUBARALISSA",
+        "ALDEIA":  "NUNULETE"
+    },
+    {
+        "SUCO":  "MAUBARALISSA",
+        "ALDEIA":  "VATUGUILI"
+    },
+    {
+        "SUCO":  "VATUBORO",
+        "ALDEIA":  "CAI-BAIR"
+    },
+    {
+        "SUCO":  "VATUBORO",
+        "ALDEIA":  "RAEGLELU"
+    },
+    {
+        "SUCO":  "VATUBORO",
+        "ALDEIA":  "SABULAU"
+    },
+    {
+        "SUCO":  "VATUBORO",
+        "ALDEIA":  "TATAMOLOBU"
+    },
+    {
+        "SUCO":  "VATUBORO",
+        "ALDEIA":  "VAUPU"
+    },
+    {
+        "SUCO":  "VATUVOU",
+        "ALDEIA":  "BOURAEVEI"
+    },
+    {
+        "SUCO":  "VATUVOU",
+        "ALDEIA":  "GARIANA"
+    },
+    {
+        "SUCO":  "VATUVOU",
+        "ALDEIA":  "LEBUCAILITI"
+    },
+    {
+        "SUCO":  "VATUVOU",
+        "ALDEIA":  "LISSA-ICO"
+    },
+    {
+        "SUCO":  "VATUVOU",
+        "ALDEIA":  "LISSALARA"
+    },
+    {
+        "SUCO":  "VATUVOU",
+        "ALDEIA":  "MANUQUIBIA"
+    },
+    {
+        "SUCO":  "VATUVOU",
+        "ALDEIA":  "MAU-UBU"
+    },
+    {
+        "SUCO":  "VATUVOU",
+        "ALDEIA":  "RAEME"
+    },
+    {
+        "SUCO":  "VATUVOU",
+        "ALDEIA":  "SAMANARU"
+    },
+    {
+        "SUCO":  "VATUVOU",
+        "ALDEIA":  "VATU-NAU"
+    },
+    {
+        "SUCO":  "VAVIQUINIA",
+        "ALDEIA":  "DARULARA"
+    },
+    {
+        "SUCO":  "VAVIQUINIA",
+        "ALDEIA":  "DELESUVATI"
+    },
+    {
+        "SUCO":  "VAVIQUINIA",
+        "ALDEIA":  "LEBUMETA"
+    },
+    {
+        "SUCO":  "VAVIQUINIA",
+        "ALDEIA":  "MORAE"
+    },
+    {
+        "SUCO":  "VAVIQUINIA",
+        "ALDEIA":  "NUNUANA"
+    },
+    {
+        "SUCO":  "VAVIQUINIA",
+        "ALDEIA":  "PAMETAPU"
+    },
+    {
+        "SUCO":  "VAVIQUINIA",
+        "ALDEIA":  "VILA"
+    },
+    {
+        "SUCO":  "FATUWAQUE",
+        "ALDEIA":  "CAMEDAR"
+    },
+    {
+        "SUCO":  "FATUWAQUE",
+        "ALDEIA":  "RANAC"
+    },
+    {
+        "SUCO":  "AUBEON",
+        "ALDEIA":  "BUBURLARAN"
+    },
+    {
+        "SUCO":  "BARIQUE",
+        "ALDEIA":  "CAUNUA"
+    },
+    {
+        "SUCO":  "BARIQUE",
+        "ALDEIA":  "WEUBANI"
+    },
+    {
+        "SUCO":  "MANEHAT",
+        "ALDEIA":  "DAMBUA HUN"
+    },
+    {
+        "SUCO":  "MANEHAT",
+        "ALDEIA":  "ISADAN"
+    },
+    {
+        "SUCO":  "MANEHAT",
+        "ALDEIA":  "NU-AHUC"
+    },
+    {
+        "SUCO":  "UMA BOCO",
+        "ALDEIA":  "FEHUC RIN"
+    },
+    {
+        "SUCO":  "UMA BOCO",
+        "ALDEIA":  "HALIBUR"
+    },
+    {
+        "SUCO":  "SIKONE-DILOLI",
+        "ALDEIA":  "OE-ONU"
+    },
+    {
+        "SUCO":  "SIKONE-DILOLI",
+        "ALDEIA":  "UE-KANDIA"
+    },
+    {
+        "SUCO":  "HOHORAI",
+        "ALDEIA":  "ANICOLAUN"
+    },
+    {
+        "SUCO":  "HOHORAI",
+        "ALDEIA":  "HATU ERMERA"
+    },
+    {
+        "SUCO":  "HOHORAI",
+        "ALDEIA":  "HATANAUN"
+    },
+    {
+        "SUCO":  "HOHORAI",
+        "ALDEIA":  "MIRI HUHUN"
+    },
+    {
+        "SUCO":  "LACUMESAC",
+        "ALDEIA":  "HATU CONAN"
+    },
+    {
+        "SUCO":  "LACUMESAC",
+        "ALDEIA":  "LABUBU"
+    },
+    {
+        "SUCO":  "LACUMESAC",
+        "ALDEIA":  "NACALEO"
+    },
+    {
+        "SUCO":  "LACUMESAC",
+        "ALDEIA":  "READODOC"
+    },
+    {
+        "SUCO":  "LACUMESAC",
+        "ALDEIA":  "TAHAGAMU"
+    },
+    {
+        "SUCO":  "LAICORE",
+        "ALDEIA":  "BAHADIC"
+    },
+    {
+        "SUCO":  "LAICORE",
+        "ALDEIA":  "LICORE"
+    },
+    {
+        "SUCO":  "LAICORE",
+        "ALDEIA":  "REA-HATU"
+    },
+    {
+        "SUCO":  "LAICORE",
+        "ALDEIA":  "HATU-RUIN"
+    },
+    {
+        "SUCO":  "UMA CADUAC",
+        "ALDEIA":  "CONDAR"
+    },
+    {
+        "SUCO":  "UMA CADUAC",
+        "ALDEIA":  "HAHI HOHO"
+    },
+    {
+        "SUCO":  "UMA CADUAC",
+        "ALDEIA":  "ILI-MANO"
+    },
+    {
+        "SUCO":  "UMA CADUAC",
+        "ALDEIA":  "REBUTIK GEONG"
+    },
+    {
+        "SUCO":  "UMA NARUC",
+        "ALDEIA":  "BUA"
+    },
+    {
+        "SUCO":  "UMA NARUC",
+        "ALDEIA":  "HAHI-LACOR"
+    },
+    {
+        "SUCO":  "UMA NARUC",
+        "ALDEIA":  "UMA NARUC"
+    },
+    {
+        "SUCO":  "UMA NARUC",
+        "ALDEIA":  "UMA SURAT"
+    },
+    {
+        "SUCO":  "BATARA",
+        "ALDEIA":  "ARE AIN"
+    },
+    {
+        "SUCO":  "BATARA",
+        "ALDEIA":  "BALULIN"
+    },
+    {
+        "SUCO":  "BATARA",
+        "ALDEIA":  "FATUHA"
+    },
+    {
+        "SUCO":  "BATARA",
+        "ALDEIA":  "WERULUN"
+    },
+    {
+        "SUCO":  "FATUMAQUEREC",
+        "ALDEIA":  "LARAMERA"
+    },
+    {
+        "SUCO":  "FATUMAQUEREC",
+        "ALDEIA":  "LISUATA"
+    },
+    {
+        "SUCO":  "FATUMAQUEREC",
+        "ALDEIA":  "SASAHI"
+    },
+    {
+        "SUCO":  "FUNAR",
+        "ALDEIA":  "BAMATAC"
+    },
+    {
+        "SUCO":  "FUNAR",
+        "ALDEIA":  "FAHI LIHUN"
+    },
+    {
+        "SUCO":  "FUNAR",
+        "ALDEIA":  "LAWADO"
+    },
+    {
+        "SUCO":  "FUNAR",
+        "ALDEIA":  "MAUCUCURIAN"
+    },
+    {
+        "SUCO":  "MANELIMA",
+        "ALDEIA":  "AMAN UN"
+    },
+    {
+        "SUCO":  "MANELIMA",
+        "ALDEIA":  "CALOHAN"
+    },
+    {
+        "SUCO":  "MANELIMA",
+        "ALDEIA":  "FUTUMANUC"
+    },
+    {
+        "SUCO":  "MANELIMA",
+        "ALDEIA":  "LACENO"
+    },
+    {
+        "SUCO":  "MANELIMA",
+        "ALDEIA":  "LAFULAU"
+    },
+    {
+        "SUCO":  "MANELIMA",
+        "ALDEIA":  "MANE-ATUN"
+    },
+    {
+        "SUCO":  "ORLALAN",
+        "ALDEIA":  "AIMAULIN"
+    },
+    {
+        "SUCO":  "ORLALAN",
+        "ALDEIA":  "DIRIC UN"
+    },
+    {
+        "SUCO":  "ORLALAN",
+        "ALDEIA":  "FATULAUN"
+    },
+    {
+        "SUCO":  "ORLALAN",
+        "ALDEIA":  "LE\u0027I"
+    },
+    {
+        "SUCO":  "ORLALAN",
+        "ALDEIA":  "NAULE\u0027EN"
+    },
+    {
+        "SUCO":  "ORLALAN",
+        "ALDEIA":  "ORLALAN"
+    },
+    {
+        "SUCO":  "ORLALAN",
+        "ALDEIA":  "PUALACA"
+    },
+    {
+        "SUCO":  "ORLALAN",
+        "ALDEIA":  "TORILALAN"
+    },
+    {
+        "SUCO":  "SANANAIN",
+        "ALDEIA":  "FATU-UC"
+    },
+    {
+        "SUCO":  "SANANAIN",
+        "ALDEIA":  "RUHETUN"
+    },
+    {
+        "SUCO":  "SANANAIN",
+        "ALDEIA":  "TANUSA"
+    },
+    {
+        "SUCO":  "SANANAIN",
+        "ALDEIA":  "WAIDAREC"
+    },
+    {
+        "SUCO":  "CAIRUI ",
+        "ALDEIA":  "BIA-BA\u0027E"
+    },
+    {
+        "SUCO":  "CAIRUI",
+        "ALDEIA":  "COROHOCO"
+    },
+    {
+        "SUCO":  "CAIRUI",
+        "ALDEIA":  "HATU-KARAU"
+    },
+    {
+        "SUCO":  "CAIRUI",
+        "ALDEIA":  "RAI-BU"
+    },
+    {
+        "SUCO":  "CAIRUI",
+        "ALDEIA":  "RAI-MEA"
+    },
+    {
+        "SUCO":  "CAIRUI ",
+        "ALDEIA":  "WAI-NUNU"
+    },
+    {
+        "SUCO":  "CAIRUI",
+        "ALDEIA":  "WATU-SILI"
+    },
+    {
+        "SUCO":  "HATURALAN",
+        "ALDEIA":  "RALAN"
+    },
+    {
+        "SUCO":  "HATURALAN",
+        "ALDEIA":  "UMA-IUC"
+    },
+    {
+        "SUCO":  "HATURALAN",
+        "ALDEIA":  "WEBORO"
+    },
+    {
+        "SUCO":  "LIFAU",
+        "ALDEIA":  "LENAO"
+    },
+    {
+        "SUCO":  "LIFAU",
+        "ALDEIA":  "UMA-CLALAN"
+    },
+    {
+        "SUCO":  "LIFAU",
+        "ALDEIA":  "UMA-RENTAU"
+    },
+    {
+        "SUCO":  "AILILI",
+        "ALDEIA":  "BELEBATO"
+    },
+    {
+        "SUCO":  "AILILI",
+        "ALDEIA":  "IUN"
+    },
+    {
+        "SUCO":  "AITEAS",
+        "ALDEIA":  "ATHOC"
+    },
+    {
+        "SUCO":  "AITEAS",
+        "ALDEIA":  "CAUNUA"
+    },
+    {
+        "SUCO":  "AITEAS",
+        "ALDEIA":  "RANAC"
+    },
+    {
+        "SUCO":  "AITEAS",
+        "ALDEIA":  "TUQUETE"
+    },
+    {
+        "SUCO":  "AITEAS",
+        "ALDEIA":  "WEUBANI"
+    },
+    {
+        "SUCO":  "ILIHEU",
+        "ALDEIA":  "I-UN"
+    },
+    {
+        "SUCO":  "ILIHEU",
+        "ALDEIA":  "ILI-HULI"
+    },
+    {
+        "SUCO":  "MA\u0027ABAT",
+        "ALDEIA":  "MA\u0027ABAT"
+    },
+    {
+        "SUCO":  "MA\u0027ABAT",
+        "ALDEIA":  "SORAHA"
+    },
+    {
+        "SUCO":  "SAU",
+        "ALDEIA":  "OBRATO"
+    },
+    {
+        "SUCO":  "SAU",
+        "ALDEIA":  "SAU"
+    },
+    {
+        "SUCO":  "FATUMAQUEREC",
+        "ALDEIA":  "LESUATA"
+    },
+    {
+        "SUCO":  "FATUMAQUEREC",
+        "ALDEIA":  "SASAHI"
+    },
+    {
+        "SUCO":  "LEO-HAT",
+        "ALDEIA":  "LEO-HAT"
+    },
+    {
+        "SUCO":  "LEO-HAT",
+        "ALDEIA":  "MALUS HUN"
+    },
+    {
+        "SUCO":  "MANLALA",
+        "ALDEIA":  "DAULOROC"
+    },
+    {
+        "SUCO":  "MANLALA",
+        "ALDEIA":  "MANLALA"
+    },
+    {
+        "SUCO":  "MAUN-FAHE",
+        "ALDEIA":  "MAUN-FAHE"
+    },
+    {
+        "SUCO":  "MAUN-FAHE",
+        "ALDEIA":  "TERAS"
+    },
+    {
+        "SUCO":  "SAMORO",
+        "ALDEIA":  "UMA QUEREC LETEN"
+    },
+    {
+        "SUCO":  "SAMORO",
+        "ALDEIA":  "UMA QUEREC LOR"
+    },
+    {
+        "SUCO":  "AITUHA",
+        "ALDEIA":  "LEO DATO"
+    },
+    {
+        "SUCO":  "AITUHA",
+        "ALDEIA":  "RAI KESA"
+    },
+    {
+        "SUCO":  "DOTIK",
+        "ALDEIA":  "LACALUAN"
+    },
+    {
+        "SUCO":  "DOTIK",
+        "ALDEIA":  "SARIN"
+    },
+    {
+        "SUCO":  "DOTIK",
+        "ALDEIA":  "WEBEREC"
+    },
+    {
+        "SUCO":  "MAHAQUIDAN",
+        "ALDEIA":  "BEREMANEK"
+    },
+    {
+        "SUCO":  "MAHAQUIDAN",
+        "ALDEIA":  "DEBUWAIN"
+    },
+    {
+        "SUCO":  "MAHAQUIDAN",
+        "ALDEIA":  "KNUA ALAS"
+    },
+    {
+        "SUCO":  "MAHAQUIDAN",
+        "ALDEIA":  "TAHU BEIN"
+    },
+    {
+        "SUCO":  "MAHAQUIDAN",
+        "ALDEIA":  "UMA MEAN"
+    },
+    {
+        "SUCO":  "AUBEON",
+        "ALDEIA":  "WECADI"
+    },
+    {
+        "SUCO":  "TAITUDAC",
+        "ALDEIA":  "AILORA"
+    },
+    {
+        "SUCO":  "TAITUDAC",
+        "ALDEIA":  "KAKEUK LALETEK"
+    },
+    {
+        "SUCO":  "TAITUDAC",
+        "ALDEIA":  "LURIN"
+    },
+    {
+        "SUCO":  "TAITUDAC",
+        "ALDEIA":  "MAHAKLUSIN"
+    },
+    {
+        "SUCO":  "TAITUDAC",
+        "ALDEIA":  "MANUS"
+    },
+    {
+        "SUCO":  "UMA BERLOIC",
+        "ALDEIA":  "BARIA LARAN"
+    },
+    {
+        "SUCO":  "UMA BERLOIC",
+        "ALDEIA":  "COLOCAU"
+    },
+    {
+        "SUCO":  "UMA BERLOIC",
+        "ALDEIA":  "CULUHUN"
+    },
+    {
+        "SUCO":  "UMA BERLOIC",
+        "ALDEIA":  "UMA FERIC"
+    },
+    {
+        "SUCO":  "AITUHA",
+        "ALDEIA":  "LEO DATO"
+    },
+    {
+        "SUCO":  "AITUHA",
+        "ALDEIA":  "RAI KESA"
+    },
+    {
+        "SUCO":  "DOTIK",
+        "ALDEIA":  "LACALUAN"
+    },
+    {
+        "SUCO":  "DOTIK",
+        "ALDEIA":  "SARIN"
+    },
+    {
+        "SUCO":  "DOTIK",
+        "ALDEIA":  "WEBEREC"
+    },
+    {
+        "SUCO":  "MAHAQUIDAN",
+        "ALDEIA":  "BEREMANEK"
+    },
+    {
+        "SUCO":  "MAHAQUIDAN",
+        "ALDEIA":  "DEBUWAIN"
+    },
+    {
+        "SUCO":  "MAHAQUIDAN",
+        "ALDEIA":  "KNUA ALAS"
+    },
+    {
+        "SUCO":  "MAHAQUIDAN",
+        "ALDEIA":  "TAHU BEIN"
+    },
+    {
+        "SUCO":  "MAHAQUIDAN",
+        "ALDEIA":  "UMA MEAN"
+    },
+    {
+        "SUCO":  "TAITUDAC",
+        "ALDEIA":  "AILORA"
+    },
+    {
+        "SUCO":  "TAITUDAC",
+        "ALDEIA":  "KAKEUK LALETEK"
+    },
+    {
+        "SUCO":  "TAITUDAC",
+        "ALDEIA":  "LURIN"
+    },
+    {
+        "SUCO":  "TAITUDAC",
+        "ALDEIA":  "MAHAKLUSIN"
+    },
+    {
+        "SUCO":  "TAITUDAC",
+        "ALDEIA":  "MANUS"
+    },
+    {
+        "SUCO":  "UMA BERLOIC",
+        "ALDEIA":  "BARIA LARAN"
+    },
+    {
+        "SUCO":  "UMA BERLOIC",
+        "ALDEIA":  "COLOCAU"
+    },
+    {
+        "SUCO":  "UMA BERLOIC",
+        "ALDEIA":  "CULUHUN"
+    },
+    {
+        "SUCO":  "UMA BERLOIC",
+        "ALDEIA":  "UMA FERIC"
+    },
+    {
+        "SUCO":  "BUBUSSUSO",
+        "ALDEIA":  "AITUHA"
+    },
+    {
+        "SUCO":  "BUBUSSUSO",
+        "ALDEIA":  "BUBULORA"
+    },
+    {
+        "SUCO":  "BUBUSSUSO",
+        "ALDEIA":  "BUBUSSUSO"
+    },
+    {
+        "SUCO":  "BUBUSSUSO",
+        "ALDEIA":  "LIHU LAU"
+    },
+    {
+        "SUCO":  "BUBUSSUSO",
+        "ALDEIA":  "ORLORA"
+    },
+    {
+        "SUCO":  "CAICASSA",
+        "ALDEIA":  "AILALEC"
+    },
+    {
+        "SUCO":  "CAICASSA",
+        "ALDEIA":  "BUBUR LALETEC"
+    },
+    {
+        "SUCO":  "CAICASSA",
+        "ALDEIA":  "CAICASSA"
+    },
+    {
+        "SUCO":  "CAICASSA",
+        "ALDEIA":  "SUCAER OAN"
+    },
+    {
+        "SUCO":  "CLACUC",
+        "ALDEIA":  "MANE HAT"
+    },
+    {
+        "SUCO":  "CLACUC",
+        "ALDEIA":  "NALOLO"
+    },
+    {
+        "SUCO":  "CLACUC",
+        "ALDEIA":  "SALUQUIM"
+    },
+    {
+        "SUCO":  "CLACUC",
+        "ALDEIA":  "TIRO"
+    },
+    {
+        "SUCO":  "CLACUC",
+        "ALDEIA":  "WEBICAS"
+    },
+    {
+        "SUCO":  "FAHINEHAN",
+        "ALDEIA":  "AINESSI"
+    },
+    {
+        "SUCO":  "FAHINEHAN",
+        "ALDEIA":  "DARAMATA"
+    },
+    {
+        "SUCO":  "FAHINEHAN",
+        "ALDEIA":  "DAURATA"
+    },
+    {
+        "SUCO":  "FAHINEHAN",
+        "ALDEIA":  "RIAMORI"
+    },
+    {
+        "SUCO":  "FATUKAHI",
+        "ALDEIA":  "CLEDIC"
+    },
+    {
+        "SUCO":  "FATUKAHI",
+        "ALDEIA":  "FATUBESSI"
+    },
+    {
+        "SUCO":  "FATUKAHI",
+        "ALDEIA":  "FATUBOE"
+    },
+    {
+        "SUCO":  "FATUKAHI",
+        "ALDEIA":  "FATUMUTIN"
+    },
+    {
+        "SUCO":  "FATUKAHI",
+        "ALDEIA":  "FUQUIRAN"
+    },
+    {
+        "SUCO":  "HOLARUA",
+        "ALDEIA":  "DEUNAI"
+    },
+    {
+        "SUCO":  "HOLARUA",
+        "ALDEIA":  "FAHILUHAN"
+    },
+    {
+        "SUCO":  "HOLARUA",
+        "ALDEIA":  "FALITEHU"
+    },
+    {
+        "SUCO":  "HOLARUA",
+        "ALDEIA":  "FATUCO"
+    },
+    {
+        "SUCO":  "HOLARUA",
+        "ALDEIA":  "HATU-RAE"
+    },
+    {
+        "SUCO":  "HOLARUA",
+        "ALDEIA":  "OREMA"
+    },
+    {
+        "SUCO":  "HOLARUA",
+        "ALDEIA":  "RUSSO"
+    },
+    {
+        "SUCO":  "HOLARUA",
+        "ALDEIA":  "TIRILOLO"
+    },
+    {
+        "SUCO":  "HOLARUA",
+        "ALDEIA":  "URU FU"
+    },
+    {
+        "SUCO":  "HOLARUA",
+        "ALDEIA":  "ANILUMO"
+    },
+    {
+        "SUCO":  "HOLARUA",
+        "ALDEIA":  "BLARO"
+    },
+    {
+        "SUCO":  "HOLARUA",
+        "ALDEIA":  "CARBULAU"
+    },
+    {
+        "SUCO":  "HOLARUA",
+        "ALDEIA":  "DATINA"
+    },
+    {
+        "SUCO":  "LETEFOHO",
+        "ALDEIA":  "AILULI"
+    },
+    {
+        "SUCO":  "LETEFOHO",
+        "ALDEIA":  "COTALALA"
+    },
+    {
+        "SUCO":  "LETEFOHO",
+        "ALDEIA":  "LADIQUI"
+    },
+    {
+        "SUCO":  "LETEFOHO",
+        "ALDEIA":  "MANICO"
+    },
+    {
+        "SUCO":  "LETEFOHO",
+        "ALDEIA":  "RAI-UBO"
+    },
+    {
+        "SUCO":  "LETEFOHO",
+        "ALDEIA":  "RIA-LAU"
+    },
+    {
+        "SUCO":  "LETEFOHO",
+        "ALDEIA":  "TOMONAMO"
+    },
+    {
+        "SUCO":  "ROTUTO",
+        "ALDEIA":  "BERE-TENI"
+    },
+    {
+        "SUCO":  "ROTUTO",
+        "ALDEIA":  "FOE-HEI"
+    },
+    {
+        "SUCO":  "ROTUTO",
+        "ALDEIA":  "HATU-HEI"
+    },
+    {
+        "SUCO":  "ROTUTO",
+        "ALDEIA":  "LEO-FAT"
+    },
+    {
+        "SUCO":  "ROTUTO",
+        "ALDEIA":  "SABOU"
+    },
+    {
+        "SUCO":  "TUTULURO",
+        "ALDEIA":  "AILAU"
+    },
+    {
+        "SUCO":  "TUTULURO",
+        "ALDEIA":  "BATAS"
+    },
+    {
+        "SUCO":  "TUTULURO",
+        "ALDEIA":  "BUBOLAU"
+    },
+    {
+        "SUCO":  "TUTULURO",
+        "ALDEIA":  "DALUN"
+    },
+    {
+        "SUCO":  "TUTULURO",
+        "ALDEIA":  "HASTETUC"
+    },
+    {
+        "SUCO":  "TUTULURO",
+        "ALDEIA":  "ROIN"
+    },
+    {
+        "SUCO":  "TUTULURO",
+        "ALDEIA":  "SOSEMERA"
+    },
+    {
+        "SUCO":  "AITEMUA",
+        "ALDEIA":  "FURAK LAU"
+    },
+    {
+        "SUCO":  "AITEMUA",
+        "ALDEIA":  "LACLO"
+    },
+    {
+        "SUCO":  "BEREMANA",
+        "ALDEIA":  "BEREMANA"
+    },
+    {
+        "SUCO":  "BEREMANA",
+        "ALDEIA":  "DALUBO"
+    },
+    {
+        "SUCO":  "BEREMANA",
+        "ALDEIA":  "FAHILEBO"
+    },
+    {
+        "SUCO":  "CAIMAUC",
+        "ALDEIA":  "BUSSACOA"
+    },
+    {
+        "SUCO":  "CAIMAUC",
+        "ALDEIA":  "FOHUA"
+    },
+    {
+        "SUCO":  "CAIMAUC",
+        "ALDEIA":  "LEMANO"
+    },
+    {
+        "SUCO":  "CAIMAUC",
+        "ALDEIA":  "RAILETE"
+    },
+    {
+        "SUCO":  "CAIMAUC",
+        "ALDEIA":  "RISSO"
+    },
+    {
+        "SUCO":  "FATUCALO",
+        "ALDEIA":  "DARUFU"
+    },
+    {
+        "SUCO":  "FATUCALO",
+        "ALDEIA":  "ERMORI"
+    },
+    {
+        "SUCO":  "FOHOLAU",
+        "ALDEIA":  "LEUBUTI"
+    },
+    {
+        "SUCO":  "FOHOLAU",
+        "ALDEIA":  "LUTARMATA"
+    },
+    {
+        "SUCO":  "FOHOLAU",
+        "ALDEIA":  "TARABULA"
+    },
+    {
+        "SUCO":  "LESSUATA",
+        "ALDEIA":  "AILULIMAU"
+    },
+    {
+        "SUCO":  "LESSUATA",
+        "ALDEIA":  "BITIBO"
+    },
+    {
+        "SUCO":  "LESSUATA",
+        "ALDEIA":  "LEBUCOA"
+    },
+    {
+        "SUCO":  "LESSUATA",
+        "ALDEIA":  "NAMOLULI"
+    },
+    {
+        "SUCO":  "LIURAI",
+        "ALDEIA":  "BILIMANO"
+    },
+    {
+        "SUCO":  "LIURAI",
+        "ALDEIA":  "FANOLELO"
+    },
+    {
+        "SUCO":  "LIURAI",
+        "ALDEIA":  "FOHONARU"
+    },
+    {
+        "SUCO":  "LIURAI",
+        "ALDEIA":  "MARKOLULI"
+    },
+    {
+        "SUCO":  "LIURAI",
+        "ALDEIA":  "TITILAWAI"
+    },
+    {
+        "SUCO":  "LIURAI",
+        "ALDEIA":  "TURISCAI LAU"
+    },
+    {
+        "SUCO":  "MANUMERA",
+        "ALDEIA":  "ASSUMATA"
+    },
+    {
+        "SUCO":  "MANUMERA",
+        "ALDEIA":  "COTALAULARA"
+    },
+    {
+        "SUCO":  "MANUMERA",
+        "ALDEIA":  "FATUREDALAU"
+    },
+    {
+        "SUCO":  "MANUMERA",
+        "ALDEIA":  "TOILERO"
+    },
+    {
+        "SUCO":  "MATOREC",
+        "ALDEIA":  "FATU HEI"
+    },
+    {
+        "SUCO":  "MATOREC",
+        "ALDEIA":  "FOHO TU"
+    },
+    {
+        "SUCO":  "MATOREC",
+        "ALDEIA":  "ORLULI"
+    },
+    {
+        "SUCO":  "MATOREC",
+        "ALDEIA":  "RIMORI"
+    },
+    {
+        "SUCO":  "MINDELO",
+        "ALDEIA":  "AIDILA"
+    },
+    {
+        "SUCO":  "MINDELO",
+        "ALDEIA":  "BINANI"
+    },
+    {
+        "SUCO":  "MINDELO",
+        "ALDEIA":  "MAUBISSI"
+    },
+    {
+        "SUCO":  "MINDELO",
+        "ALDEIA":  "ORCENACO"
+    },
+    {
+        "SUCO":  "ORANA",
+        "ALDEIA":  "FATULELO"
+    },
+    {
+        "SUCO":  "ORANA",
+        "ALDEIA":  "ORANA"
+    },
+    {
+        "SUCO":  "ORANA",
+        "ALDEIA":  "TEBERAI"
+    },
+    {
+        "SUCO":  "BANAFI",
+        "ALDEIA":  "CUANOBE"
+    },
+    {
+        "SUCO":  "BANAFI",
+        "ALDEIA":  "HAUTEFO"
+    },
+    {
+        "SUCO":  "BANAFI",
+        "ALDEIA":  "NEFOMETAN"
+    },
+    {
+        "SUCO":  "BENEUFE",
+        "ALDEIA":  "CITRANA"
+    },
+    {
+        "SUCO":  "BENEUFE",
+        "ALDEIA":  "LAMASI"
+    },
+    {
+        "SUCO":  "BENEUFE",
+        "ALDEIA":  "MANAN"
+    },
+    {
+        "SUCO":  "LELAUFE",
+        "ALDEIA":  "BEBO"
+    },
+    {
+        "SUCO":  "LELAUFE",
+        "ALDEIA":  "CUATENES"
+    },
+    {
+        "SUCO":  "LELAUFE",
+        "ALDEIA":  "HAOUFE"
+    },
+    {
+        "SUCO":  "LELAUFE",
+        "ALDEIA":  "MAHATA"
+    },
+    {
+        "SUCO":  "SUNIUFE",
+        "ALDEIA":  "CABANA"
+    },
+    {
+        "SUCO":  "SUNIUFE",
+        "ALDEIA":  "FUABANO"
+    },
+    {
+        "SUCO":  "SUNIUFE",
+        "ALDEIA":  "OELNANOE"
+    },
+    {
+        "SUCO":  "USITACO",
+        "ALDEIA":  "CUANTUA"
+    },
+    {
+        "SUCO":  "USITACO",
+        "ALDEIA":  "FATUNABABO"
+    },
+    {
+        "SUCO":  "USITACO",
+        "ALDEIA":  "NITIBE"
+    },
+    {
+        "SUCO":  "USITACO",
+        "ALDEIA":  "OAMNA"
+    },
+    {
+        "SUCO":  "BOBOMETO",
+        "ALDEIA":  "HOINENO"
+    },
+    {
+        "SUCO":  "BOBOMETO",
+        "ALDEIA":  "NIANAPU"
+    },
+    {
+        "SUCO":  "BOBOMETO",
+        "ALDEIA":  "NONQUICAN"
+    },
+    {
+        "SUCO":  "BOBOMETO",
+        "ALDEIA":  "OEBAHA"
+    },
+    {
+        "SUCO":  "BOBOMETO",
+        "ALDEIA":  "OENOAH"
+    },
+    {
+        "SUCO":  "BOBOMETO",
+        "ALDEIA":  "QUIUBISELO"
+    },
+    {
+        "SUCO":  "BOBOMETO",
+        "ALDEIA":  "SABEN"
+    },
+    {
+        "SUCO":  "BOBOMETO",
+        "ALDEIA":  "TUMIN"
+    },
+    {
+        "SUCO":  "BOBOMETO",
+        "ALDEIA":  "USAPICOLEN"
+    },
+    {
+        "SUCO":  "USITAQUENO",
+        "ALDEIA":  "NIBIN"
+    },
+    {
+        "SUCO":  "USITASAE",
+        "ALDEIA":  "BUQUI"
+    },
+    {
+        "SUCO":  "USITASAE",
+        "ALDEIA":  "PUNE"
+    },
+    {
+        "SUCO":  "USITASAE",
+        "ALDEIA":  "SIFIN"
+    },
+    {
+        "SUCO":  "BOBOCASSE",
+        "ALDEIA":  "BIHALA"
+    },
+    {
+        "SUCO":  "BOBOCASSE",
+        "ALDEIA":  "FATUBIJAE"
+    },
+    {
+        "SUCO":  "COSTA",
+        "ALDEIA":  "LACUFOAN"
+    },
+    {
+        "SUCO":  "COSTA",
+        "ALDEIA":  "MAHATA"
+    },
+    {
+        "SUCO":  "COSTA",
+        "ALDEIA":  "OESONO"
+    },
+    {
+        "SUCO":  "COSTA",
+        "ALDEIA":  "OETPO"
+    },
+    {
+        "SUCO":  "COSTA",
+        "ALDEIA":  "SANANE"
+    },
+    {
+        "SUCO":  "CUNHA",
+        "ALDEIA":  "MAUNABEN"
+    },
+    {
+        "SUCO":  "CUNHA",
+        "ALDEIA":  "NOAFAFO"
+    },
+    {
+        "SUCO":  "CUNHA",
+        "ALDEIA":  "NOAPAI"
+    },
+    {
+        "SUCO":  "CUNHA",
+        "ALDEIA":  "NOENINEN"
+    },
+    {
+        "SUCO":  "CUNHA",
+        "ALDEIA":  "UMENOAH"
+    },
+    {
+        "SUCO":  "LALISUC",
+        "ALDEIA":  "BANOCO"
+    },
+    {
+        "SUCO":  "LALISUC",
+        "ALDEIA":  "MANUINPENA"
+    },
+    {
+        "SUCO":  "LALISUC",
+        "ALDEIA":  "PADIAE"
+    },
+    {
+        "SUCO":  "LALISUC",
+        "ALDEIA":  "USAPIBELA"
+    },
+    {
+        "SUCO":  "LIFAU",
+        "ALDEIA":  "NEFOBAI"
+    },
+    {
+        "SUCO":  "LIFAU",
+        "ALDEIA":  "OEMOLO"
+    },
+    {
+        "SUCO":  "LIFAU",
+        "ALDEIA":  "TULAICA"
+    },
+    {
+        "SUCO":  "NAIMECO",
+        "ALDEIA":  "BAQUI"
+    },
+    {
+        "SUCO":  "NAIMECO",
+        "ALDEIA":  "BONEMESE"
+    },
+    {
+        "SUCO":  "NAIMECO",
+        "ALDEIA":  "NOQUE"
+    },
+    {
+        "SUCO":  "NAIMECO",
+        "ALDEIA":  "TEINAE"
+    },
+    {
+        "SUCO":  "NIPANE",
+        "ALDEIA":  "BAUSIU"
+    },
+    {
+        "SUCO":  "NIPANE",
+        "ALDEIA":  "SACATO"
+    },
+    {
+        "SUCO":  "TAIBOCO",
+        "ALDEIA":  "HAUBONI"
+    },
+    {
+        "SUCO":  "TAIBOCO",
+        "ALDEIA":  "MAQUELAB"
+    },
+    {
+        "SUCO":  "TAIBOCO",
+        "ALDEIA":  "NEMUN"
+    },
+    {
+        "SUCO":  "TAIBOCO",
+        "ALDEIA":  "ULAS"
+    },
+    {
+        "SUCO":  "ABANI",
+        "ALDEIA":  "HAEMNANU"
+    },
+    {
+        "SUCO":  "ABANI",
+        "ALDEIA":  "NAETUNA"
+    },
+    {
+        "SUCO":  "ABANI",
+        "ALDEIA":  "PASSABE"
+    },
+    {
+        "SUCO":  "MALELAT",
+        "ALDEIA":  "MALELAT"
+    },
+    {
+        "SUCO":  "AHIC",
+        "ALDEIA":  "AI LO OC"
+    },
+    {
+        "SUCO":  "AHIC",
+        "ALDEIA":  "CAI UA"
+    },
+    {
+        "SUCO":  "AHIC",
+        "ALDEIA":  "CRAREC BOCU"
+    },
+    {
+        "SUCO":  "AHIC",
+        "ALDEIA":  "HALI MEAN"
+    },
+    {
+        "SUCO":  "AHIC",
+        "ALDEIA":  "HALI OAN"
+    },
+    {
+        "SUCO":  "DILOR",
+        "ALDEIA":  "ACADIRU HUN"
+    },
+    {
+        "SUCO":  "DILOR",
+        "ALDEIA":  "AIDAC LARAN"
+    },
+    {
+        "SUCO":  "DILOR",
+        "ALDEIA":  "BORUC"
+    },
+    {
+        "SUCO":  "DILOR",
+        "ALDEIA":  "RADE UMAN"
+    },
+    {
+        "SUCO":  "DILOR",
+        "ALDEIA":  "TULA OLI"
+    },
+    {
+        "SUCO":  "LALINE",
+        "ALDEIA":  "AIMETA HUN"
+    },
+    {
+        "SUCO":  "LALINE",
+        "ALDEIA":  "FATU CADO"
+    },
+    {
+        "SUCO":  "LALINE",
+        "ALDEIA":  "MAU AMA"
+    },
+    {
+        "SUCO":  "LALINE",
+        "ALDEIA":  "MICRADEC"
+    },
+    {
+        "SUCO":  "LALINE",
+        "ALDEIA":  "SANTO ANTONIO"
+    },
+    {
+        "SUCO":  "UMA TOLU",
+        "ALDEIA":  "AI SUCU NUC"
+    },
+    {
+        "SUCO":  "UMA TOLU",
+        "ALDEIA":  "CRAREC MARUC"
+    },
+    {
+        "SUCO":  "UMA TOLU",
+        "ALDEIA":  "DATA METAN"
+    },
+    {
+        "SUCO":  "UMA TOLU",
+        "ALDEIA":  "FAHI LAIN"
+    },
+    {
+        "SUCO":  "UMA TOLU",
+        "ALDEIA":  "TALI OAN"
+    },
+    {
+        "SUCO":  "BUILALE",
+        "ALDEIA":  "BETE CAI ANA"
+    },
+    {
+        "SUCO":  "BUILALE",
+        "ALDEIA":  "CAI LETI ANA"
+    },
+    {
+        "SUCO":  "BUILALE",
+        "ALDEIA":  "CAI TARA HU"
+    },
+    {
+        "SUCO":  "BUILALE",
+        "ALDEIA":  "HENI UTA"
+    },
+    {
+        "SUCO":  "BUILALE",
+        "ALDEIA":  "LIARO"
+    },
+    {
+        "SUCO":  "BUILO",
+        "ALDEIA":  "BUARECA"
+    },
+    {
+        "SUCO":  "BUILO",
+        "ALDEIA":  "BUILO"
+    },
+    {
+        "SUCO":  "BUILO",
+        "ALDEIA":  "DERULO"
+    },
+    {
+        "SUCO":  "BUILO",
+        "ALDEIA":  "LUTUGUIA"
+    },
+    {
+        "SUCO":  "LIARUCA",
+        "ALDEIA":  "BAHA-NEO"
+    },
+    {
+        "SUCO":  "LIARUCA",
+        "ALDEIA":  "CAI-UA"
+    },
+    {
+        "SUCO":  "LIARUCA",
+        "ALDEIA":  "LIACUDA"
+    },
+    {
+        "SUCO":  "LIARUCA",
+        "ALDEIA":  "LIARUCA"
+    },
+    {
+        "SUCO":  "LIARUCA",
+        "ALDEIA":  "SELELE"
+    },
+    {
+        "SUCO":  "LOI-HUNO",
+        "ALDEIA":  "CAI LATU LALE"
+    },
+    {
+        "SUCO":  "LOI-HUNO",
+        "ALDEIA":  "LIA UAI OLI"
+    },
+    {
+        "SUCO":  "LOI-HUNO",
+        "ALDEIA":  "SAMALIU"
+    },
+    {
+        "SUCO":  "LOI-HUNO",
+        "ALDEIA":  "WAI-HEDA"
+    },
+    {
+        "SUCO":  "LOI-HUNO",
+        "ALDEIA":  "WALA WAU"
+    },
+    {
+        "SUCO":  "NAHARECA",
+        "ALDEIA":  "DARENAU"
+    },
+    {
+        "SUCO":  "NAHARECA",
+        "ALDEIA":  "MACABU U"
+    },
+    {
+        "SUCO":  "NAHARECA",
+        "ALDEIA":  "MAURATE"
+    },
+    {
+        "SUCO":  "NAHARECA",
+        "ALDEIA":  "RAILA A"
+    },
+    {
+        "SUCO":  "NAHARECA",
+        "ALDEIA":  "SAMAROGO"
+    },
+    {
+        "SUCO":  "OSSORUA",
+        "ALDEIA":  "BACA-ISI"
+    },
+    {
+        "SUCO":  "OSSORUA",
+        "ALDEIA":  "BELAS"
+    },
+    {
+        "SUCO":  "OSSORUA",
+        "ALDEIA":  "BORALA"
+    },
+    {
+        "SUCO":  "OSSORUA",
+        "ALDEIA":  "CAI UAI HOO"
+    },
+    {
+        "SUCO":  "OSSORUA",
+        "ALDEIA":  "LIAMIDA"
+    },
+    {
+        "SUCO":  "OSSORUA",
+        "ALDEIA":  "LUGABUTI"
+    },
+    {
+        "SUCO":  "OSSORUA",
+        "ALDEIA":  "UAIRIO"
+    },
+    {
+        "SUCO":  "OSSORUA",
+        "ALDEIA":  "UMA ANA ICO"
+    },
+    {
+        "SUCO":  "UABUBO",
+        "ALDEIA":  "BUANURAC"
+    },
+    {
+        "SUCO":  "UABUBO",
+        "ALDEIA":  "DAUBOROBAHA"
+    },
+    {
+        "SUCO":  "UABUBO",
+        "ALDEIA":  "LARITAME"
+    },
+    {
+        "SUCO":  "UABUBO",
+        "ALDEIA":  "LEQUE-BUTI"
+    },
+    {
+        "SUCO":  "UABUBO",
+        "ALDEIA":  "OSSOGORI"
+    },
+    {
+        "SUCO":  "UABUBO",
+        "ALDEIA":  "WAI-LIA"
+    },
+    {
+        "SUCO":  "UAGUIA",
+        "ALDEIA":  "DASARAI"
+    },
+    {
+        "SUCO":  "UAGUIA",
+        "ALDEIA":  "DOLIBUTI"
+    },
+    {
+        "SUCO":  "UAGUIA",
+        "ALDEIA":  "LUHABERE"
+    },
+    {
+        "SUCO":  "UAGUIA",
+        "ALDEIA":  "MANULARI"
+    },
+    {
+        "SUCO":  "UAGUIA",
+        "ALDEIA":  "UAITUTUMATA"
+    },
+    {
+        "SUCO":  "UAGUIA",
+        "ALDEIA":  "UATUMANUTUCO"
+    },
+    {
+        "SUCO":  "UAIBOBO",
+        "ALDEIA":  "DARENAU"
+    },
+    {
+        "SUCO":  "UAIBOBO",
+        "ALDEIA":  "LEO"
+    },
+    {
+        "SUCO":  "UAIBOBO",
+        "ALDEIA":  "MUNDAILO"
+    },
+    {
+        "SUCO":  "UAIBOBO",
+        "ALDEIA":  "SAMALIURAI"
+    },
+    {
+        "SUCO":  "UAIBOBO",
+        "ALDEIA":  "SOGAU"
+    },
+    {
+        "SUCO":  "UAIBOBO",
+        "ALDEIA":  "UAITAU"
+    },
+    {
+        "SUCO":  "UAIBOBO",
+        "ALDEIA":  "UANISE"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "BUIBELA"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "CAILAQUE"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "CAITAU"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "DACO ATE"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "LARI"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "LENA"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "LORO SA E"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "OSSOCAIUA"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "UAICAI"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "UATO ITA"
+    },
+    {
+        "SUCO":  "BABULO",
+        "ALDEIA":  "ABADERE"
+    },
+    {
+        "SUCO":  "BABULO",
+        "ALDEIA":  "AHA B UU"
+    },
+    {
+        "SUCO":  "BABULO",
+        "ALDEIA":  "ASA MUTA"
+    },
+    {
+        "SUCO":  "BABULO",
+        "ALDEIA":  "BELI"
+    },
+    {
+        "SUCO":  "BABULO",
+        "ALDEIA":  "COTA NISI"
+    },
+    {
+        "SUCO":  "BABULO",
+        "ALDEIA":  "DARALARI"
+    },
+    {
+        "SUCO":  "BABULO",
+        "ALDEIA":  "LIA SIDI"
+    },
+    {
+        "SUCO":  "BABULO",
+        "ALDEIA":  "ROMA"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "BETULARI"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "BOBOLACO"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "BOBULITA"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "BOROBAI"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "CAIDAUALARI"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "CAIDAULATA"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "COMIURO"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "COQUILACO"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "DARALARI"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "DIGAMASI"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "EDEMUMO"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "LACARATE"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "LAU-UMA"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "LIACAIUA"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "LUROBORO"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "LUTUGUIA"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "MACADIQUE"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "MATA DALAN"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "NAMANEI"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "OSSOLARI"
+    },
+    {
+        "SUCO":  "MACADIQUE",
+        "ALDEIA":  "QUETORAI"
+    },
+    {
+        "SUCO":  "MATAHOI",
+        "ALDEIA":  "AELE"
+    },
+    {
+        "SUCO":  "MATAHOI",
+        "ALDEIA":  "BUCA DALAN - MATAHOI"
+    },
+    {
+        "SUCO":  "MATAHOI",
+        "ALDEIA":  "CALOHAN - UATULO"
+    },
+    {
+        "SUCO":  "MATAHOI",
+        "ALDEIA":  "DALAN LOS - UANAMA"
+    },
+    {
+        "SUCO":  "MATAHOI",
+        "ALDEIA":  "IRALER"
+    },
+    {
+        "SUCO":  "MATAHOI",
+        "ALDEIA":  "LOCO LOCO"
+    },
+    {
+        "SUCO":  "MATAHOI",
+        "ALDEIA":  "MAU CIAC"
+    },
+    {
+        "SUCO":  "MATAHOI",
+        "ALDEIA":  "MAUSELOC"
+    },
+    {
+        "SUCO":  "MATAHOI",
+        "ALDEIA":  "TATILARI"
+    },
+    {
+        "SUCO":  "MATAHOI",
+        "ALDEIA":  "UANI UMA"
+    },
+    {
+        "SUCO":  "MATAHOI",
+        "ALDEIA":  "UASUFA"
+    },
+    {
+        "SUCO":  "MATAHOI",
+        "ALDEIA":  "ULUSU"
+    },
+    {
+        "SUCO":  "UAITAME",
+        "ALDEIA":  "FOHOMANO"
+    },
+    {
+        "SUCO":  "UAITAME",
+        "ALDEIA":  "MACADIQUE"
+    },
+    {
+        "SUCO":  "UAITAME",
+        "ALDEIA":  "RAI LAA"
+    },
+    {
+        "SUCO":  "UAITAME",
+        "ALDEIA":  "SANA"
+    },
+    {
+        "SUCO":  "UAITAME",
+        "ALDEIA":  "UMA QUI IC"
+    },
+    {
+        "SUCO":  "VESSORU",
+        "ALDEIA":  "BAILA-O"
+    },
+    {
+        "SUCO":  "VESSORU",
+        "ALDEIA":  "BAILABUGA"
+    },
+    {
+        "SUCO":  "VESSORU",
+        "ALDEIA":  "BAILABASIBA"
+    },
+    {
+        "SUCO":  "VESSORU",
+        "ALDEIA":  "CULUDERE"
+    },
+    {
+        "SUCO":  "VESSORU",
+        "ALDEIA":  "MATAU"
+    },
+    {
+        "SUCO":  "VESSORU",
+        "ALDEIA":  "MAUBORO"
+    },
+    {
+        "SUCO":  "VESSORU",
+        "ALDEIA":  "UANI UMA"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "CAI UAILITA"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "DARALARI"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "LACUHU"
+    },
+    {
+        "SUCO":  "AFALOICAI",
+        "ALDEIA":  "LEQUIUALA"
+    },
+    {
+        "SUCO":  "BAHATATA",
+        "ALDEIA":  "BUILACURAE"
+    },
+    {
+        "SUCO":  "BAHATATA",
+        "ALDEIA":  "NELU-UAI"
+    },
+    {
+        "SUCO":  "BAHATATA",
+        "ALDEIA":  "TATADERE"
+    },
+    {
+        "SUCO":  "BAHATATA",
+        "ALDEIA":  "UAIMARE"
+    },
+    {
+        "SUCO":  "IRABIN DE BAIXO",
+        "ALDEIA":  "BETURIA"
+    },
+    {
+        "SUCO":  "IRABIN DE BAIXO",
+        "ALDEIA":  "LACOLORO HO\u0027O"
+    },
+    {
+        "SUCO":  "IRABIN DE BAIXO",
+        "ALDEIA":  "MACAQUI"
+    },
+    {
+        "SUCO":  "IRABIN DE BAIXO",
+        "ALDEIA":  "MACAUSA"
+    },
+    {
+        "SUCO":  "IRABIN DE BAIXO",
+        "ALDEIA":  "TARADAI"
+    },
+    {
+        "SUCO":  "IRABIN DE BAIXO",
+        "ALDEIA":  "TARADIGA"
+    },
+    {
+        "SUCO":  "IRABIN DE BAIXO",
+        "ALDEIA":  "UATODERE"
+    },
+    {
+        "SUCO":  "IRABIN DE CIMA",
+        "ALDEIA":  "CAIDA HO\u0027O"
+    },
+    {
+        "SUCO":  "IRABIN DE CIMA",
+        "ALDEIA":  "CAO OLI HO\u0027O"
+    },
+    {
+        "SUCO":  "IRABIN DE CIMA",
+        "ALDEIA":  "MAR RAE"
+    },
+    {
+        "SUCO":  "IRABIN DE CIMA",
+        "ALDEIA":  "TETUMORI"
+    },
+    {
+        "SUCO":  "IRABIN DE CIMA",
+        "ALDEIA":  "UATUBITA"
+    },
+    {
+        "SUCO":  "LOI ULO",
+        "ALDEIA":  "ASSAFADAE"
+    },
+    {
+        "SUCO":  "LOI ULO",
+        "ALDEIA":  "BUALALE"
+    },
+    {
+        "SUCO":  "LOI ULO",
+        "ALDEIA":  "DENI-HARE"
+    },
+    {
+        "SUCO":  "LOI ULO",
+        "ALDEIA":  "LAU-ABA"
+    },
+    {
+        "SUCO":  "LOI ULO",
+        "ALDEIA":  "LIABUTA"
+    },
+    {
+        "SUCO":  "UANI UMA",
+        "ALDEIA":  "ALAOLI"
+    },
+    {
+        "SUCO":  "UANI UMA",
+        "ALDEIA":  "BORO-BOHAE"
+    },
+    {
+        "SUCO":  "UANI UMA",
+        "ALDEIA":  "OSSO-MALI"
+    },
+    {
+        "SUCO":  "UANI UMA",
+        "ALDEIA":  "UATOLILOLI"
+    },
+    {
+        "SUCO":  "UANI UMA",
+        "ALDEIA":  "UDU"
+    },
+    {
+        "SUCO":  "BAHALARAUAIN",
+        "ALDEIA":  "CANINUC"
+    },
+    {
+        "SUCO":  "BAHALARAUAIN",
+        "ALDEIA":  "WELACO"
+    },
+    {
+        "SUCO":  "BAHALARAUAIN",
+        "ALDEIA":  "WETALITUA"
+    },
+    {
+        "SUCO":  "BAHALARAUAIN",
+        "ALDEIA":  "AIDAC"
+    },
+    {
+        "SUCO":  "BAHALARAUAIN",
+        "ALDEIA":  "AISAHE"
+    },
+    {
+        "SUCO":  "BIBILEO",
+        "ALDEIA":  "AISAHE"
+    },
+    {
+        "SUCO":  "BIBILEO",
+        "ALDEIA":  "AMARLEZA"
+    },
+    {
+        "SUCO":  "BIBILEO",
+        "ALDEIA":  "BALIDEOAN"
+    },
+    {
+        "SUCO":  "BIBILEO",
+        "ALDEIA":  "FATOHOSAN"
+    },
+    {
+        "SUCO":  "BIBILEO",
+        "ALDEIA":  "HAREOAN"
+    },
+    {
+        "SUCO":  "BIBILEO",
+        "ALDEIA":  "LACOUAI"
+    },
+    {
+        "SUCO":  "BIBILEO",
+        "ALDEIA":  "MANE CLARAN"
+    },
+    {
+        "SUCO":  "BIBILEO",
+        "ALDEIA":  "WEBAE"
+    },
+    {
+        "SUCO":  "CARAUBALO",
+        "ALDEIA":  "CABIRA OAN"
+    },
+    {
+        "SUCO":  "CARAUBALO",
+        "ALDEIA":  "HAS ABUT"
+    },
+    {
+        "SUCO":  "CARAUBALO",
+        "ALDEIA":  "LAMACLARAN"
+    },
+    {
+        "SUCO":  "CARAUBALO",
+        "ALDEIA":  "MAMULAC"
+    },
+    {
+        "SUCO":  "CARAUBALO",
+        "ALDEIA":  "MANEHAT"
+    },
+    {
+        "SUCO":  "CARAUBALO",
+        "ALDEIA":  "SIRALARI"
+    },
+    {
+        "SUCO":  "CARAUBALO",
+        "ALDEIA":  "WESSA"
+    },
+    {
+        "SUCO":  "FATUDERE",
+        "ALDEIA":  "CANLOR"
+    },
+    {
+        "SUCO":  "FATUDERE",
+        "ALDEIA":  "IRAMER"
+    },
+    {
+        "SUCO":  "FATUDERE",
+        "ALDEIA":  "UMA BOOT"
+    },
+    {
+        "SUCO":  "MALURU",
+        "ALDEIA":  "LOHO OAN"
+    },
+    {
+        "SUCO":  "MALURU",
+        "ALDEIA":  "MACALOSSO"
+    },
+    {
+        "SUCO":  "MALURU",
+        "ALDEIA":  "MALURU"
+    },
+    {
+        "SUCO":  "UAI-MORI",
+        "ALDEIA":  "LULEI"
+    },
+    {
+        "SUCO":  "UAI-MORI",
+        "ALDEIA":  "MEA-UAI"
+    },
+    {
+        "SUCO":  "UAI-MORI",
+        "ALDEIA":  "UAIBUBO"
+    },
+    {
+        "SUCO":  "UAI-MORI",
+        "ALDEIA":  "UATULESU"
+    },
+    {
+        "SUCO":  "UAI-MORI",
+        "ALDEIA":  "UMA-BO O"
+    },
+    {
+        "SUCO":  "UAI-MORI",
+        "ALDEIA":  "UMA-LIURAI"
+    },
+    {
+        "SUCO":  "UMA QUIC",
+        "ALDEIA":  "AIDAC BEIN"
+    },
+    {
+        "SUCO":  "UMA QUIC",
+        "ALDEIA":  "AINA UAIN"
+    },
+    {
+        "SUCO":  "UMA QUIC",
+        "ALDEIA":  "BAHABUNAC"
+    },
+    {
+        "SUCO":  "UMA QUIC",
+        "ALDEIA":  "BAHAFOU"
+    },
+    {
+        "SUCO":  "UMA QUIC",
+        "ALDEIA":  "LUA"
+    },
+    {
+        "SUCO":  "UMA QUIC",
+        "ALDEIA":  "MACADEAN"
+    },
+    {
+        "SUCO":  "UMA QUIC",
+        "ALDEIA":  "MAROMAN"
+    },
+    {
+        "SUCO":  "UMA QUIC",
+        "ALDEIA":  "RAIHUN"
+    },
+    {
+        "SUCO":  "UMA UAIN CRAIC",
+        "ALDEIA":  "BOSABEIN"
+    },
+    {
+        "SUCO":  "UMA UAIN CRAIC",
+        "ALDEIA":  "CAILOI"
+    },
+    {
+        "SUCO":  "UMA UAIN CRAIC",
+        "ALDEIA":  "DUDUCAI"
+    },
+    {
+        "SUCO":  "UMA UAIN CRAIC",
+        "ALDEIA":  "FAHI BEREC"
+    },
+    {
+        "SUCO":  "UMA UAIN CRAIC",
+        "ALDEIA":  "FATUHADAN"
+    },
+    {
+        "SUCO":  "UMA UAIN CRAIC",
+        "ALDEIA":  "HALDERAI"
+    },
+    {
+        "SUCO":  "UMA UAIN CRAIC",
+        "ALDEIA":  "LOHO"
+    },
+    {
+        "SUCO":  "UMA UAIN CRAIC",
+        "ALDEIA":  "NAEBORUC"
+    },
+    {
+        "SUCO":  "UMA UAIN CRAIC",
+        "ALDEIA":  "UHACAE"
+    },
+    {
+        "SUCO":  "UMA UAIN LETEN",
+        "ALDEIA":  "BAHAUAI"
+    },
+    {
+        "SUCO":  "UMA UAIN LETEN",
+        "ALDEIA":  "BARIA"
+    },
+    {
+        "SUCO":  "UMA UAIN LETEN",
+        "ALDEIA":  "CAILOIBERE"
+    },
+    {
+        "SUCO":  "UMA UAIN LETEN",
+        "ALDEIA":  "LIALURA"
+    },
+    {
+        "SUCO":  "UMA UAIN LETEN",
+        "ALDEIA":  "MACALICO"
+    },
+    {
+        "SUCO":  "UMA UAIN LETEN",
+        "ALDEIA":  "RETICA"
+    },
+    {
+        "SUCO":  "UMA UAIN LETEN",
+        "ALDEIA":  "TUTCUI"
+    },
+    {
+        "SUCO":  "UMA UAIN LETEN",
+        "ALDEIA":  "UCALALE"
+    },
+    {
+        "SUCO":  "AISIRIMOU",
+        "ALDEIA":  "AITUHULARAN"
+    },
+    {
+        "SUCO":  "AISIRIMOU",
+        "ALDEIA":  "BERCATI\r\nBESSILAU\r\nERKOATUN\r\nBERCATI"
+    },
+    {
+        "SUCO":  "AISIRIMOU",
+        "ALDEIA":  "BESSILAU"
+    },
+    {
+        "SUCO":  "AISIRIMOU",
+        "ALDEIA":  "ERKOATUN"
+    },
+    {
+        "SUCO":  "AISIRIMOU",
+        "ALDEIA":  "HUDILARAN"
+    },
+    {
+        "SUCO":  "BANDUDATO",
+        "ALDEIA":  "DAILOR"
+    },
+    {
+        "SUCO":  "BANDUDATO",
+        "ALDEIA":  "RAELETE"
+    },
+    {
+        "SUCO":  "BANDUDATO",
+        "ALDEIA":  "TAIBLOR"
+    },
+    {
+        "SUCO":  "FAHIRIA",
+        "ALDEIA":  "DAULARA"
+    },
+    {
+        "SUCO":  "FAHIRIA",
+        "ALDEIA":  "FAHIRIA"
+    },
+    {
+        "SUCO":  "FAHIRIA",
+        "ALDEIA":  "FATUBUTI"
+    },
+    {
+        "SUCO":  "FAHIRIA",
+        "ALDEIA":  "MANULETE"
+    },
+    {
+        "SUCO":  "FAHIRIA",
+        "ALDEIA":  "SARIN"
+    },
+    {
+        "SUCO":  "FAHIRIA",
+        "ALDEIA":  "SIDOLE"
+    },
+    {
+        "SUCO":  "FATUBOSSA",
+        "ALDEIA":  "CAICASA"
+    },
+    {
+        "SUCO":  "FATUBOSSA",
+        "ALDEIA":  "COULAU"
+    },
+    {
+        "SUCO":  "FATUBOSSA",
+        "ALDEIA":  "COULAU"
+    },
+    {
+        "SUCO":  "FATUBOSSA",
+        "ALDEIA":  "FATUBOSSA"
+    },
+    {
+        "SUCO":  "FATUBOSSA",
+        "ALDEIA":  "HOHOLETE"
+    },
+    {
+        "SUCO":  "FATUBOSSA",
+        "ALDEIA":  "LICLAUCANA"
+    },
+    {
+        "SUCO":  "FATUBOSSA",
+        "ALDEIA":  "URHUA"
+    },
+    {
+        "SUCO":  "HOHOLAU",
+        "ALDEIA":  "ASLIMHATI"
+    },
+    {
+        "SUCO":  "HOHOLAU",
+        "ALDEIA":  "HATULAI"
+    },
+    {
+        "SUCO":  "HOHOLAU",
+        "ALDEIA":  "MANUBATA"
+    },
+    {
+        "SUCO":  "HOHOLAU",
+        "ALDEIA":  "MAU-ULURIA"
+    },
+    {
+        "SUCO":  "HOHOLAU",
+        "ALDEIA":  "SAHARAI"
+    },
+    {
+        "SUCO":  "LAHAE",
+        "ALDEIA":  "DENHUNI"
+    },
+    {
+        "SUCO":  "LAHAE",
+        "ALDEIA":  "ERALOLO"
+    },
+    {
+        "SUCO":  "LAHAE",
+        "ALDEIA":  "LACASORI"
+    },
+    {
+        "SUCO":  "LAHAE",
+        "ALDEIA":  "LAHAE"
+    },
+    {
+        "SUCO":  "LAHAE",
+        "ALDEIA":  "RIATELO"
+    },
+    {
+        "SUCO":  "LAUSI",
+        "ALDEIA":  "ERBUTI"
+    },
+    {
+        "SUCO":  "LAUSI",
+        "ALDEIA":  "LAUSI"
+    },
+    {
+        "SUCO":  "LAUSI",
+        "ALDEIA":  "RIAFUSUN"
+    },
+    {
+        "SUCO":  "ATAURO",
+        "ALDEIA":  "ATAURO"
+    },
+    {
+        "SUCO":  "EXTRAGEIRO",
+        "ALDEIA":  "EXTRAGEIRO"
+    }
+]

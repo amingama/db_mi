@@ -1,0 +1,18 @@
+﻿[
+    {
+        "AVALICAO_DEZEMPENHO":  "1. IN-SUFISIENTE",
+        "PONTOS_4":  "0"
+    },
+    {
+        "AVALICAO_DEZEMPENHO":  "2. SUFISIENTE",
+        "PONTOS_4":  "5"
+    },
+    {
+        "AVALICAO_DEZEMPENHO":  "3. BOM",
+        "PONTOS_4":  "5"
+    },
+    {
+        "AVALICAO_DEZEMPENHO":  "4. MUITO BOM",
+        "PONTOS_4":  "10"
+    }
+]

@@ -1,0 +1,30 @@
+﻿[
+    {
+        "TIPO DISIPLINAR":  "REPRENSAUN HAKEREK",
+        "NO":  "1"
+    },
+    {
+        "TIPO DISIPLINAR":  "MULTA",
+        "NO":  "2"
+    },
+    {
+        "TIPO DISIPLINAR":  "SUSPENSAUN (20-120)",
+        "NO":  "3"
+    },
+    {
+        "TIPO DISIPLINAR":  "SUSPENSAUN (121-240)",
+        "NO":  "4"
+    },
+    {
+        "TIPO DISIPLINAR":  "INATIVIDADE",
+        "NO":  "5"
+    },
+    {
+        "TIPO DISIPLINAR":  "APOZENTASAUN KOMPULSIVA",
+        "NO":  "6"
+    },
+    {
+        "TIPO DISIPLINAR":  "DEMISAU",
+        "NO":  "7"
+    }
+]

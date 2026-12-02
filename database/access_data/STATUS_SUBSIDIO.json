@@ -1,0 +1,18 @@
+﻿[
+    {
+        "STATUS SUBSIDIO":  "PROSESU",
+        "NO":  "1"
+    },
+    {
+        "STATUS SUBSIDIO":  "FOUN",
+        "NO":  "2"
+    },
+    {
+        "STATUS SUBSIDIO":  "CANSELA",
+        "NO":  "3"
+    },
+    {
+        "STATUS SUBSIDIO":  "REATIVA",
+        "NO":  "4"
+    }
+]

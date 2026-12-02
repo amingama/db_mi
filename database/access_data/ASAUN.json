@@ -1,0 +1,14 @@
+﻿[
+    {
+        "ASAUN":  "IMPRIMI",
+        "NO":  "1"
+    },
+    {
+        "ASAUN":  "COPIA DIGITAL",
+        "NO":  "2"
+    },
+    {
+        "ASAUN":  "COPIA BRANCO",
+        "NO":  "3"
+    }
+]

@@ -1,0 +1,34 @@
+﻿[
+    {
+        "SEXO":  "MANE",
+        "ESTADO_CIVIL":  "SOLTEIRO"
+    },
+    {
+        "SEXO":  "MANE",
+        "ESTADO_CIVIL":  "CASADO"
+    },
+    {
+        "SEXO":  "MANE",
+        "ESTADO_CIVIL":  "DIVORSIADO"
+    },
+    {
+        "SEXO":  "MANE",
+        "ESTADO_CIVIL":  "VIUVO"
+    },
+    {
+        "SEXO":  "FETO",
+        "ESTADO_CIVIL":  "SOLTEIRA"
+    },
+    {
+        "SEXO":  "FETO",
+        "ESTADO_CIVIL":  "CASADA"
+    },
+    {
+        "SEXO":  "FETO",
+        "ESTADO_CIVIL":  "DIVORSIADA"
+    },
+    {
+        "SEXO":  "FETO",
+        "ESTADO_CIVIL":  "VIUVA"
+    }
+]

@@ -1,0 +1,26 @@
+﻿[
+    {
+        "KODE_BARANG":  "P001",
+        "NAMA_BARANG":  "PENSIL",
+        "HARGA_BARANG":  "3500",
+        "SATUAN":  "BUAH"
+    },
+    {
+        "KODE_BARANG":  "P002",
+        "NAMA_BARANG":  "PENGHAPUS",
+        "HARGA_BARANG":  "3230",
+        "SATUAN":  "BUAH"
+    },
+    {
+        "KODE_BARANG":  "S001",
+        "NAMA_BARANG":  "SPIDOL KECIL",
+        "HARGA_BARANG":  "1250",
+        "SATUAN":  "BUAH"
+    },
+    {
+        "KODE_BARANG":  "S002",
+        "NAMA_BARANG":  "SPIDOL BESAR",
+        "HARGA_BARANG":  "2200",
+        "SATUAN":  "BUAH"
+    }
+]

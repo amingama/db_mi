@@ -1,0 +1,18 @@
+﻿[
+    {
+        "MENÇÃO":  "BOM",
+        "NO":  "4"
+    },
+    {
+        "MENÇÃO":  "INSUFICIENTE",
+        "NO":  "3"
+    },
+    {
+        "MENÇÃO":  "MUINTO-BOM",
+        "NO":  "2"
+    },
+    {
+        "MENÇÃO":  "SUFICIENTE",
+        "NO":  "1"
+    }
+]

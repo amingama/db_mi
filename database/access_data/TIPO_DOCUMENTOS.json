@@ -1,0 +1,30 @@
+﻿[
+    {
+        "TIPO_DOCUMENTOS":  "CERTIDAO DA RDTL",
+        "NO":  "1"
+    },
+    {
+        "TIPO_DOCUMENTOS":  "CERTIDAO BATISMO",
+        "NO":  "2"
+    },
+    {
+        "TIPO_DOCUMENTOS":  "PASSAPORTE",
+        "NO":  "3"
+    },
+    {
+        "TIPO_DOCUMENTOS":  "BILHETE DE INDENTIDADE",
+        "NO":  "4"
+    },
+    {
+        "TIPO_DOCUMENTOS":  "CARTAO ELEITORAL",
+        "NO":  "5"
+    },
+    {
+        "TIPO_DOCUMENTOS":  "UNIQUE ID",
+        "NO":  "6"
+    },
+    {
+        "TIPO_DOCUMENTOS":  "FIXE DE FAMILIA",
+        "NO":  "7"
+    }
+]

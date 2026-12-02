@@ -1,0 +1,18 @@
+﻿[
+    {
+        "ID":  "27124-1",
+        "DATA RENOVA":  "2025-07-04 00:00:00",
+        "DATA COMESA SERVIÇO":  "2025-07-04 00:00:00",
+        "DATA REMATA SERVIÇO":  null,
+        "RAZÃO RENOVA ACORDO":  "FOUN",
+        "OBSERBAÇÃO":  null
+    },
+    {
+        "ID":  "27124-1",
+        "DATA RENOVA":  "2025-07-04 00:00:00",
+        "DATA COMESA SERVIÇO":  "2025-07-03 00:00:00",
+        "DATA REMATA SERVIÇO":  null,
+        "RAZÃO RENOVA ACORDO":  "RENOVA",
+        "OBSERBAÇÃO":  null
+    }
+]

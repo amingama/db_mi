@@ -1,0 +1,65 @@
+{
+    "Direção-Geral de Administração e Finanças (DGAF)": {
+        "Direção Nacional de Administração e Planeamento": [
+            "Departamento de Administração",
+            "Departamento de Planeamento"
+        ],
+        "Direção Nacional de Aprovisionamento": [
+            "Departamento de Administração",
+            "Departamento de Gestão dos Contratos",
+            "Departamento de Planificação e Concurso",
+            "Unidade de Apoio Técnico",
+            "Unidade de Avaliação"
+        ],
+        "Direção Nacional de Finanças e Orçamento": [
+            "Departamento de Contabilidade e Verificação",
+            "Departamento de Orçamento",
+            "Departamento de Pagamentos e Tesouro"
+        ],
+        "Direção Nacional de Logística, Gestão do Património e Arquivo": [
+            "Departamento de Administração, Arquivo e Registo,",
+            "Departamento de Gestão do Património Móvel e Imóvel",
+            "Departamento de Logística"
+        ],
+        "Direção Nacional de Recursos Humanos": [
+            "Departamento de Gestão de Recursos Humanos",
+            "Departamento de Pessoal e Formação"
+        ],
+        "Unidade de Apoio à Administração": []
+    },
+    "Direção-Geral de Segurança e Prevenção de Conflitos (DGSPC)": {
+        "Direção Nacional de Prevenção de Conflitos Comunitários": [
+            "Departamento de Administração",
+            "Departamento de Prevenção de Conflitos Comunitários",
+            "Departamento de Resolução de Conflitos",
+            "Unidade de Educação Cívica e Género",
+            "Unidade de Mediadores de Conflitos"
+        ],
+        "Direção Nacional de Segurança do Património Público": [
+            "Departamento de Administração e Disciplina",
+            "Departamento de Fiscalização e Supervisão das Empresas Privadas de Segurança, Formação, Licenciamento e Documentação",
+            "Departamento Operacional"
+        ],
+        "Direção Nacional de Segurança Rodoviária": [
+            "Departamento de Fiscalização e Contraordenações",
+            "Departamento de Fiscalização e Contraordenações",
+            "Departamento de Prevenção e Segurança Rodoviária"
+        ],
+        "Unidade de Apoio à Administração": []
+    },
+    "Gabinete de Assessoria e Apoio Jurídico": {
+        "Unidade de Apoio Jurídico": [],
+        "Unidade de Assessoria": [],
+        "Unidade de Cooperação": [],
+        "Unidade de Relações Públicas e Media": []
+    },
+    "Gabinete de Inspeção e Auditoria": {
+        "Departamento de Auditoria": [],
+        "Departamento de Inspeção Administrativa, Logística e de Disciplina": [],
+        "Departamento de Inspeção de Contratação Pública": [],
+        "Unidade de Apoio à Administração": []
+    },
+    "Gabinete de Planeamento Estratégico": [],
+    "Gabinete de Segurança": [],
+    "Gabinete do Ministro do Interior": []
+}

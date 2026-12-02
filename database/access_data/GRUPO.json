@@ -1,0 +1,34 @@
+﻿[
+    {
+        "GRUPO":  "IDENTIDADE",
+        "NO":  "1"
+    },
+    {
+        "GRUPO":  "FORMACAO PROFESSIONAL",
+        "NO":  "2"
+    },
+    {
+        "GRUPO":  "DESPACHO DO PRESIDENTE DAC CFP",
+        "NO":  "3"
+    },
+    {
+        "GRUPO":  "DECISAO DA CFP",
+        "NO":  "4"
+    },
+    {
+        "GRUPO":  "CONTA BANCARIA",
+        "NO":  "5"
+    },
+    {
+        "GRUPO":  "CAREIRA NA FUNCAO PUBLICA",
+        "NO":  "6"
+    },
+    {
+        "GRUPO":  "CONTRATO",
+        "NO":  "7"
+    },
+    {
+        "GRUPO":  "AVALIACAO",
+        "NO":  "8"
+    }
+]

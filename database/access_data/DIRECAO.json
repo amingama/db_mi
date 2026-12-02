@@ -1,0 +1,87 @@
+﻿[
+    {
+        "KODE  PROGRAMA":  "DGDR",
+        "NOME PROGRAMA":  "DIREÇÃO GERAL DO DESENVOLVIMENTO RURAL",
+        "NO":  "2"
+    },
+    {
+        "KODE  PROGRAMA":  "DGHC",
+        "NOME PROGRAMA":  "DIREÇÃO GERAL DO HABITAÇÃO COMUNITÁRIA",
+        "NO":  "3"
+    },
+    {
+        "KODE  PROGRAMA":  "DGSC",
+        "NOME PROGRAMA":  "DIREÇÃO GERAL DO SERVIÇOS CORPORATIVOS",
+        "NO":  "4"
+    },
+    {
+        "KODE  PROGRAMA":  "DNA",
+        "NOME PROGRAMA":  "DIREÇÃO NACIONAL DO APROVISIONAMENTO",
+        "NO":  "16"
+    },
+    {
+        "KODE  PROGRAMA":  "DNARH",
+        "NOME PROGRAMA":  "DIREÇÃO NACIONAL DE ADMINISTRAÇÃO E RECUSOS HUMANOS",
+        "NO":  "15"
+    },
+    {
+        "KODE  PROGRAMA":  "DNCQH",
+        "NOME PROGRAMA":  "DIREÇÃO NACIONAL DE CONTROLO DE QUALIDADE DA HABITAÇÃO",
+        "NO":  "14"
+    },
+    {
+        "KODE  PROGRAMA":  "DNDHC",
+        "NOME PROGRAMA":  "DIREÇÃO NACIONAL DE DESENVOLVIMENTO HABITAÇÃO COMUNITÁRIA",
+        "NO":  "13"
+    },
+    {
+        "KODE  PROGRAMA":  "DNFPL",
+        "NOME PROGRAMA":  "DIREÇÃO NACIONAL DE FINANÇAS, PATRIMÓNIO E LOGÍSTICA",
+        "NO":  "17"
+    },
+    {
+        "KODE  PROGRAMA":  "DNIPF",
+        "NOME PROGRAMA":  "DIREÇÃO NACIONAL DE INOVAÇÃO, PROMOÇÃO E FORMAÇÃO",
+        "NO":  "11"
+    },
+    {
+        "KODE  PROGRAMA":  "DNIR",
+        "NOME PROGRAMA":  "DIREÇÃO NACIONAL DE INFRAESTRUTURAS RURAIS",
+        "NO":  "10"
+    },
+    {
+        "KODE  PROGRAMA":  "DNPDRI",
+        "NOME PROGRAMA":  "DIREÇÃO NACIONAL DE POLITICAS DE DESENVOLVIMENTO RURAL INTEGRADO",
+        "NO":  "9"
+    },
+    {
+        "KODE  PROGRAMA":  "DNPHC",
+        "NOME PROGRAMA":  "DIREÇÃO NACIONAL DE POLÍTICAS DE  HABITAÇÃO COMUNITÁRIA",
+        "NO":  "12"
+    },
+    {
+        "KODE  PROGRAMA":  "GADT",
+        "NOME PROGRAMA":  "GABINETE DE TRANSFORMAÇÃO E DIGITALIZAÇÃO",
+        "NO":  "6"
+    },
+    {
+        "KODE  PROGRAMA":  "GAJ",
+        "NOME PROGRAMA":  "GABIENETE DE APOIO JURÍDICO",
+        "NO":  "7"
+    },
+    {
+        "KODE  PROGRAMA":  "GIA",
+        "NOME PROGRAMA":  "GABINETE DE INSPEÇÃO E AUDITORIA",
+        "NO":  "5"
+    },
+    {
+        "KODE  PROGRAMA":  "MDRHC",
+        "NOME PROGRAMA":  "MINISTRO DESENVOLVIMENTO RURAL E HABITAÇÃO COMUNITÁRIA",
+        "NO":  "1"
+    },
+    {
+        "KODE  PROGRAMA":  "UCP",
+        "NOME PROGRAMA":  "UNIDADE DE COOPERAÇÃO E PARCERIA",
+        "NO":  "8"
+    }
+]

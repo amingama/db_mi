@@ -1,0 +1,47 @@
+﻿[
+    {
+        "UserID":  "1",
+        "UserName":  "admin",
+        "UserPassword":  "ganma"
+    },
+    {
+        "UserID":  "2",
+        "UserName":  "benja",
+        "UserPassword":  "gama"
+    },
+    {
+        "UserID":  "5",
+        "UserName":  "atoy",
+        "UserPassword":  "lim"
+    },
+    {
+        "UserID":  "6",
+        "UserName":  "Nani",
+        "UserPassword":  "ernania"
+    },
+    {
+        "UserID":  "7",
+        "UserName":  "Ave",
+        "UserPassword":  "ave"
+    },
+    {
+        "UserID":  "8",
+        "UserName":  "Anoman",
+        "UserPassword":  "bana"
+    },
+    {
+        "UserID":  "9",
+        "UserName":  "Ananias",
+        "UserPassword":  "caunan"
+    },
+    {
+        "UserID":  "10",
+        "UserName":  "judith",
+        "UserPassword":  "judith"
+    },
+    {
+        "UserID":  "11",
+        "UserName":  "anto",
+        "UserPassword":  "anto"
+    }
+]

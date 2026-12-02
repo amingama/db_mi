@@ -1,0 +1,178 @@
+﻿[
+    {
+        "CARGO":  "MINISTRO (A) DESENVOLVIMENTO RURAL E HABITA",
+        "NO":  "00"
+    },
+    {
+        "CARGO":  "CHEFE GABINETE",
+        "NO":  "01"
+    },
+    {
+        "CARGO":  "DIRETOR (A) GERAL DE DESENVOLVIMENTO RURAL",
+        "NO":  "02"
+    },
+    {
+        "CARGO":  "DIRETOR (A) NASIONAL DE POLÍTICAS DE DESENVOLVIMENTO RURAL INTEGRADO",
+        "NO":  "03"
+    },
+    {
+        "CARGO":  "DIRETOR (A) NASIONAL DE INFRAESTRUTURAS RURAIS",
+        "NO":  "04"
+    },
+    {
+        "CARGO":  "DIRETOR (A) NASIONAL DE INOVAÇÃO, PROMOÇÃO E FORMAÇÃO",
+        "NO":  "05"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DE ESTUDO E PESQUISA",
+        "NO":  "06"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DE POLÍTICAS DO DESENVOLVIMENTO RURAL INTEGRADO",
+        "NO":  "07"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DE CONSTRUÇÃO INFRAESTRUTURAS RURAIS",
+        "NO":  "08"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DE PLANEAMENTO DE INFRAESTRUTURAS RURAIS",
+        "NO":  "09"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DE PROMOÇÃO E INOVAÇÃO",
+        "NO":  "10"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DE FORMAÇÃO E CAPACITAÇÃO",
+        "NO":  "11"
+    },
+    {
+        "CARGO":  "DIRETOR (A) GERAL DE HABITAÇÃO COMUNITÁRIA\r\nHABITAÇÃO COMUNITÁRIA",
+        "NO":  "12"
+    },
+    {
+        "CARGO":  "DIRETOR (A) NASIONAL DE POLÍTICA DE HABITAÇÃO COMUNITÁRIA",
+        "NO":  "13"
+    },
+    {
+        "CARGO":  "DIRETOR (A) NASIONAL DE DESENVOLVIMENTO DE HABITAÇÃO COMUNITÁRIA",
+        "NO":  "14"
+    },
+    {
+        "CARGO":  "DIRETOR (A) NASIONAL DE CONTROLO DE QUALIDADE DA HABITAÇÃO",
+        "NO":  "15"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DO PLANU E POLÍTICAS DE HABITAÇÃO COMUNITÁRIA",
+        "NO":  "16"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DE ESTUDO DA HABITAÇÃO COMUNITÁRIA",
+        "NO":  "17"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DO PLANEAMENTO DE HABITAÇÃO",
+        "NO":  "18"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DE IMPLEMENTAÇÃO DE PROGRAMAS",
+        "NO":  "19"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DE CONTROLO DE QUALIDADE",
+        "NO":  "20"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DE ANÁLISE DA SUSTENTABILIDADE DOS PROGRAMAS",
+        "NO":  "21"
+    },
+    {
+        "CARGO":  "DIRETOR (A) GERAL DE SERVIÇOS CORPORATIVOS",
+        "NO":  "22"
+    },
+    {
+        "CARGO":  "DIRETOR (A) NASIONAL DE APROVISIONAMENTO",
+        "NO":  "23"
+    },
+    {
+        "CARGO":  "DIRETOR (A) NASIONAL DE FINANÇAS, PATRIMÓNIO E LOGISTICA",
+        "NO":  "24"
+    },
+    {
+        "CARGO":  "DIRETOR (A) UNIDADE DE COPERAÇÃO E PARCERIA",
+        "NO":  "25"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DE ADMINISTRAÇÃO, COMUNICAÇÃO E PROTOCOLO",
+        "NO":  "26"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DE GESTÃO DE RECURSOS HUMANOS",
+        "NO":  "27"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DE CONTRATAÇÃO PÚBLICA",
+        "NO":  "28"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO E ADMINISTRAÇÃO E PAGAMENTO",
+        "NO":  "29"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DE FINANÇAS",
+        "NO":  "30"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DE LOGÍSTICA",
+        "NO":  "31"
+    },
+    {
+        "CARGO":  "CHEFE DE UNIDADE DE PLANEAMENTO MONITORIZAÇÃO E AVALIAÇÃO",
+        "NO":  "32"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DE PARCERIA",
+        "NO":  "33"
+    },
+    {
+        "CARGO":  "CHEFE DEPARTAMENTO DE COPERAÇÃO",
+        "NO":  "34"
+    },
+    {
+        "CARGO":  "DIRETOR (A) GABINETE TRANSFORMAÇÃO E DIGITALIZAÇÃO",
+        "NO":  "35"
+    },
+    {
+        "CARGO":  "CHEFE DE UNIDADE DE INFRESTUTURAS DE REDES E SEGURANÇA",
+        "NO":  "36"
+    },
+    {
+        "CARGO":  "UNIDADE DE SISTEMA DE GESTÃO DE DADOS",
+        "NO":  "37"
+    },
+    {
+        "CARGO":  "UNIDADE DE INTEGRAÇÃO DOS SOFTWARE ",
+        "NO":  "38"
+    },
+    {
+        "CARGO":  "INSPECTOR (A) GABINETE INSPEÇÃO E AUDITORIA",
+        "NO":  "39"
+    },
+    {
+        "CARGO":  "SUB INSPECTOR (A) SERVIÇOS DE INSPEÇÃO E FISCALIZAÇÃO",
+        "NO":  "40"
+    },
+    {
+        "CARGO":  "SUB INSPECTOR (A) SERVIÇOS DE AUDITORIA INTERNA",
+        "NO":  "41"
+    },
+    {
+        "CARGO":  "DIRETOR (A) GABINETE APOIO JURÍDICO",
+        "NO":  "42"
+    },
+    {
+        "CARGO":  "NON CARGO",
+        "NO":  "43"
+    }
+]

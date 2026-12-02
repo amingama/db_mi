@@ -1,0 +1,34 @@
+﻿[
+    {
+        "NUMERO":  "1",
+        "NARAN":  "Benjamin Pereira Gama",
+        "E-MAIL":  null,
+        "ASSUNTO":  "Koko",
+        "MESANGEM":  "koko",
+        "DATA":  "2022-08-20 00:00:00",
+        "REGISTO":  "bgama",
+        "RESPOSTA":  null,
+        "STATUS":  "False",
+        "USER":  "bgama",
+        "DATA_RESPOSTA":  "2022-08-20 00:00:00",
+        "USER_RESPOSTA":  "bgama",
+        "ARQUIVO":  "False",
+        "IsActive":  "True"
+    },
+    {
+        "NUMERO":  "5",
+        "NARAN":  "test",
+        "E-MAIL":  "dsds",
+        "ASSUNTO":  "dsd",
+        "MESANGEM":  "sd",
+        "DATA":  "2023-12-15 00:00:00",
+        "REGISTO":  "bgama",
+        "RESPOSTA":  null,
+        "STATUS":  "False",
+        "USER":  null,
+        "DATA_RESPOSTA":  null,
+        "USER_RESPOSTA":  null,
+        "ARQUIVO":  "False",
+        "IsActive":  "False"
+    }
+]

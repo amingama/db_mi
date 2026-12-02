@@ -1,0 +1,62 @@
+﻿[
+    {
+        "Kode_Departemen":  "ADFN      ",
+        "Nama_Departemen":  "FINANCIAL DEPARTMENT",
+        "Personal":  null
+    },
+    {
+        "Kode_Departemen":  "BDD       ",
+        "Nama_Departemen":  "BUSSINES DEVELOPMENT DEPARTMENT",
+        "Personal":  null
+    },
+    {
+        "Kode_Departemen":  "FAD       ",
+        "Nama_Departemen":  "FACTORY ADMINISTRATION DEPERTMENT",
+        "Personal":  null
+    },
+    {
+        "Kode_Departemen":  "GAD       ",
+        "Nama_Departemen":  "GENERAL AFFAIR DEPT.",
+        "Personal":  "88.21"
+    },
+    {
+        "Kode_Departemen":  "HRD       ",
+        "Nama_Departemen":  "HUMAN RESOURCES DEPARTMENT",
+        "Personal":  null
+    },
+    {
+        "Kode_Departemen":  "ITD       ",
+        "Nama_Departemen":  "INFORMATION TECHNOLOGY DEPT.",
+        "Personal":  "03.02"
+    },
+    {
+        "Kode_Departemen":  "PDHQ      ",
+        "Nama_Departemen":  "PRODUCTION HEADQUARTER",
+        "Personal":  "82.17"
+    },
+    {
+        "Kode_Departemen":  "PDPR      ",
+        "Nama_Departemen":  "PRODUCTION",
+        "Personal":  "95.16"
+    },
+    {
+        "Kode_Departemen":  "PDQA      ",
+        "Nama_Departemen":  "QUALITY ASSURANCE DEPT.",
+        "Personal":  "03.10"
+    },
+    {
+        "Kode_Departemen":  "PDSY      ",
+        "Nama_Departemen":  "SYNTHESIS DEPT.",
+        "Personal":  "83.23"
+    },
+    {
+        "Kode_Departemen":  "PPIC      ",
+        "Nama_Departemen":  "PPIC DEPT.",
+        "Personal":  "98.25"
+    },
+    {
+        "Kode_Departemen":  "SAHQ      ",
+        "Nama_Departemen":  "SALES HEAD QUARTER",
+        "Personal":  null
+    }
+]

@@ -1,0 +1,54 @@
+﻿[
+    {
+        "DIVIZA":  "KADET",
+        "NO":  "01"
+    },
+    {
+        "DIVIZA":  "ASPIRANTE",
+        "NO":  "02"
+    },
+    {
+        "DIVIZA":  "3° CLASSE",
+        "NO":  "03"
+    },
+    {
+        "DIVIZA":  "2° CLASSE",
+        "NO":  "04"
+    },
+    {
+        "DIVIZA":  "1° CLASSE",
+        "NO":  "05"
+    },
+    {
+        "DIVIZA":  "SUB-CHEFE",
+        "NO":  "06"
+    },
+    {
+        "DIVIZA":  "CHEFE",
+        "NO":  "07"
+    },
+    {
+        "DIVIZA":  "ADJUNTO COMANDANTE",
+        "NO":  "08"
+    },
+    {
+        "DIVIZA":  "2° COMANDANTE",
+        "NO":  "09"
+    },
+    {
+        "DIVIZA":  "1° COMANDANTE",
+        "NO":  "10"
+    },
+    {
+        "DIVIZA":  "INSPECTOR ADJUNTO",
+        "NO":  "11"
+    },
+    {
+        "DIVIZA":  "INSPECTOR REGIONAL",
+        "NO":  "12"
+    },
+    {
+        "DIVIZA":  "INSPECTOR SUPERIOR",
+        "NO":  "13"
+    }
+]

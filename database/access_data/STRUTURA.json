@@ -1,0 +1,58 @@
+﻿[
+    {
+        "STRUTURA":  "GABINETE DO SECRETARIO DE ESTADO DA SEGURANÇA",
+        "NO":  "1"
+    },
+    {
+        "STRUTURA":  "GABINETE DE DIRECTOR-GERAL",
+        "NO":  "2"
+    },
+    {
+        "STRUTURA":  "DIRECÇÃO NACIONAL DE ADMINISTRAÇÃO",
+        "NO":  "3"
+    },
+    {
+        "STRUTURA":  "DIRECÇÃO NACIONAL DE PROTECÇÃO CIVIL",
+        "NO":  "4"
+    },
+    {
+        "STRUTURA":  "DIRECÇÃO NACIONAL DE SEGURANÇA DE EDIFICIOS PUBLICOS",
+        "NO":  "5"
+    },
+    {
+        "STRUTURA":  "GABINETE DE INSPECÇÃO E AUDITORIA",
+        "NO":  "6"
+    },
+    {
+        "STRUTURA":  "DIRECÇÃO NACIONAL DAS FINANÇAS",
+        "NO":  "7"
+    },
+    {
+        "STRUTURA":  "DIRECÇÃO NACIONAL DE PREVENÇÃO DE CONFLITOS COMUNITARIOS",
+        "NO":  "8"
+    },
+    {
+        "STRUTURA":  "GABINETE NACIONAL DE APROVISIONAMENTO",
+        "NO":  "9"
+    },
+    {
+        "STRUTURA":  "PNTL-DIRECÇÃO NACIONAL DE ADMINISTRAÇÃO",
+        "NO":  "10"
+    },
+    {
+        "STRUTURA":  "PNTL-ACADEMIA DA POLICIA",
+        "NO":  "11"
+    },
+    {
+        "STRUTURA":  "GABINETE AUTORIDADE NACIONAL PROTEÇÃO CIVIL",
+        "NO":  "12"
+    },
+    {
+        "STRUTURA":  "SECRETARIO ESTADO DA PROTECÇÃO CIVIL",
+        "NO":  "13"
+    },
+    {
+        "STRUTURA":  "GABINETE VICE-MINISTRO DO INTERIOR",
+        "NO":  "14"
+    }
+]

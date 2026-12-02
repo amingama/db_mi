@@ -1,0 +1,22 @@
+﻿[
+    {
+        "CATEGORIA":  "ASSISTENTE",
+        "NO":  "4"
+    },
+    {
+        "CATEGORIA":  "NON LEVEL",
+        "NO":  "5"
+    },
+    {
+        "CATEGORIA":  "TÉCNICO ADMINISTRATIVO",
+        "NO":  "3"
+    },
+    {
+        "CATEGORIA":  "TÉCNICO PROFESIONAL",
+        "NO":  "2"
+    },
+    {
+        "CATEGORIA":  "TÉCNICO SUPERIOR",
+        "NO":  "1"
+    }
+]

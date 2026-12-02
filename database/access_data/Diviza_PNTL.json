@@ -1,0 +1,54 @@
+﻿[
+    {
+        "NO":  "1",
+        "DIVIZA":  "SUPERINTENDENTE CHEFE"
+    },
+    {
+        "NO":  "2",
+        "DIVIZA":  "SUPERINTENDENTE"
+    },
+    {
+        "NO":  "3",
+        "DIVIZA":  "SUPERINTENDENTE ASSISTENTE"
+    },
+    {
+        "NO":  "4",
+        "DIVIZA":  "INSPECTOR CHEFE"
+    },
+    {
+        "NO":  "5",
+        "DIVIZA":  "INSPECTOR"
+    },
+    {
+        "NO":  "6",
+        "DIVIZA":  "INSPECTOR ASSISTENTE"
+    },
+    {
+        "NO":  "7",
+        "DIVIZA":  "SARGENTO CHEFE"
+    },
+    {
+        "NO":  "8",
+        "DIVIZA":  "1º SARGENTO"
+    },
+    {
+        "NO":  "9",
+        "DIVIZA":  "SARGENTO"
+    },
+    {
+        "NO":  "10",
+        "DIVIZA":  "AGENTE CHEFE"
+    },
+    {
+        "NO":  "11",
+        "DIVIZA":  "AGENTE PRINCIPAL"
+    },
+    {
+        "NO":  "12",
+        "DIVIZA":  "AGENTE"
+    },
+    {
+        "NO":  "13",
+        "DIVIZA":  "CADETE"
+    }
+]
