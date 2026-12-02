@@ -452,86 +452,6 @@
                     </ul>
                 @endif
 
-                @if(auth()->user()->isSuperAdmin())
-                <!-- Konfigurasaun Master (SuperAdmin De'it) -->
-                <li class="nav-item">
-                    <a class="nav-link {{ request()->routeIs('config.*') ? 'active' : '' }}" data-bs-toggle="collapse" href="#menuKonfigurasaun" role="button" aria-expanded="{{ request()->routeIs('config.*') ? 'true' : 'false' }}">
-                        <i class="bi bi-gear-wide-connected text-warning"></i>
-                        <span>Konfigurasaun Baze</span>
-                        <i class="bi bi-chevron-down ms-auto small"></i>
-                    </a>
-                    <div class="collapse {{ request()->routeIs('config.*') ? 'show' : '' }}" id="menuKonfigurasaun">
-                        <ul class="nav flex-column ms-3 ps-2 border-start border-white-25 small" style="font-size: 0.85rem;">
-                            <li class="nav-item">
-                                <a class="nav-link py-1 {{ request()->routeIs('config.diresaun_geral.*') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.diresaun_geral.index') }}">
-                                    <i class="bi bi-buildings-fill me-2"></i>1. Diresaun Jerál / Gabinete
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link py-1 {{ request()->routeIs('config.diresaun.*') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.diresaun.index') }}">
-                                    <i class="bi bi-diagram-3-fill me-2"></i>2. Diresaun Nasionál
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link py-1 {{ request()->routeIs('config.departamentu.*') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.departamentu.index') }}">
-                                    <i class="bi bi-diagram-2-fill me-2"></i>3. Departamentu
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link py-1 {{ request()->routeIs('config.seccao.*') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.seccao.index') }}">
-                                    <i class="bi bi-folder2-open me-2"></i>4. Secção
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link py-1 {{ request()->routeIs('config.municipio.*') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.municipio.index') }}">
-                                    <i class="bi bi-geo-alt-fill me-2"></i>5. Munisípiu
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link py-1 {{ request()->routeIs('config.posto.*') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.posto.index') }}">
-                                    <i class="bi bi-pin-map-fill me-2"></i>6. Postu Admin.
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link py-1 {{ request()->routeIs('config.suco.*') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.suco.index') }}">
-                                    <i class="bi bi-signpost-split-fill me-2"></i>7. Suku
-                                </a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link py-1 {{ request()->routeIs('config.aldeia.*') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.aldeia.index') }}">
-                                    <i class="bi bi-houses-fill me-2"></i>8. Aldeia
-                                </a>
-                            </li>
-                        </ul>
-                    </div>
-                </li>
-
-                <!-- Master Referénsia Funsionáriu Sub-menu -->
-                <li class="nav-item">
-                    <a class="nav-link {{ request()->routeIs('config.referensia.*') ? 'active' : '' }}" data-bs-toggle="collapse" href="#menuReferensia" role="button" aria-expanded="{{ request()->routeIs('config.referensia.*') ? 'true' : 'false' }}">
-                        <i class="bi bi-sliders2-vertical text-info"></i>
-                        <span>Master Referénsia ({{ count(\App\Models\MasterReferencia::getTiposMeta()) }})</span>
-                        <i class="bi bi-chevron-down ms-auto small"></i>
-                    </a>
-                    <div class="collapse {{ request()->routeIs('config.referensia.*') ? 'show' : '' }}" id="menuReferensia">
-                        <ul class="nav flex-column flex-nowrap ms-3 ps-2 border-start border-white-25 small w-100" style="font-size: 0.82rem;">
-                            @php
-                                $sidebarTipos = \App\Models\MasterReferencia::getTiposMeta();
-                                $activeSubTipo = request()->route('tipo') ?? request()->query('tipo');
-                                $sNum = 1;
-                            @endphp
-                            @foreach($sidebarTipos as $sKey => $sMeta)
-                                <li class="nav-item">
-                                    <a class="nav-link py-1 {{ (request()->routeIs('config.referensia.*') && $activeSubTipo === $sKey) ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.referensia.tipo', $sKey) }}">
-                                        <i class="bi {{ $sMeta['icon'] }} me-2"></i>{{ $sNum++ }}. {{ $sMeta['label'] }}
-                                    </a>
-                                </li>
-                            @endforeach
-                        </ul>
-                    </div>
-                </li>
-                @endif
-
                 <li class="nav-item">
                     <a class="nav-link {{ request()->routeIs('relatorios.*') ? 'active' : '' }}" href="{{ route('relatorios.index') }}">
                         <i class="bi bi-file-earmark-bar-graph-fill"></i>
@@ -948,6 +868,84 @@
                  MÓDULO CENTRALIZED SYSTEM CONTROL PANEL – KONFIGURASAUN
                  ========================================================= -->
             <ul class="nav flex-column mb-2">
+                <!-- Konfigurasaun Master (SuperAdmin De'it) -->
+                <li class="nav-item">
+                    <a class="nav-link {{ request()->routeIs('config.*') ? 'active' : '' }}" data-bs-toggle="collapse" href="#menuKonfigurasaun" role="button" aria-expanded="{{ request()->routeIs('config.*') ? 'true' : 'false' }}">
+                        <i class="bi bi-gear-wide-connected text-warning"></i>
+                        <span>Konfigurasaun Baze</span>
+                        <i class="bi bi-chevron-down ms-auto small"></i>
+                    </a>
+                    <div class="collapse {{ request()->routeIs('config.*') ? 'show' : '' }}" id="menuKonfigurasaun">
+                        <ul class="nav flex-column ms-3 ps-2 border-start border-white-25 small" style="font-size: 0.85rem;">
+                            <li class="nav-item">
+                                <a class="nav-link py-1 {{ request()->routeIs('config.diresaun_geral.*') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.diresaun_geral.index') }}">
+                                    <i class="bi bi-buildings-fill me-2"></i>1. Diresaun Jerál / Gabinete
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link py-1 {{ request()->routeIs('config.diresaun.*') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.diresaun.index') }}">
+                                    <i class="bi bi-diagram-3-fill me-2"></i>2. Diresaun Nasionál
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link py-1 {{ request()->routeIs('config.departamentu.*') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.departamentu.index') }}">
+                                    <i class="bi bi-diagram-2-fill me-2"></i>3. Departamentu
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link py-1 {{ request()->routeIs('config.seccao.*') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.seccao.index') }}">
+                                    <i class="bi bi-folder2-open me-2"></i>4. Secção
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link py-1 {{ request()->routeIs('config.municipio.*') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.municipio.index') }}">
+                                    <i class="bi bi-geo-alt-fill me-2"></i>5. Munisípiu
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link py-1 {{ request()->routeIs('config.posto.*') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.posto.index') }}">
+                                    <i class="bi bi-pin-map-fill me-2"></i>6. Postu Admin.
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link py-1 {{ request()->routeIs('config.suco.*') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.suco.index') }}">
+                                    <i class="bi bi-signpost-split-fill me-2"></i>7. Suku
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link py-1 {{ request()->routeIs('config.aldeia.*') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.aldeia.index') }}">
+                                    <i class="bi bi-houses-fill me-2"></i>8. Aldeia
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+
+                <!-- Master Referénsia Funsionáriu Sub-menu -->
+                <li class="nav-item">
+                    <a class="nav-link {{ request()->routeIs('config.referensia.*') ? 'active' : '' }}" data-bs-toggle="collapse" href="#menuReferensia" role="button" aria-expanded="{{ request()->routeIs('config.referensia.*') ? 'true' : 'false' }}">
+                        <i class="bi bi-sliders2-vertical text-info"></i>
+                        <span>Master Referénsia ({{ count(\App\Models\MasterReferencia::getTiposMeta()) }})</span>
+                        <i class="bi bi-chevron-down ms-auto small"></i>
+                    </a>
+                    <div class="collapse {{ request()->routeIs('config.referensia.*') ? 'show' : '' }}" id="menuReferensia">
+                        <ul class="nav flex-column flex-nowrap ms-3 ps-2 border-start border-white-25 small w-100" style="font-size: 0.82rem;">
+                            @php
+                                $sidebarTipos = \App\Models\MasterReferencia::getTiposMeta();
+                                $activeSubTipo = request()->route('tipo') ?? request()->query('tipo');
+                                $sNum = 1;
+                            @endphp
+                            @foreach($sidebarTipos as $sKey => $sMeta)
+                                <li class="nav-item">
+                                    <a class="nav-link py-1 {{ (request()->routeIs('config.referensia.*') && $activeSubTipo === $sKey) ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('config.referensia.tipo', $sKey) }}">
+                                        <i class="bi {{ $sMeta['icon'] }} me-2"></i>{{ $sNum++ }}. {{ $sMeta['label'] }}
+                                    </a>
+                                </li>
+                            @endforeach
+                        </ul>
+                    </div>
+                </li>
+
                 <li class="nav-item">
                     <a class="nav-link {{ request()->routeIs('konfigurasaun_sistema.*') ? 'active' : '' }}" data-bs-toggle="collapse" href="#menuKonfigurasaunSistema" role="button" aria-expanded="{{ request()->routeIs('konfigurasaun_sistema.*') ? 'true' : 'false' }}">
                         <i class="bi bi-gear-wide-connected text-warning"></i>
