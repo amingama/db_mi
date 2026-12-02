@@ -3,6 +3,24 @@
 @section('title', 'Jestaun Utilizador')
 @section('page_title', 'Jestaun Utilizador & Papél (Roles)')
 
+@push('styles')
+<style>
+    .user-form-modal .modal-dialog {
+        max-width: min(820px, calc(100vw - 1.5rem));
+        margin: 0.75rem auto;
+    }
+    .user-form-modal .modal-dialog-scrollable .modal-content {
+        max-height: calc(100vh - 1.5rem);
+    }
+    @media (max-height: 720px) {
+        .user-form-modal .modal-body {
+            padding-top: 0.65rem !important;
+            padding-bottom: 0.65rem !important;
+        }
+    }
+</style>
+@endpush
+
 @section('content')
 <!-- Roles Information Card -->
 <div class="row g-3 mb-4">
@@ -122,60 +140,54 @@
                         </div>
 
                         <!-- Edit Modal -->
-                        <div class="modal fade" id="editUserModal{{ $u->id }}" tabindex="-1" aria-hidden="true">
-                            <div class="modal-dialog">
-                                <div class="modal-content border-0 shadow text-start">
-                                    <div class="modal-header bg-primary text-white">
-                                        <h6 class="modal-title fw-bold"><i class="bi bi-pencil-square me-2"></i>Edita Konta: {{ $u->name }}</h6>
+                        <div class="modal fade user-form-modal" id="editUserModal{{ $u->id }}" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+                                <form action="{{ route('users.update', $u->id) }}" method="POST" enctype="multipart/form-data" class="modal-content border-0 shadow text-start">
+                                    @csrf
+                                    @method('PUT')
+                                    <div class="modal-header bg-primary text-white py-2 px-3">
+                                        <h6 class="modal-title fw-bold mb-0"><i class="bi bi-pencil-square me-2"></i>Edita Konta: {{ $u->name }}</h6>
                                         <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
                                     </div>
-                                    <form action="{{ route('users.update', $u->id) }}" method="POST" enctype="multipart/form-data">
-                                        @csrf
-                                        @method('PUT')
-                                        <div class="modal-body py-3">
-                                            <div class="mb-3">
-                                                <label class="form-label small fw-bold">Foto Perfil / Avatar</label>
-                                                <div class="d-flex align-items-center gap-3">
-                                                    <img src="{{ $u->avatar_url }}" alt="{{ $u->name }}" class="rounded-circle border" style="width: 48px; height: 48px; object-fit: cover;">
-                                                    <div class="flex-grow-1">
+                                    <div class="modal-body py-3 px-3">
+                                        <div class="row g-2 g-md-3">
+                                            <div class="col-12">
+                                                <div class="d-flex flex-wrap align-items-center gap-3 p-2 rounded-3 border bg-light">
+                                                    <img src="{{ $u->avatar_url }}" alt="{{ $u->name }}" class="rounded-circle border flex-shrink-0" style="width: 46px; height: 46px; object-fit: cover;">
+                                                    <div class="flex-grow-1" style="min-width: 200px;">
+                                                        <label class="form-label small fw-bold mb-1">Foto Perfil / Avatar</label>
                                                         <input type="file" name="avatar" class="form-control form-control-sm" accept="image/*">
-                                                        <small class="text-muted" style="font-size: 0.72rem;">Upload foto foun se hakarak troka.</small>
+                                                        <small class="text-muted d-block mt-1" style="font-size: 0.71rem;">Upload foto foun se hakarak troka.</small>
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="mb-3">
-                                                <label class="form-label small fw-bold">Naran Kompletu *</label>
-                                                <input type="text" name="name" class="form-control" value="{{ $u->name }}" required>
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label small fw-bold mb-1">Naran Kompletu *</label>
+                                                <input type="text" name="name" class="form-control form-control-sm" value="{{ $u->name }}" required>
                                             </div>
-                                            <div class="mb-3">
-                                                <label class="form-label small fw-bold">Naran Utilizador (Username) *</label>
-                                                <input type="text" name="username" class="form-control" value="{{ $u->username }}" required>
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label small fw-bold mb-1">Naran Utilizador (Username) *</label>
+                                                <input type="text" name="username" class="form-control form-control-sm" value="{{ $u->username }}" required>
                                             </div>
-                                            <div class="mb-3">
-                                                <label class="form-label small fw-bold">Email *</label>
-                                                <input type="email" name="email" class="form-control" value="{{ $u->email }}" required>
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label small fw-bold mb-1">Email *</label>
+                                                <input type="email" name="email" class="form-control form-control-sm" value="{{ $u->email }}" required>
                                             </div>
-                                            <div class="mb-3">
-                                                <label class="form-label small fw-bold">Password Foun (Husik mamuk se la troka)</label>
-                                                <input type="password" name="password" class="form-control" placeholder="••••••••">
+                                            <div class="col-12 col-md-6">
+                                                <label class="form-label small fw-bold mb-1">Password Foun (Husik mamuk se la troka)</label>
+                                                <input type="password" name="password" class="form-control form-control-sm" placeholder="••••••••">
                                             </div>
-                                            <div class="mb-3">
-                                                <label class="form-label small fw-bold">Papél / Nível Acessu *</label>
-                                                <select name="role" class="form-select" data-role-select required>
+                                            <div class="col-12 col-md-4">
+                                                <label class="form-label small fw-bold mb-1">Papél / Nível Acessu *</label>
+                                                <select name="role" class="form-select form-select-sm" data-role-select required>
                                                     <option value="superadmin" {{ $u->role === 'superadmin' ? 'selected' : '' }}>Super Admin (Acessu Totál)</option>
                                                     <option value="admin" {{ $u->role === 'admin' ? 'selected' : '' }}>Admin (Administrador DNRH)</option>
                                                     <option value="user" {{ $u->role === 'user' ? 'selected' : '' }}>User (Utilizador Konsulta)</option>
                                                 </select>
                                             </div>
-                                            @include('users.partials.admin_diresaun_fields', [
-                                                'selectedRole' => $u->role,
-                                                'selectedDg' => $u->diresaun_geral,
-                                                'selectedDn' => $u->diresaun_nacional,
-                                                'diresoensGerais' => $diresoensGerais,
-                                            ])
-                                            <div class="mb-3">
-                                                <label class="form-label small fw-bold">Ligasaun Númeru ID Funsionáriu</label>
-                                                <select name="employee_id" class="form-select">
+                                            <div class="col-12 col-md-5">
+                                                <label class="form-label small fw-bold mb-1">Ligasaun Númeru ID Funsionáriu</label>
+                                                <select name="employee_id" class="form-select form-select-sm">
                                                     <option value="">-- La iha ligasaun --</option>
                                                     @foreach($funcionarios as $fn)
                                                         <option value="{{ $fn->numero_id }}" {{ $u->employee_id === $fn->numero_id ? 'selected' : '' }}>
@@ -184,20 +196,26 @@
                                                     @endforeach
                                                 </select>
                                             </div>
-                                            <div class="mb-3">
-                                                <label class="form-label small fw-bold">Status Konta *</label>
-                                                <select name="status" class="form-select" required>
+                                            <div class="col-12 col-md-3">
+                                                <label class="form-label small fw-bold mb-1">Status Konta *</label>
+                                                <select name="status" class="form-select form-select-sm" required>
                                                     <option value="Ativu" {{ $u->status === 'Ativu' ? 'selected' : '' }}>Ativu</option>
                                                     <option value="Inativu" {{ $u->status === 'Inativu' ? 'selected' : '' }}>Inativu (La bele login)</option>
                                                 </select>
                                             </div>
+                                            @include('users.partials.admin_diresaun_fields', [
+                                                'selectedRole' => $u->role,
+                                                'selectedDg' => $u->diresaun_geral,
+                                                'selectedDn' => $u->diresaun_nacional,
+                                                'diresoensGerais' => $diresoensGerais,
+                                            ])
                                         </div>
-                                        <div class="modal-footer bg-light">
-                                            <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Kansela</button>
-                                            <button type="submit" class="btn btn-primary btn-sm"><i class="bi bi-save me-1"></i>Atualiza Konta</button>
-                                        </div>
-                                    </form>
-                                </div>
+                                    </div>
+                                    <div class="modal-footer bg-light py-2 px-3">
+                                        <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Kansela</button>
+                                        <button type="submit" class="btn btn-primary btn-sm"><i class="bi bi-save me-1"></i>Atualiza Konta</button>
+                                    </div>
+                                </form>
                             </div>
                         </div>
 
@@ -352,53 +370,47 @@
 </div>
 
 <!-- Modal Create New User -->
-<div class="modal fade" id="newUserModal" tabindex="-1" aria-hidden="true">
-    <div class="modal-dialog">
-        <div class="modal-content border-0 shadow">
-            <div class="modal-header bg-primary text-white">
-                <h6 class="modal-title fw-bold"><i class="bi bi-person-plus-fill me-2"></i>Kria Utilizador Foun</h6>
+<div class="modal fade user-form-modal" id="newUserModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <form action="{{ route('users.store') }}" method="POST" enctype="multipart/form-data" class="modal-content border-0 shadow text-start">
+            @csrf
+            <div class="modal-header bg-primary text-white py-2 px-3">
+                <h6 class="modal-title fw-bold mb-0"><i class="bi bi-person-plus-fill me-2"></i>Kria Utilizador Foun</h6>
                 <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
             </div>
-            <form action="{{ route('users.store') }}" method="POST" enctype="multipart/form-data">
-                @csrf
-                <div class="modal-body py-3">
-                    <div class="mb-3">
-                        <label class="form-label small fw-bold">Foto Perfil / Avatar (Opsiunál)</label>
-                        <input type="file" name="avatar" class="form-control" accept="image/*">
+            <div class="modal-body py-3 px-3">
+                <div class="row g-2 g-md-3">
+                    <div class="col-12">
+                        <label class="form-label small fw-bold mb-1">Foto Perfil / Avatar (Opsiunál)</label>
+                        <input type="file" name="avatar" class="form-control form-control-sm" accept="image/*">
                     </div>
-                    <div class="mb-3">
-                        <label class="form-label small fw-bold">Naran Kompletu *</label>
-                        <input type="text" name="name" class="form-control" placeholder="Ex: Benjamin Gama" required>
+                    <div class="col-12 col-md-6">
+                        <label class="form-label small fw-bold mb-1">Naran Kompletu *</label>
+                        <input type="text" name="name" class="form-control form-control-sm" placeholder="Ex: Benjamin Gama" required>
                     </div>
-                    <div class="mb-3">
-                        <label class="form-label small fw-bold">Naran Utilizador (Username) *</label>
-                        <input type="text" name="username" class="form-control" placeholder="Ex: benjamini" required>
+                    <div class="col-12 col-md-6">
+                        <label class="form-label small fw-bold mb-1">Naran Utilizador (Username) *</label>
+                        <input type="text" name="username" class="form-control form-control-sm" placeholder="Ex: benjamini" required>
                     </div>
-                    <div class="mb-3">
-                        <label class="form-label small fw-bold">Email *</label>
-                        <input type="email" name="email" class="form-control" placeholder="Ex: benjamin@mi.gov.tl" required>
+                    <div class="col-12 col-md-6">
+                        <label class="form-label small fw-bold mb-1">Email *</label>
+                        <input type="email" name="email" class="form-control form-control-sm" placeholder="Ex: benjamin@mi.gov.tl" required>
                     </div>
-                    <div class="mb-3">
-                        <label class="form-label small fw-bold">Password Inicial *</label>
-                        <input type="password" name="password" class="form-control" placeholder="Pelomenus karater 6" required>
+                    <div class="col-12 col-md-6">
+                        <label class="form-label small fw-bold mb-1">Password Inicial *</label>
+                        <input type="password" name="password" class="form-control form-control-sm" placeholder="Pelomenus karáter 12" required>
                     </div>
-                    <div class="mb-3">
-                        <label class="form-label small fw-bold">Papél / Nível Acessu *</label>
-                        <select name="role" class="form-select" data-role-select required>
+                    <div class="col-12 col-md-4">
+                        <label class="form-label small fw-bold mb-1">Papél / Nível Acessu *</label>
+                        <select name="role" class="form-select form-select-sm" data-role-select required>
                             <option value="user" selected>User (Utilizador Konsulta - Read-Only)</option>
                             <option value="admin">Admin (Administrador DNRH - Kria & Edita)</option>
                             <option value="superadmin">Super Admin (Acessu Totál & Konfigurasaun)</option>
                         </select>
                     </div>
-                    @include('users.partials.admin_diresaun_fields', [
-                        'selectedRole' => 'user',
-                        'selectedDg' => '',
-                        'selectedDn' => '',
-                        'diresoensGerais' => $diresoensGerais,
-                    ])
-                    <div class="mb-3">
-                        <label class="form-label small fw-bold">Ligasaun Númeru ID Funsionáriu</label>
-                        <select name="employee_id" class="form-select">
+                    <div class="col-12 col-md-5">
+                        <label class="form-label small fw-bold mb-1">Ligasaun Númeru ID Funsionáriu</label>
+                        <select name="employee_id" class="form-select form-select-sm">
                             <option value="">-- La iha ligasaun --</option>
                             @foreach($funcionarios as $fn)
                                 <option value="{{ $fn->numero_id }}">
@@ -407,20 +419,26 @@
                             @endforeach
                         </select>
                     </div>
-                    <div class="mb-3">
-                        <label class="form-label small fw-bold">Status Konta *</label>
-                        <select name="status" class="form-select" required>
+                    <div class="col-12 col-md-3">
+                        <label class="form-label small fw-bold mb-1">Status Konta *</label>
+                        <select name="status" class="form-select form-select-sm" required>
                             <option value="Ativu" selected>Ativu</option>
                             <option value="Inativu">Inativu</option>
                         </select>
                     </div>
+                    @include('users.partials.admin_diresaun_fields', [
+                        'selectedRole' => 'user',
+                        'selectedDg' => '',
+                        'selectedDn' => '',
+                        'diresoensGerais' => $diresoensGerais,
+                    ])
                 </div>
-                <div class="modal-footer bg-light">
-                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Kansela</button>
-                    <button type="submit" class="btn btn-primary btn-sm"><i class="bi bi-save me-1"></i>Kria Konta</button>
-                </div>
-            </form>
-        </div>
+            </div>
+            <div class="modal-footer bg-light py-2 px-3">
+                <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Kansela</button>
+                <button type="submit" class="btn btn-primary btn-sm"><i class="bi bi-save me-1"></i>Kria Konta</button>
+            </div>
+        </form>
     </div>
 </div>
 @endsection
