@@ -291,6 +291,13 @@
                 @endif
 
                 <li class="nav-item">
+                    <a class="nav-link {{ request()->routeIs('relatorios.*') ? 'active' : '' }}" href="{{ route('relatorios.index') }}">
+                        <i class="bi bi-file-earmark-bar-graph-fill"></i>
+                        <span>Relatóriu & Esporta</span>
+                    </a>
+                </li>
+
+                <li class="nav-item">
                     <a class="nav-link {{ request()->routeIs('estrutura.*') ? 'active' : '' }}" href="{{ route('estrutura.index') }}">
                         <i class="bi bi-diagram-3-fill text-warning"></i>
                         <span>Estrutura Organizasaun</span>
@@ -451,13 +458,6 @@
                         </li>
                     </ul>
                 @endif
-
-                <li class="nav-item">
-                    <a class="nav-link {{ request()->routeIs('relatorios.*') ? 'active' : '' }}" href="{{ route('relatorios.index') }}">
-                        <i class="bi bi-file-earmark-bar-graph-fill"></i>
-                        <span>Relatóriu & Esporta</span>
-                    </a>
-                </li>
             </ul>
 
             <!-- =========================================================
