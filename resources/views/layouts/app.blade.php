@@ -296,33 +296,6 @@
                         <span>Estrutura Organizasaun</span>
                     </a>
                 </li>
-                <li class="nav-item">
-                    <a class="nav-link {{ request()->routeIs('loron_moris.*') || request()->routeIs('aniversarios.*') ? 'active' : '' }}" href="{{ route('loron_moris.index') }}">
-                        <i class="bi bi-cake2-fill text-warning"></i>
-                        <span>Loron Moris Funsionáriu</span>
-                        @if(!empty($aniversariosOhinCount) && $aniversariosOhinCount > 0)
-                            <span class="badge rounded-pill bg-danger ms-auto fw-bold">{{ $aniversariosOhinCount }}</span>
-                        @endif
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link {{ request()->routeIs('mensajen.*') ? 'active' : '' }}" href="{{ route('mensajen.index') }}">
-                        <i class="bi bi-chat-dots-fill text-success"></i>
-                        <span>Mensajen Internu</span>
-                        @if(!empty($totalUnreadMessagesCount) && $totalUnreadMessagesCount > 0)
-                            <span class="badge rounded-pill bg-danger ms-auto fw-bold" id="sidebar-unread-badge">{{ $totalUnreadMessagesCount }}</span>
-                        @endif
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link {{ request()->routeIs('papan_informasaun.*') ? 'active' : '' }}" href="{{ route('papan_informasaun.index') }}">
-                        <i class="bi bi-megaphone-fill text-warning"></i>
-                        <span>Papan Informasaun</span>
-                        @if(!empty($totalUnreadNoticesCount) && $totalUnreadNoticesCount > 0)
-                            <span class="badge rounded-pill bg-danger ms-auto fw-bold" id="sidebar-notice-badge">{{ $totalUnreadNoticesCount }}</span>
-                        @endif
-                    </a>
-                </li>
 
                 <!-- =========================================================
                      MÓDULO ABSÉNSIA DIJITÁL (MOVE BA PAINÉL PRINSIPÁL)
@@ -438,6 +411,34 @@
                     </div>
                 </li>
                 @endif
+
+                <li class="nav-item">
+                    <a class="nav-link {{ request()->routeIs('mensajen.*') ? 'active' : '' }}" href="{{ route('mensajen.index') }}">
+                        <i class="bi bi-chat-dots-fill text-success"></i>
+                        <span>Mensajen Internu</span>
+                        @if(!empty($totalUnreadMessagesCount) && $totalUnreadMessagesCount > 0)
+                            <span class="badge rounded-pill bg-danger ms-auto fw-bold" id="sidebar-unread-badge">{{ $totalUnreadMessagesCount }}</span>
+                        @endif
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link {{ request()->routeIs('papan_informasaun.*') ? 'active' : '' }}" href="{{ route('papan_informasaun.index') }}">
+                        <i class="bi bi-megaphone-fill text-warning"></i>
+                        <span>Quadro Avizo Digital</span>
+                        @if(!empty($totalUnreadNoticesCount) && $totalUnreadNoticesCount > 0)
+                            <span class="badge rounded-pill bg-danger ms-auto fw-bold" id="sidebar-notice-badge">{{ $totalUnreadNoticesCount }}</span>
+                        @endif
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link {{ request()->routeIs('loron_moris.*') || request()->routeIs('aniversarios.*') ? 'active' : '' }}" href="{{ route('loron_moris.index') }}">
+                        <i class="bi bi-cake2-fill text-warning"></i>
+                        <span>Loron Moris Funsionáriu</span>
+                        @if(!empty($aniversariosOhinCount) && $aniversariosOhinCount > 0)
+                            <span class="badge rounded-pill bg-danger ms-auto fw-bold">{{ $aniversariosOhinCount }}</span>
+                        @endif
+                    </a>
+                </li>
 
                 @if(!auth()->user()->isSuperAdmin() && (auth()->user()->isAdmin() || auth()->user()->isUser()))
                     <div class="px-3 pb-2 text-uppercase text-white-50 small fw-bold" style="font-size: 0.72rem; letter-spacing: 0.8px;">Definisaun Konta</div>
