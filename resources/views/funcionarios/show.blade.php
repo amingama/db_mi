@@ -268,6 +268,11 @@
                 </button>
             </li>
             <li class="nav-item">
+                <button class="nav-link py-2 px-3 fw-semibold text-nowrap" id="id_card-tab" data-bs-toggle="tab" data-bs-target="#id_card" type="button" role="tab">
+                    <i class="bi bi-person-vcard-fill me-1"></i>17. ID Card ({{ $funcionario->idCards->count() }})
+                </button>
+            </li>
+            <li class="nav-item">
                 <button class="nav-link py-2 px-3 fw-semibold text-nowrap" id="formacao-tab" data-bs-toggle="tab" data-bs-target="#formacao" type="button" role="tab">
                     <i class="bi bi-mortarboard-fill me-1"></i>Formasaun ({{ $funcionario->cursosFormacoes->count() }})
                 </button>
@@ -438,7 +443,11 @@
                         <div class="row g-3">
                             <div class="col-12 col-sm-6 col-md-3">
                                 <span class="text-muted small d-block">Klasifikasaun Servisu:</span>
-                                <strong class="text-primary"><i class="bi bi-tag me-1"></i>{{ $funcionario->klasifikasaun_servisu ?? ($funcionario->categoria ?? 'Carreira Geral') }}</strong>
+                                <strong class="text-primary d-block"><i class="bi bi-tag me-1"></i>{{ $funcionario->klasifikasaun_servisu ?? ($funcionario->categoria ?? 'Carreira Geral') }}</strong>
+                                <span class="text-muted small d-block mt-1">Data Valido (ID Card):</span>
+                                <strong class="text-dark"><i class="bi bi-calendar2-check text-primary me-1"></i>{{ $funcionario->data_valido ? $funcionario->data_valido->format('d/m/Y') : '-' }}</strong>
+                                <span class="text-muted small d-block mt-1">Data Emmisaun (ID Card):</span>
+                                <strong class="text-dark"><i class="bi bi-calendar-plus text-success me-1"></i>{{ $funcionario->data_emmisaun ? $funcionario->data_emmisaun->format('d/m/Y') : '-' }}</strong>
                             </div>
                             <div class="col-12 col-sm-6 col-md-3">
                                 <span class="text-muted small d-block">Kargo Actual:</span>
@@ -468,8 +477,12 @@
                                 @endif
                             </div>
                             <div class="col-12 col-sm-6 col-md-3">
-                                <span class="text-muted small d-block">Data Hahú Servisu:</span>
+                                <span class="text-muted small d-block">Data Komesa Servisu:</span>
                                 <strong><i class="bi bi-calendar-check text-success me-1"></i>{{ $funcionario->data_comesa_servisu ? $funcionario->data_comesa_servisu->format('d/m/Y') : '-' }}</strong>
+                            </div>
+                            <div class="col-12 col-sm-6 col-md-3">
+                                <span class="text-muted small d-block">Data Remata Servisu:</span>
+                                <strong><i class="bi bi-calendar-x text-danger me-1"></i>{{ $funcionario->data_remata_servisu ? $funcionario->data_remata_servisu->format('d/m/Y') : '-' }}</strong>
                             </div>
                             <div class="col-12 col-sm-6 col-md-3">
                                 <span class="text-muted small d-block">Durasaun / Tinan Servisu:</span>
@@ -664,6 +677,11 @@
             <!-- Tab 17: Pai ho Mae -->
             <div class="tab-pane fade" id="pai_ho_mae" role="tabpanel">
                 @include('funcionarios.subforms.pai_ho_mae')
+            </div>
+
+            <!-- Tab 18: ID Card Subform (Sincronizado ho Sistema Jerasaun ID Card) -->
+            <div class="tab-pane fade" id="id_card" role="tabpanel">
+                @include('id_card.partials.subform_panel', ['funcionario' => $funcionario, 'subformContext' => 'funcionario_show'])
             </div>
 
             <!-- Formasaun -->

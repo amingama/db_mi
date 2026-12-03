@@ -20,12 +20,15 @@ class Funcionario extends Model
         'data_nomeacao' => 'date',
         'data_comesa_servisu' => 'date',
         'data_remata_servisu' => 'date',
+        'data_emmisaun' => 'date',
+        'data_valido' => 'date',
         'idade' => 'integer',
         'idade_ikus' => 'integer',
         'alturas' => 'integer',
         'tinan_servisu' => 'integer',
         'vencimento_salario' => 'decimal:2',
         'vencimento_cargo' => 'decimal:2',
+        'vencimento_manual' => 'decimal:2',
         'subsidio_transporte' => 'decimal:2',
         'subsidio_alimentacao' => 'decimal:2',
         'subsidio_fenlae' => 'decimal:2',
@@ -350,6 +353,21 @@ class Funcionario extends Model
     public function pais()
     {
         return $this->hasMany(FuncionarioPai::class, 'funcionario_id', 'numero_id');
+    }
+
+    public function idCards()
+    {
+        return $this->hasMany(FuncionarioIdCard::class, 'funcionario_id', 'numero_id')->orderByDesc('id');
+    }
+
+    public function kontratus()
+    {
+        return $this->hasMany(KontratuFunsionariu::class, 'funsionariu_id', 'id')->orderByDesc('id');
+    }
+
+    public function ferias()
+    {
+        return $this->hasMany(MapaFerias::class, 'funsionariu_id', 'id')->orderByDesc('loron_hahu');
     }
 
     public function getDepartamentuAttribute()

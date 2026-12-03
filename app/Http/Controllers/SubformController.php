@@ -22,6 +22,7 @@ use App\Models\FuncionarioLicenca;
 use App\Models\FuncionarioPai;
 use App\Models\CursoFormacao;
 use App\Models\ArquivoEletronico;
+use App\Models\FuncionarioIdCard;
 use App\Models\SystemAuditLog;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schema;
@@ -49,6 +50,7 @@ class SubformController extends Controller
             'pai_ho_mae' => [FuncionarioPai::class, 'funcionario_pais'],
             'formacao' => [CursoFormacao::class, 'cursos_formacoes'],
             'arquivo' => [ArquivoEletronico::class, 'arquivos_eletronicos'],
+            'id_card' => [FuncionarioIdCard::class, 'funcionario_id_cards'],
             default => null,
         };
     }
@@ -121,6 +123,10 @@ class SubformController extends Controller
         unset($data['arquivo_file']);
 
         $created = $modelClass::create($data);
+
+        if ($type === 'id_card') {
+            FuncionarioIdCard::syncDatesToFuncionario($funcionario);
+        }
 
         SystemAuditLog::record("Kria Subform ({$type})", 'funcionarios', null, ['funcionario_id' => $funcionario->id, 'record_id' => $created->id]);
 
@@ -198,6 +204,10 @@ class SubformController extends Controller
 
         $record->update($data);
 
+        if ($type === 'id_card') {
+            FuncionarioIdCard::syncDatesToFuncionario($funcionario);
+        }
+
         SystemAuditLog::record("Atualiza Subform ({$type})", 'funcionarios', null, ['funcionario_id' => $funcionario->id, 'record_id' => $record->id]);
 
         return redirect()->route('funcionarios.show', ['id' => $funcionario->id, 'tab' => $type])
@@ -223,6 +233,10 @@ class SubformController extends Controller
             ->where('funcionario_id', $funcionario->numero_id)
             ->firstOrFail();
         $record->delete();
+
+        if ($type === 'id_card') {
+            FuncionarioIdCard::syncDatesToFuncionario($funcionario);
+        }
 
         SystemAuditLog::record("Hamos Subform ({$type})", 'funcionarios', ['funcionario_id' => $funcionario->id, 'record_id' => $recordId], null);
 

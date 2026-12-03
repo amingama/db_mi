@@ -190,7 +190,8 @@
             </div>
             <div class="col-12 col-md-2">
                 <label class="form-label small fw-bold">Jéneru *</label>
-                <select name="sexo" class="form-select" required>
+                <select name="sexo" class="form-select @error('sexo') is-invalid @enderror" required>
+                    <option value="">-- Hili Jéneru --</option>
                     @php $jList = $jeneruItems ?? ($jeneruOptions ?? ['MANE', 'FETO']); @endphp
                     @foreach($jList as $j)
                         @php
@@ -236,6 +237,7 @@
             <div class="col-12 col-md-3">
                 <label class="form-label small fw-bold"><i class="bi bi-flag-fill text-danger me-1"></i>Nasionálidade</label>
                 <select name="nacionalidade" id="nacionalidade" class="form-select @error('nacionalidade') is-invalid @enderror">
+                    <option value="">-- Hili Nasionálidade --</option>
                     @php
                         $nasList = \App\Models\MasterReferencia::where('tipo', 'nacionalidade')
                             ->where('status', 'Ativu')
@@ -256,7 +258,7 @@
                         @php
                             $val = is_array($nas) ? $nas['valor'] : (is_object($nas) ? $nas->valor : $nas);
                         @endphp
-                        <option value="{{ $val }}" {{ old('nacionalidade', $funcionario->nacionalidade ?? 'Timorense') == $val ? 'selected' : '' }}>{{ $val }}</option>
+                        <option value="{{ $val }}" {{ old('nacionalidade', $funcionario->nacionalidade) == $val ? 'selected' : '' }}>{{ $val }}</option>
                     @endforeach
                 </select>
                 @error('nacionalidade')
@@ -267,6 +269,7 @@
             <div class="col-12 col-md-2">
                 <label class="form-label small fw-bold">Estadu Sivíl</label>
                 <select name="estado_civil" class="form-select">
+                    <option value="">-- Hili Estadu Sivíl --</option>
                     @php $ecList = $estadoCivilItems ?? ($estadoCivilOptions ?? ['Solteiru', 'Kazadu', 'Divorsiadu', 'Viúvu']); @endphp
                     @foreach($ecList as $ec)
                         @php
@@ -281,6 +284,7 @@
             <div class="col-12 col-md-3">
                 <label class="form-label small fw-bold">Relijiaun</label>
                 <select name="religiao" class="form-select">
+                    <option value="">-- Hili Relijiaun --</option>
                     @php $relList = $religiaoOptions ?? ['Katolika', 'Protestante', 'Islam', 'Hindu', 'Budista', 'Seluk']; @endphp
                     @foreach($relList as $rel)
                         <option value="{{ $rel }}" {{ old('religiao', $funcionario->religiao) == $rel ? 'selected' : '' }}>{{ $rel }}</option>
@@ -291,9 +295,10 @@
             <div class="col-12 col-md-2">
                 <label class="form-label small fw-bold"><i class="bi bi-droplet-fill text-danger me-1"></i>Grupu Sanguíneu</label>
                 <select name="grupo_sanguineo" class="form-select">
+                    <option value="">-- Hili Grupu Sanguíneu --</option>
                     @php $gsList = $grupoSanguineoOptions ?? ['O+', 'A+', 'B+', 'AB+', 'O-', 'A-', 'B-', 'AB-']; @endphp
                     @foreach($gsList as $gs)
-                        <option value="{{ $gs }}" {{ old('grupo_sanguineo', $funcionario->grupo_sanguineo ?? 'O+') == $gs ? 'selected' : '' }}>{{ $gs }}</option>
+                        <option value="{{ $gs }}" {{ old('grupo_sanguineo', $funcionario->grupo_sanguineo) == $gs ? 'selected' : '' }}>{{ $gs }}</option>
                     @endforeach
                 </select>
             </div>
@@ -443,7 +448,7 @@
                         <div class="col-12 col-sm-6 col-md-3">
                             <label class="form-label small text-muted mb-1">Munisípiu Hela</label>
                             <select name="municipio_hela" id="hela_municipio" class="form-select form-select-sm">
-                                <option value="">-- Hili Munisípiu --</option>
+                                <option value="">-- Hili Munisípiu Hela --</option>
                                 @foreach(array_keys($geoTree ?? []) as $hMun)
                                     <option value="{{ $hMun }}" {{ $curHelaMun === strtoupper($hMun) ? 'selected' : '' }}>{{ $hMun }}</option>
                                 @endforeach
@@ -503,9 +508,10 @@
             </div>
             <div class="col-12 col-md-2">
                 <label class="form-label small fw-bold"><i class="bi bi-bank2 text-primary me-1"></i>Banku *</label>
-                <select name="banco" class="form-select">
+                <select name="banco" class="form-select" required>
+                    <option value="">-- Hili Banku --</option>
                     @php 
-                        $currentBank = old('banco', $funcionario->banco ?? 'BNU Timor'); 
+                        $currentBank = old('banco', $funcionario->banco); 
                         $bankList = $bancoOptions ?? ['BNU Timor', 'Mandiri Dili', 'BNCTL', 'BRI Timor-Leste', 'Telemor Mosan', 'Seluk'];
                         if (!empty($currentBank) && !in_array($currentBank, $bankList)) {
                             $bankList[] = $currentBank;
@@ -568,21 +574,24 @@
         <div class="row g-3 mb-4">
             <div class="col-12 col-md-3">
                 <label class="form-label small fw-bold"><i class="bi bi-building-fill text-primary me-1"></i>Fatin Servisu *</label>
-                <select name="fatin_servisu" id="fatin_servisu_select" class="form-select">
+                <select name="fatin_servisu" id="fatin_servisu_select" class="form-select" required>
+                    <option value="">-- Hili Fatin Servisu --</option>
                     @php 
-                        $rawFatin = old('fatin_servisu', $funcionario->fatin_servisu ?? 'Nasionál'); 
+                        $rawFatin = old('fatin_servisu', $funcionario->fatin_servisu ?? ''); 
+                        $isNac = in_array(strtolower((string)$rawFatin), ['nasionál', 'nasional']);
                         $isMun = in_array(strtolower((string)$rawFatin), ['munisípiu', 'munisipiu', 'municipio']);
                     @endphp
-                    <option value="Nasionál" {{ !$isMun ? 'selected' : '' }}>Nasionál</option>
+                    <option value="Nasionál" {{ $isNac ? 'selected' : '' }}>Nasionál</option>
                     <option value="Munisípiu" {{ $isMun ? 'selected' : '' }}>Munisípiu</option>
                 </select>
             </div>
 
             <div class="col-12 col-md-3">
                 <label class="form-label small fw-bold"><i class="bi bi-geo-alt-fill text-danger me-1"></i>Munisípiu Servisu *</label>
-                <select name="distrito_servisu" id="distrito_servisu_select" class="form-select">
+                <select name="distrito_servisu" id="distrito_servisu_select" class="form-select" required>
+                    <option value="">-- Hili Munisípiu Servisu --</option>
                     @php 
-                        $currentMun = old('distrito_servisu', $funcionario->distrito_servisu ?? 'Díli'); 
+                        $currentMun = old('distrito_servisu', $funcionario->distrito_servisu ?? ''); 
                     @endphp
                     @foreach(['Díli', 'Aileu', 'Ainaro', 'Baucau', 'Bobonaro', 'Covalima', 'Ermera', 'Lautém', 'Liquiçá', 'Manatuto', 'Manufahi', 'Oé-Cusse (RAEOA)', 'Viqueque', 'Atauro'] as $mun)
                         <option value="{{ $mun }}" {{ (strcasecmp((string)$currentMun, (string)$mun) === 0 || ($currentMun == 'Dili' && $mun == 'Díli')) ? 'selected' : '' }}>{{ $mun }}</option>
@@ -823,12 +832,12 @@
                 @enderror
             </div>
 
-            <!-- Kolokasaun Guarda (Kampu Adisionál kuandu Departamentu = Departamento Operacional & Kargo Actual = Guarda) -->
+            <!-- Kolokasaun Guarda (Kampu Adisionál kuandu Kargo Actual = Guarda) -->
             <div class="col-12" id="container_colocacao_guarda" style="display: none;">
                 <div class="p-3 rounded-3 border border-primary bg-primary bg-opacity-10 shadow-sm mb-2">
                     <div class="d-flex align-items-center mb-2">
                         <i class="bi bi-shield-shaded text-primary me-2 fs-5"></i>
-                        <span class="fw-bold small text-primary text-uppercase">Informasaun Kolokasaun Guarda (Departamento Operacional)</span>
+                        <span class="fw-bold small text-primary text-uppercase">Informasaun Kolokasaun Guarda</span>
                     </div>
                     <div class="row g-2">
                         <!-- 1. Kategoria Kolokasaun -->
@@ -886,8 +895,9 @@
             <div class="col-12 col-md-4">
                 <label class="form-label small fw-bold"><i class="bi bi-tags-fill text-primary me-1"></i>Klasifikasaun Servisu</label>
                 <select name="klasifikasaun_servisu" id="klasifikasaun_servisu" class="form-select">
+                    <option value="">-- Hili Klasifikasaun Servisu --</option>
                     @php 
-                        $currentKlas = old('klasifikasaun_servisu', $funcionario->klasifikasaun_servisu ?? ($funcionario->categoria ?? 'Funsionáriu Públiku'));
+                        $currentKlas = old('klasifikasaun_servisu', $funcionario->klasifikasaun_servisu ?? ($funcionario->categoria ?? ''));
                         $ksDefaults = ['Funsionáriu Públiku', 'Lateral Entry', 'Apontamento Polítiku', 'Ajente Administrasaun Públika', 'Bens de Servisu', 'Assessor Nasional', 'Termu Sértu', 'Assesor Internasional', 'Seluk'];
                         $ksList = $klasifikasaunServisuOptions ?? $ksDefaults;
                         if (!empty($currentKlas) && !in_array($currentKlas, $ksList)) {
@@ -899,11 +909,17 @@
                     @endforeach
                 </select>
                 <small class="text-muted" style="font-size: 0.72rem;">Kategoria servisu funsionáriu.</small>
+                <div class="mt-2 pt-2 border-top">
+                    <label for="data_valido" class="form-label small fw-bold mb-1"><i class="bi bi-calendar2-check text-primary me-1"></i>Data Valido</label>
+                    <input type="date" name="data_valido" id="data_valido" class="form-control form-control-sm" value="{{ old('data_valido', $funcionario->data_valido ? $funcionario->data_valido->format('Y-m-d') : '') }}">
+                    <small class="text-muted" style="font-size: 0.71rem;">Data válidu ba ID Card / Kontratu (DD/MM/YYYY).</small>
+                </div>
             </div>
 
             <div class="col-12 col-md-4">
                 <label class="form-label small fw-bold">Relasaun Jurídiku *</label>
                 <select name="relasaun_juridiku" class="form-select" required>
+                    <option value="">-- Hili Relasaun Jurídiku * --</option>
                     @php 
                         $currentRj = old('relasaun_juridiku', $funcionario->relasaun_juridiku);
                         $rjDefaults = ['Permanente', 'Contrato de Trabalho', 'Nomeação Política', 'Comissão de Serviço', 'Requisitado', 'Regime Especial', 'Seluk'];
@@ -918,14 +934,15 @@
                 </select>
             </div>
 
-            <div class="col-12 col-md-4 {{ old('status_servisu', $funcionario->status_servisu ?? 'Ativu') === 'Falecidu' ? 'border border-danger p-2 rounded-3 bg-danger bg-opacity-10' : '' }}" id="box_status_servisu">
-                <label class="form-label small fw-bold {{ old('status_servisu', $funcionario->status_servisu ?? 'Ativu') === 'Falecidu' ? 'text-danger fw-bold' : '' }}" id="label_status_servisu">
+            <div class="col-12 col-md-4 {{ old('status_servisu', $funcionario->status_servisu ?? '') === 'Falecidu' ? 'border border-danger p-2 rounded-3 bg-danger bg-opacity-10' : '' }}" id="box_status_servisu">
+                <label class="form-label small fw-bold {{ old('status_servisu', $funcionario->status_servisu ?? '') === 'Falecidu' ? 'text-danger fw-bold' : '' }}" id="label_status_servisu">
                     <i class="bi bi-person-check-fill text-success me-1"></i>Status Servisu *
-                    <span id="badge_falecidu_indicator" class="badge bg-danger ms-2 {{ old('status_servisu', $funcionario->status_servisu ?? 'Ativu') === 'Falecidu' ? '' : 'd-none' }}"><i class="bi bi-flower1 me-1"></i>Falecidu</span>
+                    <span id="badge_falecidu_indicator" class="badge bg-danger ms-2 {{ old('status_servisu', $funcionario->status_servisu ?? '') === 'Falecidu' ? '' : 'd-none' }}"><i class="bi bi-flower1 me-1"></i>Falecidu</span>
                 </label>
-                <select name="status_servisu" id="status_servisu" class="form-select {{ old('status_servisu', $funcionario->status_servisu ?? 'Ativu') === 'Falecidu' ? 'bg-danger text-white border-danger fw-bold' : '' }}" required onchange="window.handleStatusServisuChange ? window.handleStatusServisuChange(this) : null" style="{{ old('status_servisu', $funcionario->status_servisu ?? 'Ativu') === 'Falecidu' ? 'background-color: #dc3545; color: #ffffff;' : '' }}">
+                <select name="status_servisu" id="status_servisu" class="form-select {{ old('status_servisu', $funcionario->status_servisu ?? '') === 'Falecidu' ? 'bg-danger text-white border-danger fw-bold' : '' }}" required onchange="window.handleStatusServisuChange ? window.handleStatusServisuChange(this) : null" style="{{ old('status_servisu', $funcionario->status_servisu ?? '') === 'Falecidu' ? 'background-color: #dc3545; color: #ffffff;' : '' }}">
+                    <option value="">-- Hili Status Servisu * --</option>
                     @php 
-                        $currentStat = old('status_servisu', $funcionario->status_servisu ?? 'Ativu');
+                        $currentStat = old('status_servisu', $funcionario->status_servisu ?? '');
                         $statDefaults = [
                             ['valor' => 'Ativu', 'descricao' => 'Ativu (Em Funções)', 'codigo' => 'SS001'],
                             ['valor' => 'Lisensa', 'descricao' => 'Lisensa (Em Licença)', 'codigo' => 'SS002'],
@@ -1042,8 +1059,15 @@
             </div>
 
             <div class="col-12 col-md-3">
-                <label class="form-label small fw-bold"><i class="bi bi-calendar-check text-success me-1"></i>Data Hahú Servisu</label>
+                <label for="data_comesa_servisu" class="form-label small fw-bold"><i class="bi bi-calendar-check text-success me-1"></i>Data Komesa Servisu</label>
                 <input type="date" name="data_comesa_servisu" id="data_comesa_servisu" class="form-control" value="{{ old('data_comesa_servisu', $funcionario->data_comesa_servisu ? $funcionario->data_comesa_servisu->format('Y-m-d') : '') }}">
+                <small class="text-muted" style="font-size: 0.71rem;">Data hahú servisu (DD/MM/YYYY).</small>
+            </div>
+
+            <div class="col-12 col-md-3">
+                <label for="data_remata_servisu" class="form-label small fw-bold"><i class="bi bi-calendar-x text-danger me-1"></i>Data Remata Servisu</label>
+                <input type="date" name="data_remata_servisu" id="data_remata_servisu" class="form-control" value="{{ old('data_remata_servisu', $funcionario->data_remata_servisu ? $funcionario->data_remata_servisu->format('Y-m-d') : '') }}">
+                <small class="text-muted" style="font-size: 0.71rem;">Data remata kontratu/servisu (DD/MM/YYYY).</small>
             </div>
 
             <div class="col-12 col-md-3">
@@ -1167,18 +1191,19 @@
                     try {
                         const getNum = (id) => {
                             const el = document.getElementById(id);
-                            if (!el) return 0;
+                            if (!el || el.disabled) return 0;
                             const v = parseFloat(el.value);
                             return isNaN(v) ? 0 : v;
                         };
                         const salario = getNum('vencimento_salario');
                         const cargo = getNum('vencimento_cargo');
+                        const vencimentoManual = getNum('vencimento_manual');
                         const transporte = getNum('subsidio_transporte');
                         const alimentacao = getNum('subsidio_alimentacao');
                         const fenlae = getNum('subsidio_fenlae');
                         const oan = getNum('subsidio_oan');
                         const adicional = getNum('adicional');
-                        const total = salario + cargo + transporte + alimentacao + fenlae + oan + adicional;
+                        const total = salario + cargo + vencimentoManual + transporte + alimentacao + fenlae + oan + adicional;
 
                         const totalDisp = document.getElementById('total_vencimento_display');
                         const totalInp = document.getElementById('total_vencimento');
@@ -1335,10 +1360,15 @@
             window.updateTransporteDirect = window.updateTransporteSubsidy;
         </script>
         <h6 class="fw-bold text-dark mb-3"><i class="bi bi-4-circle-fill text-primary me-2"></i>Vencimentu, Subsídiu & Total Remunerasaun</h6>
+        @php
+            $initKsEdit = old('klasifikasaun_servisu', $funcionario->klasifikasaun_servisu ?? ($funcionario->categoria ?? ''));
+            $isSpecialKsEdit = \App\Http\Controllers\FuncionarioController::isSpecialVensimentuKlasifikasaun($initKsEdit);
+            $initVensManualEdit = old('vencimento_manual', $funcionario->vencimento_manual ?? 0);
+        @endphp
         <div class="row g-3 mb-4">
             <div class="col-12 col-md-3">
-                <label class="form-label small fw-bold"><i class="bi bi-briefcase-fill text-primary me-1"></i>Kargu / Pozisaun *</label>
-                <select name="cargo" id="cargo_select" class="form-select" onchange="window.updateCargo(this)" oninput="window.updateCargo(this)">
+                <label class="form-label small fw-bold"><i class="bi bi-briefcase-fill text-primary me-1"></i>Kargu / Pozisaun * <span id="cargo_disabled_badge" class="badge bg-danger ms-1 {{ $isSpecialKsEdit ? '' : 'd-none' }}">Disable</span></label>
+                <select name="cargo" id="cargo_select" class="form-select {{ $isSpecialKsEdit ? 'bg-light' : '' }}" onchange="window.updateCargo(this)" oninput="window.updateCargo(this)" {{ $isSpecialKsEdit ? 'disabled' : '' }}>
                     <option value="" data-valor="0">-- Hili Kargu --</option>
                     @php
                         $curCargo = old('cargo', $funcionario->cargo ?? '');
@@ -1367,19 +1397,25 @@
                         <option value="{{ $curCargo }}" data-valor="{{ (float)$initCargoVal }}" selected>{{ $curCargo }} (${{ number_format((float)$initCargoVal, 2) }})</option>
                     @endif
                 </select>
+                <small id="cargo_help_text" class="text-muted d-block" style="font-size: 0.73rem;">Hili kargu / pozisaun.</small>
             </div>
             <div class="col-12 col-md-3">
                 <label class="form-label small fw-bold">Vencimentu ba Cargo ($) <span class="badge bg-secondary font-monospace">Auto / Lock</span></label>
                 <div class="input-group">
                     <span class="input-group-text bg-light"><i class="bi bi-briefcase text-primary"></i></span>
                     @php
-                        $currentCargoNominal = old('vencimento_cargo', ($initCargoVal > 0 ? $initCargoVal : ($funcionario->vencimento_cargo ?: 0)));
+                        $currentCargoNominal = $isSpecialKsEdit ? 0 : old('vencimento_cargo', ($initCargoVal > 0 ? $initCargoVal : ($funcionario->vencimento_cargo ?: 0)));
                     @endphp
                     <input type="text" id="vencimento_cargo_display" class="form-control bg-light fw-bold text-primary" readonly style="cursor: default;" value="${{ number_format((float)$currentCargoNominal, 2) }}">
                     <input type="hidden" name="vencimento_cargo" id="vencimento_cargo" value="{{ $currentCargoNominal }}">
                 </div>
                 <small class="text-muted" style="font-size: 0.73rem;"><i class="bi bi-lock-fill text-secondary me-1"></i>Auto tuir Kargu ne'ebé hili.</small>
             </div>
+
+            @include('funcionarios.partials.vensimentu_manual_field', [
+                'isSpecialKs' => $isSpecialKsEdit,
+                'initVensimentuManual' => $initVensManualEdit,
+            ])
 
             <div class="col-12 col-md-3">
                 <label class="form-label small fw-bold"><i class="bi bi-bus-front text-info me-1"></i>Tabela ba Transporte *</label>
@@ -2181,22 +2217,19 @@ function initEditScript() {
     initOrgCascade();
 
     // -------------------------------------------------------------
-    // 2b. Kolokasaun Guarda (Conditional: Departamento Operacional + Guarda)
+    // 2b. Kolokasaun Guarda (Conditional: Kargo Actual = Guarda)
     // -------------------------------------------------------------
     function checkColocacaoGuarda() {
-        const depEl = document.getElementById('departamento');
         const kargoEl = document.getElementById('kargo_actual');
         const container = document.getElementById('container_colocacao_guarda');
         if (!container) return;
 
-        const depText = depEl ? (depEl.value || '').trim().toLowerCase() : '';
         const kargoText = kargoEl ? (kargoEl.value || '').trim().toLowerCase() : '';
 
-        // Trigger when Departamento Operacional AND Kargo is Guarda
-        const isDepOperacional = depText.indexOf('operacional') !== -1;
+        // Trigger whenever Kargo Actual is Guarda (independent of DG, DN, or Departamentu)
         const isGuarda = kargoText.indexOf('guarda') !== -1;
 
-        if (isDepOperacional && isGuarda) {
+        if (isGuarda) {
             container.style.display = 'block';
             handleCategoriaColocacao(true);
         } else {
@@ -2259,13 +2292,14 @@ function initEditScript() {
         }
     }
 
-    const depElForGuarda = document.getElementById('departamento');
     const kargoElForGuarda = document.getElementById('kargo_actual');
     const catColocEl = document.getElementById('categoria_colocacao');
     const munColocEl = document.getElementById('municipio_colocacao');
 
-    if (depElForGuarda) depElForGuarda.addEventListener('change', checkColocacaoGuarda);
-    if (kargoElForGuarda) kargoElForGuarda.addEventListener('change', checkColocacaoGuarda);
+    if (kargoElForGuarda) {
+        kargoElForGuarda.addEventListener('change', checkColocacaoGuarda);
+        kargoElForGuarda.addEventListener('input', checkColocacaoGuarda);
+    }
     if (catColocEl) catColocEl.addEventListener('change', function () { handleCategoriaColocacao(false); });
     if (munColocEl) munColocEl.addEventListener('change', function () { populateColocacaoPostos(false); });
 
@@ -2285,10 +2319,9 @@ function initEditScript() {
     const grauHelpText = document.getElementById('grau_help_text');
     const escalaoHelpText = document.getElementById('escalao_help_text');
 
-    function isNonCareerKlasifikasaun(rawVal) {
+    function isSpecialVensimentuKlasifikasaun(rawVal) {
         if (!rawVal) return false;
         const v = rawVal.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim();
-        if (v.includes('lateral entry')) return true;
         if (v.includes('apontament') && (v.includes('polit') || v.includes('poit'))) return true;
         if (v.includes('termu sert') || v.includes('termo cert') || v.includes('termu cert')) return true;
         if ((v.includes('assesor') || v.includes('assessor')) && (v.includes('internas') || v.includes('internac'))) return true;
@@ -2296,9 +2329,17 @@ function initEditScript() {
         return false;
     }
 
+    function isNonCareerKlasifikasaun(rawVal) {
+        if (!rawVal) return false;
+        const v = rawVal.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim();
+        if (v.includes('lateral entry')) return true;
+        return isSpecialVensimentuKlasifikasaun(rawVal);
+    }
+
     function checkKlasifikasaunServisu(isInit = false) {
         if (!klasifikasaunSelect || !grauSelect || !escalaoSelect) return;
         const isNonCareer = isNonCareerKlasifikasaun(klasifikasaunSelect.value);
+        const isSpecialVens = isSpecialVensimentuKlasifikasaun(klasifikasaunSelect.value);
 
         if (isNonCareer) {
             grauSelect.disabled = true;
@@ -2347,6 +2388,47 @@ function initEditScript() {
             if (!isInit) {
                 populateEscaloes();
             }
+        }
+
+        // Handle Kargu / Pozisaun disable & manual Vensimentu ($) field for the 4 special classifications
+        const cargoEl = document.getElementById('cargo_select');
+        const cargoBadge = document.getElementById('cargo_disabled_badge');
+        const cargoHelp = document.getElementById('cargo_help_text');
+        const cargoDisp = document.getElementById('vencimento_cargo_display');
+        const cargoHid = document.getElementById('vencimento_cargo');
+        const vensWrap = document.getElementById('vensimentu_manual_wrapper');
+        const vensInput = document.getElementById('vencimento_manual');
+
+        if (cargoEl) {
+            if (isSpecialVens) {
+                cargoEl.disabled = true;
+                cargoEl.classList.add('bg-light');
+                cargoEl.style.cursor = 'not-allowed';
+                cargoEl.value = '';
+                if (cargoBadge) cargoBadge.classList.remove('d-none');
+                if (cargoHelp) {
+                    cargoHelp.innerHTML = '<span class="text-danger fw-semibold"><i class="bi bi-x-circle me-1"></i>Disable ba ' + klasifikasaunSelect.value + '.</span>';
+                }
+                if (cargoDisp) cargoDisp.value = '$0.00';
+                if (cargoHid) cargoHid.value = '0.00';
+                if (vensWrap) vensWrap.classList.remove('d-none');
+                if (vensInput) vensInput.disabled = false;
+            } else {
+                cargoEl.disabled = false;
+                cargoEl.classList.remove('bg-light');
+                cargoEl.style.cursor = '';
+                if (cargoBadge) cargoBadge.classList.add('d-none');
+                if (cargoHelp) cargoHelp.textContent = 'Hili kargu / pozisaun.';
+                if (vensWrap) vensWrap.classList.add('d-none');
+                if (vensInput) {
+                    vensInput.disabled = true;
+                    if (!isInit) vensInput.value = '0.00';
+                }
+            }
+        }
+
+        if (typeof window.calcTotal === 'function') {
+            window.calcTotal();
         }
         if (typeof calculateFormCompletion === 'function') {
             calculateFormCompletion();
@@ -2453,14 +2535,14 @@ function initEditScript() {
                 window.updateCargo(e || cargoSelect);
             });
         });
-        if (cargoSelect.value) {
+        if (!cargoSelect.disabled && cargoSelect.value) {
             window.updateCargo(cargoSelect);
         }
     }
 
     if (kargoActualEl) {
         kargoActualEl.addEventListener('change', function () {
-            if (cargoSelect) {
+            if (cargoSelect && !cargoSelect.disabled) {
                 const kVal = (kargoActualEl.value || '').toUpperCase();
                 for (let i = 0; i < cargoSelect.options.length; i++) {
                     const cOpt = cargoSelect.options[i];
@@ -2499,7 +2581,13 @@ function initEditScript() {
 
     function handleFatinServisu() {
         if (!fatinServisuEl || !distritoServisuEl) return;
-        const val = (fatinServisuEl.value || '').toLowerCase();
+        const val = (fatinServisuEl.value || '').toLowerCase().trim();
+        if (!val) {
+            distritoServisuEl.style.backgroundColor = '#ffffff';
+            distritoServisuEl.style.pointerEvents = 'auto';
+            if (munHelpEl) munHelpEl.textContent = 'Munisípiu fatin servisu funsionáriu.';
+            return;
+        }
         const isNacional = val.indexOf('mun') === -1;
         if (isNacional) {
             for (let i = 0; i < distritoServisuEl.options.length; i++) {
@@ -2539,13 +2627,15 @@ function initEditScript() {
     function calcTotal() {
         const salario = parseFloat(document.getElementById('vencimento_salario').value) || 0;
         const cargo = parseFloat(document.getElementById('vencimento_cargo').value) || 0;
+        const vmEl = document.getElementById('vencimento_manual');
+        const vencimentoManual = (vmEl && !vmEl.disabled) ? (parseFloat(vmEl.value) || 0) : 0;
         const transporte = parseFloat(document.getElementById('subsidio_transporte').value) || 0;
         const alimentacao = parseFloat(document.getElementById('subsidio_alimentacao').value) || 0;
         const fenlae = parseFloat(document.getElementById('subsidio_fenlae').value) || 0;
         const oan = parseFloat(document.getElementById('subsidio_oan').value) || 0;
         const adicional = parseFloat(document.getElementById('adicional').value) || 0;
 
-        const total = salario + cargo + transporte + alimentacao + fenlae + oan + adicional;
+        const total = salario + cargo + vencimentoManual + transporte + alimentacao + fenlae + oan + adicional;
         document.getElementById('total_vencimento_display').value = '$' + total.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
         document.getElementById('total_vencimento').value = total.toFixed(2);
 

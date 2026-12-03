@@ -298,6 +298,48 @@
                 </li>
 
                 <li class="nav-item">
+                    <a class="nav-link {{ request()->routeIs('id_card.*') ? 'active' : '' }}" href="{{ route('id_card.index') }}">
+                        <i class="bi bi-person-vcard-fill text-warning"></i>
+                        <span>ID Card Funsionáriu</span>
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link {{ request()->routeIs('kontratu.*') ? 'active' : '' }}" href="{{ route('kontratu.index') }}">
+                        <i class="bi bi-file-earmark-text-fill text-warning"></i>
+                        <span>Kontratu Funsionáriu</span>
+                    </a>
+                </li>
+
+                <!-- Menu MAPA FÉRIAS -->
+                <li class="nav-item">
+                    <a class="nav-link {{ request()->routeIs('ferias.*') ? 'active' : '' }}" data-bs-toggle="collapse" href="#menuMapaFerias" role="button" aria-expanded="{{ request()->routeIs('ferias.*') ? 'true' : 'false' }}">
+                        <i class="bi bi-calendar-heart-fill text-warning"></i>
+                        <span>MAPA FÉRIAS</span>
+                        <i class="bi bi-chevron-down ms-auto small"></i>
+                    </a>
+                    <div class="collapse {{ request()->routeIs('ferias.*') ? 'show' : '' }}" id="menuMapaFerias">
+                        <ul class="nav flex-column flex-nowrap ms-3 ps-2 border-start border-white-25 small w-100" style="font-size: 0.84rem;">
+                            <li class="nav-item w-100">
+                                <a class="nav-link py-1 {{ request()->routeIs('ferias.index') || request()->routeIs('ferias.show') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('ferias.index') }}">
+                                    <i class="bi bi-table me-2 text-warning"></i>Mapa Férias
+                                </a>
+                            </li>
+                            <li class="nav-item w-100">
+                                <a class="nav-link py-1 {{ request()->routeIs('ferias.relatoriu*') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('ferias.relatoriu') }}">
+                                    <i class="bi bi-file-earmark-bar-graph me-2 text-info"></i>Relatoriu Férias
+                                </a>
+                            </li>
+                            <li class="nav-item w-100">
+                                <a class="nav-link py-1 {{ request()->routeIs('ferias.kalendariu') ? 'active text-warning fw-bold' : 'text-white-50' }}" href="{{ route('ferias.kalendariu') }}">
+                                    <i class="bi bi-calendar3 me-2 text-success"></i>Kalendáriu Férias
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+
+                <li class="nav-item">
                     <a class="nav-link {{ request()->routeIs('estrutura.*') ? 'active' : '' }}" href="{{ route('estrutura.index') }}">
                         <i class="bi bi-diagram-3-fill text-warning"></i>
                         <span>Estrutura Organizasaun</span>

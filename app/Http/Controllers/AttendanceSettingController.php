@@ -236,6 +236,7 @@ class AttendanceSettingController extends Controller
         ]);
 
         AttendanceAuditLog::log('CREATE_HOLIDAY', "Rejista loron feriadu: {$request->holiday_name} ({$request->holiday_date})");
+        app(\App\Services\MapaFeriasService::class)->recalculateAll();
 
         return redirect()->route('attendance.holidays.index')->with('success', 'Feriadu foun rejistadu ho susessu!');
     }
@@ -246,6 +247,7 @@ class AttendanceSettingController extends Controller
         $h->delete();
 
         AttendanceAuditLog::log('DELETE_HOLIDAY', "Hasai feriadu ID: {$id}");
+        app(\App\Services\MapaFeriasService::class)->recalculateAll();
 
         return redirect()->route('attendance.holidays.index')->with('success', 'Feriadu hasai ona!');
     }

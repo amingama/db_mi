@@ -6,6 +6,9 @@ use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\DashboardEstatistikuController;
 use App\Http\Controllers\FuncionarioController;
 use App\Http\Controllers\RelatorioController;
+use App\Http\Controllers\IdCardController;
+use App\Http\Controllers\KontratuFunsionariuController;
+use App\Http\Controllers\MapaFeriasController;
 use App\Http\Controllers\UserController;
 use App\Http\Controllers\MenuAuthorizationController;
 use App\Http\Controllers\ArquivoController;
@@ -227,6 +230,66 @@ Route::middleware(['auth'])->group(function () {
     Route::get('/relatorios/esporta/pdf', [RelatorioController::class, 'exportPdf'])->name('relatorios.pdf');
     Route::get('/relatorios/ficha-biografica/{id}', [RelatorioController::class, 'fichaBiograficaPdf'])->name('relatorios.ficha');
     Route::get('/relatorios/ficha/{id}', [RelatorioController::class, 'fichaBiograficaPdf']);
+
+    // Sistema Jerasaun ID Card Funsionáriu (CR80 Portrait 54 x 85.6 mm & Landscape 85.6 x 54 mm)
+    Route::get('/id-card', [IdCardController::class, 'index'])->name('id_card.index');
+    Route::get('/id-card/print-multiple', [IdCardController::class, 'printMultiple'])->name('id_card.print_multiple');
+    Route::get('/id-card/{id}/print', [IdCardController::class, 'printCard'])->name('id_card.print');
+    Route::get('/id-card/{id}/export-png', [IdCardController::class, 'exportPng'])->name('id_card.export_png');
+    Route::get('/id-card/{id}/export-pdf', [IdCardController::class, 'exportPdf'])->name('id_card.export_pdf');
+
+    Route::middleware(['role:superadmin,admin'])->group(function () {
+        Route::post('/id-card/{id}/subform', [IdCardController::class, 'storeSubform'])->name('id_card.subform.store');
+        Route::put('/id-card/{id}/subform/{recordId}', [IdCardController::class, 'updateSubform'])->name('id_card.subform.update');
+    });
+    Route::middleware(['role:superadmin'])->group(function () {
+        Route::delete('/id-card/{id}/subform/{recordId}', [IdCardController::class, 'destroySubform'])->name('id_card.subform.destroy');
+    });
+
+    // Kontratu Funsionáriu (Automatic Termu Certu & Ajente Administrasaun Públiku Contracts + History + PDF Reports)
+    Route::get('/kontratu', [KontratuFunsionariuController::class, 'index'])->name('kontratu.index');
+    Route::get('/kontratu/api/employee/{id}', [KontratuFunsionariuController::class, 'employeeData'])->name('kontratu.api.employee');
+    Route::get('/kontratu/relatoriu/print', [KontratuFunsionariuController::class, 'reportView'])->name('kontratu.report');
+    Route::get('/kontratu/esporta/excel', [KontratuFunsionariuController::class, 'exportExcel'])->name('kontratu.excel');
+    Route::get('/kontratu/esporta/pdf', [KontratuFunsionariuController::class, 'exportReportPdf'])->name('kontratu.report_pdf');
+    Route::get('/kontratu/{id}/detallu', [KontratuFunsionariuController::class, 'show'])->name('kontratu.show');
+    Route::get('/kontratu/{id}/preview', [KontratuFunsionariuController::class, 'preview'])->name('kontratu.preview');
+    Route::get('/kontratu/{id}/print', [KontratuFunsionariuController::class, 'printContract'])->name('kontratu.print');
+    Route::get('/kontratu/{id}/pdf', [KontratuFunsionariuController::class, 'downloadPdf'])->name('kontratu.pdf');
+
+    Route::middleware(['role:superadmin,admin'])->group(function () {
+        Route::post('/kontratu', [KontratuFunsionariuController::class, 'store'])->name('kontratu.store');
+        Route::put('/kontratu/{id}', [KontratuFunsionariuController::class, 'update'])->name('kontratu.update');
+        Route::post('/kontratu/{id}/renova', [KontratuFunsionariuController::class, 'renova'])->name('kontratu.renova');
+    });
+    Route::middleware(['role:superadmin'])->group(function () {
+        Route::delete('/kontratu/{id}', [KontratuFunsionariuController::class, 'destroy'])->name('kontratu.destroy');
+    });
+
+    // Mapa Férias (Annual Leave Management, Holidays Calendar, Reports & PDF/Excel)
+    Route::get('/mapa-ferias', [MapaFeriasController::class, 'index'])->name('ferias.index');
+    Route::get('/mapa-ferias/relatoriu', [MapaFeriasController::class, 'relatoriu'])->name('ferias.relatoriu');
+    Route::get('/mapa-ferias/relatoriu/print', [MapaFeriasController::class, 'reportPrint'])->name('ferias.relatoriu.print');
+    Route::get('/mapa-ferias/relatoriu/pdf', [MapaFeriasController::class, 'reportPdf'])->name('ferias.relatoriu.pdf');
+    Route::get('/mapa-ferias/esporta/excel', [MapaFeriasController::class, 'exportExcel'])->name('ferias.excel');
+    Route::get('/mapa-ferias/kalendariu', [MapaFeriasController::class, 'kalendariu'])->name('ferias.kalendariu');
+    Route::get('/mapa-ferias/feriados', [MapaFeriasController::class, 'feriadosIndex'])->name('ferias.feriados.index');
+    Route::get('/mapa-ferias/api/employee/{id}', [MapaFeriasController::class, 'employeeData'])->name('ferias.api.employee');
+    Route::get('/mapa-ferias/api/calculate', [MapaFeriasController::class, 'calculatePreview'])->name('ferias.api.calculate');
+    Route::get('/mapa-ferias/{id}/detallu', [MapaFeriasController::class, 'show'])->name('ferias.show');
+    Route::get('/mapa-ferias/{id}/print', [MapaFeriasController::class, 'printSingle'])->name('ferias.print');
+    Route::get('/mapa-ferias/{id}/pdf', [MapaFeriasController::class, 'downloadSinglePdf'])->name('ferias.pdf');
+
+    Route::middleware(['role:superadmin,admin'])->group(function () {
+        Route::post('/mapa-ferias/feriados', [MapaFeriasController::class, 'feriadosStore'])->name('ferias.feriados.store');
+        Route::put('/mapa-ferias/feriados/{id}', [MapaFeriasController::class, 'feriadosUpdate'])->name('ferias.feriados.update');
+        Route::post('/mapa-ferias', [MapaFeriasController::class, 'store'])->name('ferias.store');
+        Route::put('/mapa-ferias/{id}', [MapaFeriasController::class, 'update'])->name('ferias.update');
+    });
+    Route::middleware(['role:superadmin'])->group(function () {
+        Route::delete('/mapa-ferias/feriados/{id}', [MapaFeriasController::class, 'feriadosDestroy'])->name('ferias.feriados.destroy');
+        Route::delete('/mapa-ferias/{id}', [MapaFeriasController::class, 'destroy'])->name('ferias.destroy');
+    });
 
     // Arquivos & Informações Legais
     Route::get('/arquivos', [ArquivoController::class, 'index'])->name('arquivos.index');

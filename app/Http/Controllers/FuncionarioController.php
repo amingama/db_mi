@@ -104,6 +104,7 @@ class FuncionarioController extends Controller
             'faltas',
             'licencas',
             'pais',
+            'idCards',
         ])->findOrFail($id);
 
         if ($user && !$user->canAccessFuncionario($funcionario)) {
@@ -409,6 +410,7 @@ class FuncionarioController extends Controller
             'categoria' => 'nullable|string|max:100',
             'klasifikasaun_servisu' => 'nullable|string|max:100',
             'kargo_actual' => 'nullable|string|max:150',
+            'supervisaun' => 'nullable|string|max:255',
             'diresaun_geral' => 'required|string|max:150',
             'diresaun_nacional' => 'nullable|string|max:150',
             'departamento' => 'nullable|string|max:150',
@@ -423,11 +425,15 @@ class FuncionarioController extends Controller
             'distrito_servisu' => 'nullable|string|max:100',
             'lokalizasaun_edifisiu' => 'nullable|string|max:150',
             'data_comesa_servisu' => 'nullable|date',
+            'data_remata_servisu' => 'nullable|date',
             'tinan_servisu' => 'nullable|integer',
+            'data_emmisaun' => 'nullable|date',
+            'data_valido' => 'nullable|date',
             'grau' => 'nullable|string|max:50',
             'escalao' => 'nullable|string|max:50',
             'vencimento_salario' => 'nullable|numeric|min:0',
             'vencimento_cargo' => 'nullable|numeric|min:0',
+            'vencimento_manual' => 'nullable|numeric|min:0',
             'categoria_transporte' => 'nullable|string|max:100',
             'subsidio_transporte' => 'nullable|numeric|min:0',
             'subsidio_alimentacao' => 'nullable|numeric|min:0',
@@ -673,9 +679,20 @@ class FuncionarioController extends Controller
         $validated['status_servisu'] = !empty($validated['status_servisu']) ? $validated['status_servisu'] : 'Ativu';
         $validated['relasaun_juridiku'] = !empty($validated['relasaun_juridiku']) ? $validated['relasaun_juridiku'] : 'Permanente';
 
-        // Cast numeric salary fields
         $validated['vencimento_salario'] = (float)($validated['vencimento_salario'] ?? 0);
         $validated['vencimento_cargo'] = (float)($validated['vencimento_cargo'] ?? 0);
+        $validated['vencimento_manual'] = (float)($validated['vencimento_manual'] ?? 0);
+
+        if (self::isSpecialVensimentuKlasifikasaun($validated['klasifikasaun_servisu'] ?? null)) {
+            $validated['cargo'] = null;
+            $validated['vencimento_cargo'] = 0.00;
+            $validated['grau'] = null;
+            $validated['escalao'] = null;
+            $validated['vencimento_salario'] = 0.00;
+        } else {
+            $validated['vencimento_manual'] = 0.00;
+        }
+
         $validated['subsidio_transporte'] = (float)($validated['subsidio_transporte'] ?? 0);
         $validated['subsidio_alimentacao'] = (float)($validated['subsidio_alimentacao'] ?? 0);
         $validated['subsidio_fenlae'] = (float)($validated['subsidio_fenlae'] ?? 0);
@@ -686,6 +703,7 @@ class FuncionarioController extends Controller
         $validated['total_vencimento'] = 
             $validated['vencimento_salario'] +
             $validated['vencimento_cargo'] +
+            $validated['vencimento_manual'] +
             $validated['subsidio_transporte'] +
             $validated['subsidio_alimentacao'] +
             $validated['subsidio_fenlae'] +
@@ -829,6 +847,7 @@ class FuncionarioController extends Controller
             'categoria' => 'nullable|string|max:100',
             'klasifikasaun_servisu' => 'nullable|string|max:100',
             'kargo_actual' => 'nullable|string|max:150',
+            'supervisaun' => 'nullable|string|max:255',
             'diresaun_geral' => 'required|string|max:150',
             'diresaun_nacional' => 'nullable|string|max:150',
             'departamento' => 'nullable|string|max:150',
@@ -843,11 +862,15 @@ class FuncionarioController extends Controller
             'distrito_servisu' => 'nullable|string|max:100',
             'lokalizasaun_edifisiu' => 'nullable|string|max:150',
             'data_comesa_servisu' => 'nullable|date',
+            'data_remata_servisu' => 'nullable|date',
             'tinan_servisu' => 'nullable|integer',
+            'data_emmisaun' => 'nullable|date',
+            'data_valido' => 'nullable|date',
             'grau' => 'nullable|string|max:50',
             'escalao' => 'nullable|string|max:50',
             'vencimento_salario' => 'nullable|numeric|min:0',
             'vencimento_cargo' => 'nullable|numeric|min:0',
+            'vencimento_manual' => 'nullable|numeric|min:0',
             'categoria_transporte' => 'nullable|string|max:100',
             'subsidio_transporte' => 'nullable|numeric|min:0',
             'subsidio_alimentacao' => 'nullable|numeric|min:0',
@@ -1102,9 +1125,20 @@ class FuncionarioController extends Controller
         $validated['status_servisu'] = !empty($validated['status_servisu']) ? $validated['status_servisu'] : 'Ativu';
         $validated['relasaun_juridiku'] = !empty($validated['relasaun_juridiku']) ? $validated['relasaun_juridiku'] : 'Permanente';
 
-        // Cast numeric salary fields
         $validated['vencimento_salario'] = (float)($validated['vencimento_salario'] ?? 0);
         $validated['vencimento_cargo'] = (float)($validated['vencimento_cargo'] ?? 0);
+        $validated['vencimento_manual'] = (float)($validated['vencimento_manual'] ?? 0);
+
+        if (self::isSpecialVensimentuKlasifikasaun($validated['klasifikasaun_servisu'] ?? null)) {
+            $validated['cargo'] = null;
+            $validated['vencimento_cargo'] = 0.00;
+            $validated['grau'] = null;
+            $validated['escalao'] = null;
+            $validated['vencimento_salario'] = 0.00;
+        } else {
+            $validated['vencimento_manual'] = 0.00;
+        }
+
         $validated['subsidio_transporte'] = (float)($validated['subsidio_transporte'] ?? 0);
         $validated['subsidio_alimentacao'] = (float)($validated['subsidio_alimentacao'] ?? 0);
         $validated['subsidio_fenlae'] = (float)($validated['subsidio_fenlae'] ?? 0);
@@ -1115,6 +1149,7 @@ class FuncionarioController extends Controller
         $validated['total_vencimento'] = 
             $validated['vencimento_salario'] +
             $validated['vencimento_cargo'] +
+            $validated['vencimento_manual'] +
             $validated['subsidio_transporte'] +
             $validated['subsidio_alimentacao'] +
             $validated['subsidio_fenlae'] +
@@ -1258,12 +1293,12 @@ class FuncionarioController extends Controller
     }
 
     /**
-     * Check if a job classification is a non-career category where Grau and Eskalaun are disabled
+     * Normalize Klasifikasaun Servisu label for rule matching (lowercase, ASCII, collapsed spaces).
      */
-    public static function isNonCareerKlasifikasaun(?string $rawVal): bool
+    private static function normalizeKlasifikasaun(?string $rawVal): string
     {
         if (empty($rawVal)) {
-            return false;
+            return '';
         }
         $v = mb_strtolower($rawVal, 'UTF-8');
         if (function_exists('normalizer_normalize')) {
@@ -1272,10 +1307,18 @@ class FuncionarioController extends Controller
                 $v = preg_replace('~[\p{Mn}]~u', '', $norm);
             }
         }
-        $v = trim(preg_replace('/\s+/', ' ', $v));
+        return trim(preg_replace('/\s+/', ' ', $v));
+    }
 
-        if (str_contains($v, 'lateral entry')) {
-            return true;
+    /**
+     * Classifications where Kargu/Pozisaun is disabled and manual Vensimentu ($) applies:
+     * Apontamento Politiku, Termu Sertu, Assesor Internasional, Assesor Nasional.
+     */
+    public static function isSpecialVensimentuKlasifikasaun(?string $rawVal): bool
+    {
+        $v = self::normalizeKlasifikasaun($rawVal);
+        if ($v === '') {
+            return false;
         }
         if (str_contains($v, 'apontament') && (str_contains($v, 'polit') || str_contains($v, 'poit'))) {
             return true;
@@ -1290,5 +1333,20 @@ class FuncionarioController extends Controller
             return true;
         }
         return false;
+    }
+
+    /**
+     * Check if a job classification is a non-career category where Grau and Eskalaun are disabled
+     */
+    public static function isNonCareerKlasifikasaun(?string $rawVal): bool
+    {
+        $v = self::normalizeKlasifikasaun($rawVal);
+        if ($v === '') {
+            return false;
+        }
+        if (str_contains($v, 'lateral entry')) {
+            return true;
+        }
+        return self::isSpecialVensimentuKlasifikasaun($rawVal);
     }
 }
